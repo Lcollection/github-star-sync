@@ -342,7 +342,7 @@
 | 336 | [microsoft/RustTraining](https://github.com/microsoft/RustTraining) | Rust | 2026-03-24 | Beginner, advanced, expert level Rust training material |
 | 337 | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | Python | 2026-03-24 | AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tabl… |
 | 338 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | 2026-03-24 | An agentic skills framework & software development methodology that works. |
-| 339 | [MiroMindAI/MiroThinker](https://github.com/MiroMindAI/MiroThinker) | Python | 2026-03-24 | MiroThinker is a deep research agent optimized for complex research and prediction tasks. Our latest models, MiroThinker-1.7, achieves 74.0… |
+| 339 | [MiroMindAI/MiroThinker](https://github.com/MiroMindAI/MiroThinker) | Python | 2026-03-24 | MiroThinker is a general-purpose agentic model optimized for complex, long-horizon tasks. Our latest model, MiroThinker-2.0 preview, achiev… |
 | 340 | [tiajinsha/JKVideo](https://github.com/tiajinsha/JKVideo) | TypeScript | 2026-03-24 | 高颜值第三方 B 站 React Native 客户端 |
 | 341 | [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake) | C++ | 2026-03-24 | Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI. |
 | 342 | [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory) | TypeScript | 2026-03-24 | Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era. |

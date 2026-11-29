@@ -5119,7 +5119,7 @@
     {
       "full_name": "MiroMindAI/MiroThinker",
       "url": "https://github.com/MiroMindAI/MiroThinker",
-      "description": "MiroThinker is a deep research agent optimized for complex research and prediction tasks. Our latest models, MiroThinker-1.7, achieves 74.0 and 75.3 on the BrowseComp and BrowseComp Zh, respectively.",
+      "description": "MiroThinker is a general-purpose agentic model optimized for complex, long-horizon tasks. Our latest model, MiroThinker-2.0 preview, achieves 66.3 on Terminal-Bench 2.1 and 72.8 on BrowseComp.",
       "language": "Python",
       "topics": [
         "agent",
