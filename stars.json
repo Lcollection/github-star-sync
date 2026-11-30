@@ -1,7 +1,25 @@
 {
   "username": "Lcollection",
-  "count": 1129,
+  "count": 1130,
   "repositories": [
+    {
+      "full_name": "NVIDIA-BioNeMo/BioReason-Pro-2",
+      "url": "https://github.com/NVIDIA-BioNeMo/BioReason-Pro-2",
+      "description": "BioReason-Pro 2: Multimodal Reasoning LLM for Protein Function Prediction",
+      "language": "Python",
+      "topics": [
+        "gene-ontology",
+        "llm",
+        "multimodal",
+        "protein",
+        "protein-function-prediction",
+        "reasoning",
+        "scientific-discovery"
+      ],
+      "starred_at": "2026-11-30T07:31:51Z",
+      "archived": false,
+      "fork": false
+    },
     {
       "full_name": "googlecolab/google-colab-cli",
       "url": "https://github.com/googlecolab/google-colab-cli",
@@ -2496,7 +2514,7 @@
       "full_name": "Windy3f3f3f3f/claude-code-from-scratch",
       "url": "https://github.com/Windy3f3f3f3f/claude-code-from-scratch",
       "description": "Build your own Claude Code from scratch.  🔍 Claude Code 开源了 50 万行代码，读不动？用 ~5000 行 TypeScript / Python 从零复现核心架构，11 章分步教程带你理解 coding agent 精髓",
-      "language": "Python",
+      "language": "HTML",
       "topics": [
         "ai",
         "ai-agent",
@@ -11742,7 +11760,7 @@
     {
       "full_name": "uccl-project/uccl",
       "url": "https://github.com/uccl-project/uccl",
-      "description": "UCCL is an efficient communication library for GPUs, covering collectives, P2P (e.g., KV cache transfer, RL weight transfer), and EP (e.g., GPU-driven)",
+      "description": "An efficient GPU comm library for collectives, P2P, EP across NV, AMD, AWS EFA, Broadcom and more",
       "language": "C++",
       "topics": [
         "ai",
