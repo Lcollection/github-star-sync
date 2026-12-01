@@ -209,7 +209,7 @@
     {
       "full_name": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
-      "description": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "topics": [
         "ai",
@@ -2281,7 +2281,7 @@
       "full_name": "NVIDIA/cudnn-frontend",
       "url": "https://github.com/NVIDIA/cudnn-frontend",
       "description": "cuDNN Frontend is NVIDIA's modern, open-source entry point to the cuDNN library and a growing collection of high-performance open-source kernels.",
-      "language": "Cuda",
+      "language": "Python",
       "topics": [
         "attention",
         "blackwell",
@@ -4731,8 +4731,8 @@
       "fork": false
     },
     {
-      "full_name": "vectorize-io/hindsight",
-      "url": "https://github.com/vectorize-io/hindsight",
+      "full_name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "topics": [
@@ -5292,9 +5292,15 @@
     {
       "full_name": "garrytan/gstack",
       "url": "https://github.com/garrytan/gstack",
-      "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "language": "TypeScript",
-      "topics": [],
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "code-review",
+        "codex"
+      ],
       "starred_at": "2026-03-20T04:27:24Z",
       "archived": false,
       "fork": false

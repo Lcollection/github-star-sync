@@ -15,7 +15,7 @@
 | 9 | [dolthub/dolt](https://github.com/dolthub/dolt) | Go | 2026-11-23 | Dolt – Git for Data |
 | 10 | [BGI-shenzhen/LDBlockShow](https://github.com/BGI-shenzhen/LDBlockShow) | Perl | 2026-11-20 | LDBlockShow: a fast and convenient tool for visualizing linkage disequilibrium and haplotype blocks based on VCF files |
 | 11 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | 2026-11-20 | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated… |
-| 12 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | 2026-11-20 | Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community conti… |
+| 12 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | 2026-11-20 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27… |
 | 13 | [Alrightlone/stroke-by-stroke](https://github.com/Alrightlone/stroke-by-stroke) | HTML | 2026-11-20 | Repaint any picture stroke by stroke, with a brush written in code. |
 | 14 | [ZTE-AICloud/Co-Sight](https://github.com/ZTE-AICloud/Co-Sight) | Python | 2026-11-19 |  |
 | 15 | [linux-do/mapp-developer-guide](https://github.com/linux-do/mapp-developer-guide) | JavaScript | 2026-11-19 |  |
@@ -160,7 +160,7 @@
 | 154 | [Tencent-Hunyuan/Hyra-results](https://github.com/Tencent-Hunyuan/Hyra-results) | Python | 2026-07-21 | Research artifacts from Hyra (/ˈhaɪ.rɑː/) |
 | 155 | [statelyai/xstate](https://github.com/statelyai/xstate) | TypeScript | 2026-07-19 | State machines, statecharts, and actors for complex logic |
 | 156 | [labex-labs/c-practice-projects](https://github.com/labex-labs/c-practice-projects) | — | 2026-07-17 | C programming projects with guided practice by LabEx. |
-| 157 | [NVIDIA/cudnn-frontend](https://github.com/NVIDIA/cudnn-frontend) | Cuda | 2026-07-16 | cuDNN Frontend is NVIDIA's modern, open-source entry point to the cuDNN library and a growing collection of high-performance open-source ke… |
+| 157 | [NVIDIA/cudnn-frontend](https://github.com/NVIDIA/cudnn-frontend) | Python | 2026-07-16 | cuDNN Frontend is NVIDIA's modern, open-source entry point to the cuDNN library and a growing collection of high-performance open-source ke… |
 | 158 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Markdown | 2026-07-16 | Skills for Designers and Engineers. |
 | 159 | [Junyi-99/ChatGPT-API-Scanner](https://github.com/Junyi-99/ChatGPT-API-Scanner) | Python | 2026-07-15 | Scan GitHub for available OpenAI API Keys |
 | 160 | [patrick-toulme/pyptx](https://github.com/patrick-toulme/pyptx) | Python | 2026-07-14 | A Python DSL to write Nvidia PTX for Hopper and Blackwell in JAX and PyTorch |
@@ -317,7 +317,7 @@
 | 311 | [NVIDIA/personaplex](https://github.com/NVIDIA/personaplex) | Python | 2026-04-07 | PersonaPlex code. |
 | 312 | [mliu98/awesome-human-distillation](https://github.com/mliu98/awesome-human-distillation) | Python | 2026-04-07 | A curated catalog of human distillliation agent skills |
 | 313 | [aiming-lab/AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | Python | 2026-04-06 | Fully autonomous & self-evolving research from idea to paper. Chat an Idea. Get a Paper. 🦞 |
-| 314 | [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) | Python | 2026-04-06 | Hindsight: Agent Memory That Learns |
+| 314 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Python | 2026-04-06 | Hindsight: Agent Memory That Learns |
 | 315 | [inclusionAI/cuLA](https://github.com/inclusionAI/cuLA) | Python | 2026-04-03 | CUDA kernels for linear attention variants, written in CuTe DSL and CUTLASS C++. |
 | 316 | [adamgallas/llama-fpga](https://github.com/adamgallas/llama-fpga) | Verilog | 2026-04-03 | [DATE'25, ICCAD'25] An embedded FPGA-based LLM accelerator capable of supporting Llama2-7B |
 | 317 | [NVIDIA/cuda-tile](https://github.com/NVIDIA/cuda-tile) | MLIR | 2026-04-03 | CUDA Tile IR is an MLIR-based intermediate representation and compiler infrastructure for CUDA kernel optimization, focusing on tile-based … |
@@ -351,7 +351,7 @@
 | 345 | [YutingLi0606/Idempotent-Continual-Learning](https://github.com/YutingLi0606/Idempotent-Continual-Learning) | Python | 2026-03-23 | (ICLR 2026) Pytorch implementation of "IDER: Idempotent Experience Replay for Reliable Continual Learning" |
 | 346 | [Alrightlone/Paper2Demo](https://github.com/Alrightlone/Paper2Demo) | TypeScript | 2026-03-23 | Paper2Demo: Turn any academic PDF into a stunning demo video |
 | 347 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | Python | 2026-03-23 | The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and… |
-| 348 | [garrytan/gstack](https://github.com/garrytan/gstack) | TypeScript | 2026-03-20 | Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and … |
+| 348 | [garrytan/gstack](https://github.com/garrytan/gstack) | TypeScript | 2026-03-20 | Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and o… |
 | 349 | [KD-TAO/LVOmniBench](https://github.com/KD-TAO/LVOmniBench) | Python | 2026-03-20 | LVOmniBench: Pioneering Long Audio-Video Understanding Evaluation for Omnimodal LLMs |
 | 350 | [rxn4chemistry/nmr-to-structure](https://github.com/rxn4chemistry/nmr-to-structure) | Python | 2026-03-20 | Prediction molecular structure from NMR spectra |
 | 351 | [838997125/Tang-Political-System](https://github.com/838997125/Tang-Political-System) | Python | 2026-03-19 | 基于三省六部架构的 AI 多 Agent 协作系统 · Windows 优化版 |
