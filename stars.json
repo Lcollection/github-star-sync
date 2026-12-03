@@ -1,7 +1,49 @@
 {
   "username": "Lcollection",
-  "count": 1130,
+  "count": 1133,
   "repositories": [
+    {
+      "full_name": "Tencent-Hunyuan/UniRL",
+      "url": "https://github.com/Tencent-Hunyuan/UniRL",
+      "description": "UniRL is a Framework for Unified Multimodal Model Reinforcement Learning",
+      "language": "Python",
+      "topics": [
+        "ai-infrastructure",
+        "reinforcement-learning",
+        "sglang",
+        "vllm"
+      ],
+      "starred_at": "2026-12-02T03:54:45Z",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "RLinf/RLinf",
+      "url": "https://github.com/RLinf/RLinf",
+      "description": "RLinf: Reinforcement Learning Infrastructure for Embodied and Agentic AI",
+      "language": "Python",
+      "topics": [
+        "agentic-ai",
+        "embodied-ai",
+        "reinforcement-learning",
+        "rl-infra",
+        "rlinf",
+        "vla-rl"
+      ],
+      "starred_at": "2026-12-02T03:54:44Z",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "LumineResearch/Lumine2",
+      "url": "https://github.com/LumineResearch/Lumine2",
+      "description": "",
+      "language": "Python",
+      "topics": [],
+      "starred_at": "2026-12-02T03:54:38Z",
+      "archived": false,
+      "fork": false
+    },
     {
       "full_name": "NVIDIA-BioNeMo/BioReason-Pro-2",
       "url": "https://github.com/NVIDIA-BioNeMo/BioReason-Pro-2",
@@ -1074,7 +1116,7 @@
     {
       "full_name": "brycewang-stanford/Auto-Empirical-Research-Skills",
       "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
-      "description": "🔬 A curated collection of 23,000+ agent skills for empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖8大社会科学学科的实证研究。CoPaper.AI 20分钟完成一篇可复现的规范实证论文，并支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP.",
+      "description": "🔬 A curated collection of 23,000+ agent skills for reproducible empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖 8 大社会科学学科的可复现实证研究，支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP, the team behind StatsPAI.",
       "language": "Stata",
       "topics": [
         "academic-research",
@@ -1093,7 +1135,8 @@
         "reproducible-research",
         "skills-library",
         "social-science",
-        "sociology"
+        "sociology",
+        "statspai"
       ],
       "starred_at": "2026-09-22T03:52:42Z",
       "archived": false,
@@ -1356,7 +1399,7 @@
     {
       "full_name": "cathrynlavery/diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
       "topics": [
         "agent-skills",
@@ -4993,7 +5036,7 @@
     {
       "full_name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -5137,7 +5180,7 @@
     {
       "full_name": "MiroMindAI/MiroThinker",
       "url": "https://github.com/MiroMindAI/MiroThinker",
-      "description": "MiroThinker is a general-purpose agentic model optimized for complex, long-horizon tasks. Our latest model, MiroThinker-2.0 preview, achieves 66.3 on Terminal-Bench 2.1 and 72.8 on BrowseComp.",
+      "description": "MiroThinker is a deep research agent optimized for complex research and prediction tasks. Our latest models, MiroThinker-1.7, achieves 74.0 and 75.3 on the BrowseComp and BrowseComp Zh, respectively.",
       "language": "Python",
       "topics": [
         "agent",
@@ -5274,16 +5317,18 @@
         "evaluation",
         "langchain",
         "llm-evaluation",
+        "llm-observability",
         "llmops",
         "machine-learning",
-        "ml",
         "mlflow",
         "mlops",
         "model-management",
         "observability",
         "open-source",
         "openai",
-        "prompt-engineering"
+        "prompt-engineering",
+        "self-hosted",
+        "tracing"
       ],
       "starred_at": "2026-03-23T01:46:54Z",
       "archived": false,
@@ -13278,17 +13323,12 @@
     {
       "full_name": "web-infra-dev/midscene",
       "url": "https://github.com/web-infra-dev/midscene",
-      "description": "See interfaces like a human. E2E testing in natural language.",
+      "description": "Use the UI like a user. E2E testing in natural language.",
       "language": "TypeScript",
       "topics": [
-        "browser-use",
-        "computer-use",
         "e2e-testing",
-        "gpt-operator",
         "gui-agent",
-        "javascript",
-        "phone-use",
-        "testing"
+        "javascript"
       ],
       "starred_at": "2025-03-10T10:24:17Z",
       "archived": false,
