@@ -1,6 +1,6 @@
 # Lcollection's GitHub Stars
 
-**Total:** 1133 starred repositories. Automatically synced by GitHub Actions.
+**Total:** 1132 starred repositories. Automatically synced by GitHub Actions.
 
 | # | Repository | Language | Starred (UTC) | Description |
 | ---: | --- | --- | --- | --- |
@@ -10,7 +10,7 @@
 | 4 | [NVIDIA-BioNeMo/BioReason-Pro-2](https://github.com/NVIDIA-BioNeMo/BioReason-Pro-2) | Python | 2026-11-30 | BioReason-Pro 2: Multimodal Reasoning LLM for Protein Function Prediction |
 | 5 | [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) | Python | 2026-11-26 | A CLI for interacting with Google Colab runtimes |
 | 6 | [google-antigravity/antigravity-sdk-python](https://github.com/google-antigravity/antigravity-sdk-python) | Python | 2026-11-25 | A Python library for building AI agents that leverage the full power of Google Antigravity. |
-| 7 | [TensorLean/TensorLean](https://github.com/TensorLean/TensorLean) | — | 2026-11-24 | Formal verification framework for NVIDIA GPU kernels at the PTX level. |
+| 7 | [TensorLean/TensorLean](https://github.com/TensorLean/TensorLean) | Lean | 2026-11-24 | Formal verification framework for NVIDIA GPU kernels at the PTX level. |
 | 8 | [RightNow-AI/RightNow-GPU-Database](https://github.com/RightNow-AI/RightNow-GPU-Database) | — | 2026-11-24 | Comprehensive GPU specifications database with 2,824 GPUs across NVIDIA, AMD, and Intel |
 | 9 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | 2026-11-23 | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave th… |
 | 10 | [restatedev/restate](https://github.com/restatedev/restate) | Rust | 2026-11-23 | Restate is the platform for building resilient applications that tolerate all infrastructure faults w/o the need for a PhD. |
@@ -335,7 +335,7 @@
 | 329 | [OpenBMB/ChatDev](https://github.com/OpenBMB/ChatDev) | Python | 2026-03-30 | ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration |
 | 330 | [Xrvitd/SATO](https://github.com/Xrvitd/SATO) | Python | 2026-03-29 | Code of Strips as Tokens: Artist Mesh Generation with Native UV Segmentation. ACM Transactions on Graphics (SIGGRAPH 2026) |
 | 331 | [meituan-longcat/LongCat-Next](https://github.com/meituan-longcat/LongCat-Next) | Python | 2026-03-28 |  |
-| 332 | [OpenBMB/MiniCPM](https://github.com/OpenBMB/MiniCPM) | Jupyter Notebook | 2026-03-28 | MiniCPM5: SOTA on-device LLMs, small yet powerful. |
+| 332 | [OpenBMB/MiniCPM](https://github.com/OpenBMB/MiniCPM) | Python | 2026-03-28 | MiniCPM5: SOTA on-device LLMs, small yet powerful. |
 | 333 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | JavaScript | 2026-03-28 | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages |
 | 334 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | TypeScript | 2026-03-28 | A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility… |
 | 335 | [sgl-project/sglang-omni](https://github.com/sgl-project/sglang-omni) | Python | 2026-03-26 | High Performance Serving Runtime For Interactive Super Intelligence System |
@@ -929,7 +929,7 @@
 | 923 | [molML/peptidy](https://github.com/molML/peptidy) | Python | 2025-01-13 | The official codebase of peptidy, a peptide processing tool for machine learning. |
 | 924 | [hcengineering/platform](https://github.com/hcengineering/platform) | TypeScript | 2025-01-13 | Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion) |
 | 925 | [Kortemme-Lab/flex_ddG_tutorial](https://github.com/Kortemme-Lab/flex_ddG_tutorial) | Python | 2025-01-13 |  |
-| 926 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | 2025-01-13 | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
+| 926 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | 2025-01-13 | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
 | 927 | [NVIDIA/cosmos](https://github.com/NVIDIA/cosmos) | — | 2025-01-09 | NVIDIA Cosmos is an open platform of world models, datasets, and tools that enables developers to build Physical AI for robots, autonomous … |
 | 928 | [usnistgov/alignn](https://github.com/usnistgov/alignn) | Python | 2025-01-09 | Atomistic Line Graph Neural Network https://scholar.google.com/citations?user=9Q-tNnwAAAAJ https://www.youtube.com/@dr_k_choudhary |
 | 929 | [bbruceyuan/LLMs-Zero-to-Hero](https://github.com/bbruceyuan/LLMs-Zero-to-Hero) | Jupyter Notebook | 2025-01-07 | 从无名小卒到大模型（LLM）大英雄~ 欢迎关注后续！！！ |
@@ -1039,101 +1039,100 @@
 | 1033 | [abinthomasonline/repo2txt](https://github.com/abinthomasonline/repo2txt) | TypeScript | 2024-10-01 | Web-based tool converts GitHub repository contents into a single formatted text file |
 | 1034 | [biotite-dev/biotite](https://github.com/biotite-dev/biotite) | Python | 2024-09-30 | A comprehensive library for computational molecular biology |
 | 1035 | [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | Python | 2024-09-30 | Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Ful… |
-| 1036 | [EMI-Group/evox](https://github.com/EMI-Group/evox) | Python | 2024-09-29 | Infrastructure for evolutionary AI systems. GPU-accelerated, PyTorch-based optimization with an ecosystem of algorithm libraries, benchmark… |
-| 1037 | [baaivision/Emu3](https://github.com/baaivision/Emu3) | Python | 2024-09-29 | Next-Token Prediction is All You Need |
-| 1038 | [patrickbryant1/Umol](https://github.com/patrickbryant1/Umol) | Jupyter Notebook | 2024-09-29 | Protein-ligand structure prediction |
-| 1039 | [RosettaCommons/demos](https://github.com/RosettaCommons/demos) | Roff | 2024-09-29 | Demos of many Rosetta applications |
-| 1040 | [YuzheWangPKU/DiffPepBuilder](https://github.com/YuzheWangPKU/DiffPepBuilder) | Python | 2024-09-29 | Official repository for DiffPepBuilder and DiffPepDock tools |
-| 1041 | [srush/GPU-Puzzles](https://github.com/srush/GPU-Puzzles) | Jupyter Notebook | 2024-09-25 | Solve puzzles. Learn CUDA. |
-| 1042 | [mingchen-li/ProteinPretraining](https://github.com/mingchen-li/ProteinPretraining) | Python | 2024-09-25 | Source code of PETA: Evaluating the Impact of Protein Transfer Learning with Sub-word Tokenization on Downstream Applications. |
-| 1043 | [localsend/localsend](https://github.com/localsend/localsend) | Dart | 2024-09-24 | An open-source cross-platform alternative to AirDrop |
-| 1044 | [docmost/docmost](https://github.com/docmost/docmost) | TypeScript | 2024-09-24 | Docmost is an open-source collaborative wiki and documentation software. It is an open-source alternative to Confluence and Notion. |
-| 1045 | [OpenBMB/MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V) | Python | 2024-09-20 | See, hear, and interact on your local devices. |
-| 1046 | [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) | TypeScript | 2024-09-20 | Your AI workspace for models, agents, and productivity. |
-| 1047 | [hijkzzz/Awesome-LLM-Strawberry](https://github.com/hijkzzz/Awesome-LLM-Strawberry) | — | 2024-09-19 | A collection of LLM papers, blogs, and projects, with a focus on OpenAI o1 🍓 and reasoning techniques. |
-| 1048 | [mem-courses/notes-of-ZhangEach](https://github.com/mem-courses/notes-of-ZhangEach) | — | 2024-09-17 | ZJU / SE / ZhangEach 学长的笔记 |
-| 1049 | [microsoft/evodiff](https://github.com/microsoft/evodiff) | Python | 2024-09-17 | Generation of protein sequences and evolutionary alignments via discrete diffusion models |
-| 1050 | [uw-ipd/RoseTTAFold2](https://github.com/uw-ipd/RoseTTAFold2) | Python | 2024-09-17 |  |
-| 1051 | [element-plus/element-plus](https://github.com/element-plus/element-plus) | TypeScript | 2024-09-17 | 🎉 A Vue.js 3 UI Library made by Element team |
-| 1052 | [Kuhlman-Lab/ThermoMPNN](https://github.com/Kuhlman-Lab/ThermoMPNN) | Python | 2024-09-17 | GNN trained to predict changes in thermodynamic stability for protein point mutants |
-| 1053 | [szhan227/text2protein](https://github.com/szhan227/text2protein) | Python | 2024-09-15 | A text-to-protein backbone diffusion model. |
-| 1054 | [CosmosShadow/gptpdf](https://github.com/CosmosShadow/gptpdf) | Python | 2024-09-12 | Using GPT to parse PDF |
-| 1055 | [a-r-j/graphein](https://github.com/a-r-j/graphein) | Jupyter Notebook | 2024-09-12 | Protein Graph Library |
-| 1056 | [amyxlu/cheap-proteins](https://github.com/amyxlu/cheap-proteins) | Python | 2024-09-11 | Joint embedding of protein sequence and structure with discrete and continuous compressions of protein folding model latent spaces. http://… |
-| 1057 | [songquanpeng/one-api](https://github.com/songquanpeng/one-api) | JavaScript | 2024-09-11 | LLM API 管理 & 分发系统，支持 OpenAI、Azure、Anthropic Claude、Google Gemini、DeepSeek、字节豆包、ChatGLM、文心一言、讯飞星火、通义千问、360 智脑、腾讯混元等主流模型，统一 API 适配，可用于 key 管理… |
-| 1058 | [titipata/pubmed_parser](https://github.com/titipata/pubmed_parser) | Python | 2024-09-11 | :clipboard: A Python Parser for PubMed Open-Access XML Subset and MEDLINE XML Dataset |
-| 1059 | [chaidiscovery/chai-lab](https://github.com/chaidiscovery/chai-lab) | Python | 2024-09-11 | Chai-1, SOTA model for biomolecular structure prediction |
-| 1060 | [Illumina/PrimateAI-3D](https://github.com/Illumina/PrimateAI-3D) | Python | 2024-09-10 |  |
-| 1061 | [meta-pytorch/botorch](https://github.com/meta-pytorch/botorch) | Jupyter Notebook | 2024-09-09 | Bayesian optimization in PyTorch |
-| 1062 | [BIMK/PlatEMO](https://github.com/BIMK/PlatEMO) | MATLAB | 2024-09-06 | Evolutionary multi-objective optimization platform |
-| 1063 | [vincentfpgarcia/kNN-CUDA](https://github.com/vincentfpgarcia/kNN-CUDA) | Cuda | 2024-09-06 | Fast k nearest neighbor search using GPU |
-| 1064 | [huzecong/oi-slides](https://github.com/huzecong/oi-slides) | TeX | 2024-09-06 | 我的信息学竞赛讲课课件 |
-| 1065 | [RWKV/rwkv.cpp](https://github.com/RWKV/rwkv.cpp) | C++ | 2024-09-05 | INT4/INT5/INT8 and FP16 inference on CPU for RWKV language model |
-| 1066 | [wangxr0526/EasIFA](https://github.com/wangxr0526/EasIFA) | Jupyter Notebook | 2024-09-04 | Code of “Multi-Modal Deep Learning Enables Ultrafast and Accurate Annotation of Enzymatic Active Sites” |
-| 1067 | [NatLabRockies/EvoProtGrad](https://github.com/NatLabRockies/EvoProtGrad) | Jupyter Notebook | 2024-09-04 | Directed evolution of proteins in sequence space with gradients |
-| 1068 | [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) | Python | 2024-09-04 | DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective. |
-| 1069 | [OpenHUTB/PFC](https://github.com/OpenHUTB/PFC) | TeX | 2024-08-19 | 规划：前额叶皮层 |
-| 1070 | [OpenHUTB/neuro](https://github.com/OpenHUTB/neuro) | TeX | 2024-08-19 | 神经网络原理 |
-| 1071 | [GYee/CV_interviews_Q-A](https://github.com/GYee/CV_interviews_Q-A) | — | 2024-06-02 | CV算法岗知识点及面试问答汇总，主要分为计算机视觉、机器学习、图像处理和 C++基础四大块，一起努力向offers发起冲击！ |
-| 1072 | [hyperai/awesome-ai4s](https://github.com/hyperai/awesome-ai4s) | — | 2024-05-24 | AI for Science 论文解读合集（持续更新ing），论文/数据集/教程下载：hyper.ai |
-| 1073 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | Python | 2024-04-07 | Data validation using Python type hints |
-| 1074 | [pylelab/USalign](https://github.com/pylelab/USalign) | C++ | 2024-04-07 | Universal Structure Alignment of Monomeric and Complex Structure of Nucleic Acids and Proteins |
-| 1075 | [wang-xinyu/tensorrtx](https://github.com/wang-xinyu/tensorrtx) | C++ | 2024-04-07 | Implementation of popular deep learning networks with TensorRT network definition API |
-| 1076 | [Aabyss-Team/Ban-Hacker-IP-Plan](https://github.com/Aabyss-Team/Ban-Hacker-IP-Plan) | — | 2024-02-23 | 国内恶意IP封禁计划，还赛博空间一片朗朗乾坤 |
-| 1077 | [mattermost-community/focalboard](https://github.com/mattermost-community/focalboard) | TypeScript | 2024-02-14 | Focalboard is an open source, self-hosted alternative to Trello, Notion, and Asana. |
-| 1078 | [barricklab/LTEE-Ecoli](https://github.com/barricklab/LTEE-Ecoli) | GAP | 2024-01-26 | Genomics resources for the Long-Term Evolution Experiment with E. coli |
-| 1079 | [HySonLab/Directed_Evolution](https://github.com/HySonLab/Directed_Evolution) | Python | 2024-01-24 | Protein Design by Machine Learning guided Directed Evolution |
-| 1080 | [binary-husky/gpt_academic](https://github.com/binary-husky/gpt_academic) | Python | 2023-11-17 | 为GPT/GLM等LLM大语言模型提供实用化交互接口，特别优化论文阅读/润色/写作体验，模块化设计，支持自定义快捷按钮&函数插件，支持Python和C++等项目剖析&自译解功能，PDF/LaTex论文翻译&总结功能，支持并行问询多种LLM模型，支持chatglm3等本地模型。接… |
-| 1081 | [LazyVim/LazyVim](https://github.com/LazyVim/LazyVim) | Lua | 2023-11-16 | Neovim config for the lazy |
-| 1082 | [ossu/bioinformatics](https://github.com/ossu/bioinformatics) | — | 2023-11-14 | :microscope: Path to a free self-taught education in Bioinformatics! |
-| 1083 | [abatsakidis/PDFDeSecure](https://github.com/abatsakidis/PDFDeSecure) | C# | 2023-10-07 | An easy-to-use PDF Unlocker. Remove copy-protection from PDF files. |
-| 1084 | [OpenGene/scrnapip](https://github.com/OpenGene/scrnapip) | HTML | 2023-09-12 | A Systematic and Dynamic Pipeline for Single-Cell RNA Sequencing Analysis |
-| 1085 | [RosettaCommons/PyRosetta.notebooks](https://github.com/RosettaCommons/PyRosetta.notebooks) | Jupyter Notebook | 2023-09-11 | Jupyter Notebooks for learning the PyRosetta platform for biomolecular structure prediction and design |
-| 1086 | [NeuromatchAcademy/course-content](https://github.com/NeuromatchAcademy/course-content) | Jupyter Notebook | 2023-09-08 | NMA Computational Neuroscience course |
-| 1087 | [Peldom/papers_for_protein_design_using_DL](https://github.com/Peldom/papers_for_protein_design_using_DL) | — | 2023-08-23 | List of papers about Proteins Design using Deep Learning |
-| 1088 | [SAIL-GuoLab/annotated_deep_learning_paper_implementations](https://github.com/SAIL-GuoLab/annotated_deep_learning_paper_implementations) | — | 2023-08-22 | 🧠 Implementations/tutorials of deep learning papers with side-by-side notes; including transformers (original, xl, switch, feedback), optim… |
-| 1089 | [fengdu78/deeplearning_ai_books](https://github.com/fengdu78/deeplearning_ai_books) | HTML | 2023-08-22 | deeplearning.ai（吴恩达老师的深度学习课程笔记及资源） |
-| 1090 | [brianhie/evolocity](https://github.com/brianhie/evolocity) | Python | 2023-07-24 | Evolutionary velocity with protein language models |
-| 1091 | [Po-Hsun-Su/pytorch-ssim](https://github.com/Po-Hsun-Su/pytorch-ssim) | Python | 2023-07-24 | pytorch structural similarity (SSIM) loss |
-| 1092 | [zjhellofss/kuiperdatawhale](https://github.com/zjhellofss/kuiperdatawhale) | C++ | 2023-06-02 |  |
-| 1093 | [kexinchu/English-Study](https://github.com/kexinchu/English-Study) | — | 2023-02-23 | 雅思备考 |
-| 1094 | [BKHao/BGAL](https://github.com/BKHao/BGAL) | C++ | 2022-12-25 |  |
-| 1095 | [Dev-XYS/Algorithms](https://github.com/Dev-XYS/Algorithms) | C++ | 2022-09-11 | 全面的算法代码仓库 |
-| 1096 | [Reamd7/notion-zh_CN](https://github.com/Reamd7/notion-zh_CN) | JavaScript | 2022-09-11 | notion 中文化 |
-| 1097 | [jidiai/SummerCourse2022](https://github.com/jidiai/SummerCourse2022) | Python | 2022-08-15 |  |
-| 1098 | [Lcollection/SDFMU-Beamer](https://github.com/Lcollection/SDFMU-Beamer) | TeX | 2022-06-05 |  |
-| 1099 | [rmlzy/my-ebook](https://github.com/rmlzy/my-ebook) | — | 2021-09-17 | 我收集的电子书, 主要是软件开发方向 |
-| 1100 | [memset0/memset0](https://github.com/memset0/memset0) | TypeScript | 2021-09-08 | Hi 👋 memset0 here! |
-| 1101 | [lancetw/ebook-1](https://github.com/lancetw/ebook-1) | — | 2021-02-02 | A collection of classic computer science books from Internet |
-| 1102 | [Lcollection/Learn-Github-Repository](https://github.com/Lcollection/Learn-Github-Repository) | C++ | 2021-02-02 | 用以学习Git基本操作的一个实例库，上传一些乱七八糟的东西 |
-| 1103 | [desktop/desktop](https://github.com/desktop/desktop) | TypeScript | 2020-11-16 | Focus on what matters instead of fighting with Git. |
-| 1104 | [ipcjs/oh-my-userscripts](https://github.com/ipcjs/oh-my-userscripts) | JavaScript | 2020-02-05 | 我的油猴脚本仓库 |
-| 1105 | [zjdx1998/seucourseshare](https://github.com/zjdx1998/seucourseshare) | — | 2020-01-31 | 东南大学课程共享计划 |
-| 1106 | [jmxwzy/wzy-s-database](https://github.com/jmxwzy/wzy-s-database) | Java | 2020-01-30 | Do you like what you see? |
-| 1107 | [PKUanonym/REKCARC-TSC-UHT](https://github.com/PKUanonym/REKCARC-TSC-UHT) | HTML | 2019-07-21 | 清华大学计算机系课程攻略 Guidance for courses in Department of Computer Science and Technology, Tsinghua University |
-| 1108 | [openai/gym](https://github.com/openai/gym) | Python | 2018-12-02 | A toolkit for developing and comparing reinforcement learning algorithms. |
-| 1109 | [chxuan/vimplus](https://github.com/chxuan/vimplus) | Vim script | 2018-11-28 | :rocket:An automatic configuration program for vim |
-| 1110 | [flutterchina/gitme](https://github.com/flutterchina/gitme) | — | 2018-11-28 | Flutter开发的一款Github客户端。 A Github client APP developed with Flutter, and It both supports Android and iOS. |
-| 1111 | [ctf-wiki/ctf-wiki](https://github.com/ctf-wiki/ctf-wiki) | Python | 2018-10-21 | Come and join us, we need you! |
-| 1112 | [OI-wiki/OI-wiki](https://github.com/OI-wiki/OI-wiki) | TypeScript | 2018-10-21 | :star2: Wiki of OI / ICPC for everyone. （某大型游戏线上攻略，内含炫酷算术魔法） |
-| 1113 | [trinitrotofu/BZPRO](https://github.com/trinitrotofu/BZPRO) | HTML | 2018-09-30 | BZOJ离线题库 附赠下载器一枚 |
-| 1114 | [microsoft/MS-DOS](https://github.com/microsoft/MS-DOS) | Assembly | 2018-09-29 | The original sources of MS-DOS 1.25, 2.0, and 4.0 for reference purposes |
-| 1115 | [abc1763613206/ACNoCode](https://github.com/abc1763613206/ACNoCode) | Dockerfile | 2018-08-26 | AC No Code 是偷懒者最好的在OJ中写代码AC的方式: Write nothing; submit nowhere. |
-| 1116 | [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) | TypeScript | 2018-08-20 | 🧡 Everything is RSSible |
-| 1117 | [webview/webview](https://github.com/webview/webview) | C++ | 2018-08-20 | Tiny cross-platform webview library for C/C++. Uses WebKit (GTK/Cocoa) and Edge WebView2 (Windows). |
-| 1118 | [brijeshb42/monaco-vim](https://github.com/brijeshb42/monaco-vim) | TypeScript | 2018-08-20 | VIM keybindings for monaco editor |
-| 1119 | [jzwalk/TeStore](https://github.com/jzwalk/TeStore) | PHP | 2018-08-20 | 插件仓库插件 for Typecho 1.1 |
-| 1120 | [liberalisman/iOS-InterviewQuestion-collection](https://github.com/liberalisman/iOS-InterviewQuestion-collection) | Objective-C | 2018-08-19 | iOS 开发者在面试过程中，常见的一些面试题，建议尽量弄懂了原理，并且多实践。 |
-| 1121 | [Accelerider/BaiduPanDownloadWinform](https://github.com/Accelerider/BaiduPanDownloadWinform) | C# | 2018-08-19 | 百度网盘不限速下载工具 |
-| 1122 | [Ovilia/moonight](https://github.com/Ovilia/moonight) | TypeScript | 2018-08-19 | 音频手绘可视化 - 今夜月色真美 |
-| 1123 | [Clearwavelet/luogugu](https://github.com/Clearwavelet/luogugu) | C++ | 2018-08-19 | Make Luogu Gugu |
-| 1124 | [Cee/Shinshi](https://github.com/Cee/Shinshi) | Swift | 2018-08-06 | 紳（hen）士（tai） |
-| 1125 | [justjavac/the-front-end-knowledge-you-may-not-know](https://github.com/justjavac/the-front-end-knowledge-you-may-not-know) | — | 2018-08-03 | :innocent: 你可能不知道的前端知识点 |
-| 1126 | [windstormeye/Bonfire](https://github.com/windstormeye/Bonfire) | Swift | 2018-08-03 | 🔒 为社会安全做一些微小的努力 |
-| 1127 | [wusb/slide-ruler](https://github.com/wusb/slide-ruler) | JavaScript | 2018-08-03 | 📏 Slide Ruler 滑尺数值选择器 |
-| 1128 | [jactor-sue/Deepin-Apps-Installation](https://github.com/jactor-sue/Deepin-Apps-Installation) | Shell | 2018-08-03 | 本仓库介绍如何在基于Ubuntu的系统上安装Deepin移植的软件。This repo shows how to install apps packaged by Deepin. |
-| 1129 | [alsotang/node-lessons](https://github.com/alsotang/node-lessons) | JavaScript | 2018-08-03 | :closed_book:《Node.js 包教不包会》 by alsotang |
-| 1130 | [xCss/Valine](https://github.com/xCss/Valine) | JavaScript | 2018-08-03 | A fast, simple & powerful comment system. |
-| 1131 | [dark-flames/hackinit-read-share](https://github.com/dark-flames/hackinit-read-share) | CSS | 2018-07-22 | hack.init() project read-share |
-| 1132 | [QingdaoU/OnlineJudge](https://github.com/QingdaoU/OnlineJudge) | Python | 2018-03-01 | Open source online judge based on Vue, Django and Docker. \| 青岛大学开源 Online Judge \| QQ群 496710125 \| admin@qduoj.com |
-| 1133 | [FreeCodeCampChina/freecodecamp.cn](https://github.com/FreeCodeCampChina/freecodecamp.cn) | CSS | 2017-08-22 | FCC China open source codebase and curriculum. Learn to code and help nonprofits. |
+| 1036 | [baaivision/Emu3](https://github.com/baaivision/Emu3) | Python | 2024-09-29 | Next-Token Prediction is All You Need |
+| 1037 | [patrickbryant1/Umol](https://github.com/patrickbryant1/Umol) | Jupyter Notebook | 2024-09-29 | Protein-ligand structure prediction |
+| 1038 | [RosettaCommons/demos](https://github.com/RosettaCommons/demos) | Roff | 2024-09-29 | Demos of many Rosetta applications |
+| 1039 | [YuzheWangPKU/DiffPepBuilder](https://github.com/YuzheWangPKU/DiffPepBuilder) | Python | 2024-09-29 | Official repository for DiffPepBuilder and DiffPepDock tools |
+| 1040 | [srush/GPU-Puzzles](https://github.com/srush/GPU-Puzzles) | Jupyter Notebook | 2024-09-25 | Solve puzzles. Learn CUDA. |
+| 1041 | [mingchen-li/ProteinPretraining](https://github.com/mingchen-li/ProteinPretraining) | Python | 2024-09-25 | Source code of PETA: Evaluating the Impact of Protein Transfer Learning with Sub-word Tokenization on Downstream Applications. |
+| 1042 | [localsend/localsend](https://github.com/localsend/localsend) | Dart | 2024-09-24 | An open-source cross-platform alternative to AirDrop |
+| 1043 | [docmost/docmost](https://github.com/docmost/docmost) | TypeScript | 2024-09-24 | Docmost is an open-source collaborative wiki and documentation software. It is an open-source alternative to Confluence and Notion. |
+| 1044 | [OpenBMB/MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V) | Python | 2024-09-20 | See, hear, and interact on your local devices. |
+| 1045 | [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) | TypeScript | 2024-09-20 | Your AI workspace for models, agents, and productivity. |
+| 1046 | [hijkzzz/Awesome-LLM-Strawberry](https://github.com/hijkzzz/Awesome-LLM-Strawberry) | — | 2024-09-19 | A collection of LLM papers, blogs, and projects, with a focus on OpenAI o1 🍓 and reasoning techniques. |
+| 1047 | [mem-courses/notes-of-ZhangEach](https://github.com/mem-courses/notes-of-ZhangEach) | — | 2024-09-17 | ZJU / SE / ZhangEach 学长的笔记 |
+| 1048 | [microsoft/evodiff](https://github.com/microsoft/evodiff) | Python | 2024-09-17 | Generation of protein sequences and evolutionary alignments via discrete diffusion models |
+| 1049 | [uw-ipd/RoseTTAFold2](https://github.com/uw-ipd/RoseTTAFold2) | Python | 2024-09-17 |  |
+| 1050 | [element-plus/element-plus](https://github.com/element-plus/element-plus) | TypeScript | 2024-09-17 | 🎉 A Vue.js 3 UI Library made by Element team |
+| 1051 | [Kuhlman-Lab/ThermoMPNN](https://github.com/Kuhlman-Lab/ThermoMPNN) | Python | 2024-09-17 | GNN trained to predict changes in thermodynamic stability for protein point mutants |
+| 1052 | [szhan227/text2protein](https://github.com/szhan227/text2protein) | Python | 2024-09-15 | A text-to-protein backbone diffusion model. |
+| 1053 | [CosmosShadow/gptpdf](https://github.com/CosmosShadow/gptpdf) | Python | 2024-09-12 | Using GPT to parse PDF |
+| 1054 | [a-r-j/graphein](https://github.com/a-r-j/graphein) | Jupyter Notebook | 2024-09-12 | Protein Graph Library |
+| 1055 | [amyxlu/cheap-proteins](https://github.com/amyxlu/cheap-proteins) | Python | 2024-09-11 | Joint embedding of protein sequence and structure with discrete and continuous compressions of protein folding model latent spaces. http://… |
+| 1056 | [songquanpeng/one-api](https://github.com/songquanpeng/one-api) | JavaScript | 2024-09-11 | LLM API 管理 & 分发系统，支持 OpenAI、Azure、Anthropic Claude、Google Gemini、DeepSeek、字节豆包、ChatGLM、文心一言、讯飞星火、通义千问、360 智脑、腾讯混元等主流模型，统一 API 适配，可用于 key 管理… |
+| 1057 | [titipata/pubmed_parser](https://github.com/titipata/pubmed_parser) | Python | 2024-09-11 | :clipboard: A Python Parser for PubMed Open-Access XML Subset and MEDLINE XML Dataset |
+| 1058 | [chaidiscovery/chai-lab](https://github.com/chaidiscovery/chai-lab) | Python | 2024-09-11 | Chai-1, SOTA model for biomolecular structure prediction |
+| 1059 | [Illumina/PrimateAI-3D](https://github.com/Illumina/PrimateAI-3D) | Python | 2024-09-10 |  |
+| 1060 | [meta-pytorch/botorch](https://github.com/meta-pytorch/botorch) | Jupyter Notebook | 2024-09-09 | Bayesian optimization in PyTorch |
+| 1061 | [BIMK/PlatEMO](https://github.com/BIMK/PlatEMO) | MATLAB | 2024-09-06 | Evolutionary multi-objective optimization platform |
+| 1062 | [vincentfpgarcia/kNN-CUDA](https://github.com/vincentfpgarcia/kNN-CUDA) | Cuda | 2024-09-06 | Fast k nearest neighbor search using GPU |
+| 1063 | [huzecong/oi-slides](https://github.com/huzecong/oi-slides) | TeX | 2024-09-06 | 我的信息学竞赛讲课课件 |
+| 1064 | [RWKV/rwkv.cpp](https://github.com/RWKV/rwkv.cpp) | C++ | 2024-09-05 | INT4/INT5/INT8 and FP16 inference on CPU for RWKV language model |
+| 1065 | [wangxr0526/EasIFA](https://github.com/wangxr0526/EasIFA) | Jupyter Notebook | 2024-09-04 | Code of “Multi-Modal Deep Learning Enables Ultrafast and Accurate Annotation of Enzymatic Active Sites” |
+| 1066 | [NatLabRockies/EvoProtGrad](https://github.com/NatLabRockies/EvoProtGrad) | Jupyter Notebook | 2024-09-04 | Directed evolution of proteins in sequence space with gradients |
+| 1067 | [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed) | Python | 2024-09-04 | DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective. |
+| 1068 | [OpenHUTB/PFC](https://github.com/OpenHUTB/PFC) | TeX | 2024-08-19 | 规划：前额叶皮层 |
+| 1069 | [OpenHUTB/neuro](https://github.com/OpenHUTB/neuro) | TeX | 2024-08-19 | 神经网络原理 |
+| 1070 | [GYee/CV_interviews_Q-A](https://github.com/GYee/CV_interviews_Q-A) | — | 2024-06-02 | CV算法岗知识点及面试问答汇总，主要分为计算机视觉、机器学习、图像处理和 C++基础四大块，一起努力向offers发起冲击！ |
+| 1071 | [hyperai/awesome-ai4s](https://github.com/hyperai/awesome-ai4s) | — | 2024-05-24 | AI for Science 论文解读合集（持续更新ing），论文/数据集/教程下载：hyper.ai |
+| 1072 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | Python | 2024-04-07 | Data validation using Python type hints |
+| 1073 | [pylelab/USalign](https://github.com/pylelab/USalign) | C++ | 2024-04-07 | Universal Structure Alignment of Monomeric and Complex Structure of Nucleic Acids and Proteins |
+| 1074 | [wang-xinyu/tensorrtx](https://github.com/wang-xinyu/tensorrtx) | C++ | 2024-04-07 | Implementation of popular deep learning networks with TensorRT network definition API |
+| 1075 | [Aabyss-Team/Ban-Hacker-IP-Plan](https://github.com/Aabyss-Team/Ban-Hacker-IP-Plan) | — | 2024-02-23 | 国内恶意IP封禁计划，还赛博空间一片朗朗乾坤 |
+| 1076 | [mattermost-community/focalboard](https://github.com/mattermost-community/focalboard) | TypeScript | 2024-02-14 | Focalboard is an open source, self-hosted alternative to Trello, Notion, and Asana. |
+| 1077 | [barricklab/LTEE-Ecoli](https://github.com/barricklab/LTEE-Ecoli) | GAP | 2024-01-26 | Genomics resources for the Long-Term Evolution Experiment with E. coli |
+| 1078 | [HySonLab/Directed_Evolution](https://github.com/HySonLab/Directed_Evolution) | Python | 2024-01-24 | Protein Design by Machine Learning guided Directed Evolution |
+| 1079 | [binary-husky/gpt_academic](https://github.com/binary-husky/gpt_academic) | Python | 2023-11-17 | 为GPT/GLM等LLM大语言模型提供实用化交互接口，特别优化论文阅读/润色/写作体验，模块化设计，支持自定义快捷按钮&函数插件，支持Python和C++等项目剖析&自译解功能，PDF/LaTex论文翻译&总结功能，支持并行问询多种LLM模型，支持chatglm3等本地模型。接… |
+| 1080 | [LazyVim/LazyVim](https://github.com/LazyVim/LazyVim) | Lua | 2023-11-16 | Neovim config for the lazy |
+| 1081 | [ossu/bioinformatics](https://github.com/ossu/bioinformatics) | — | 2023-11-14 | :microscope: Path to a free self-taught education in Bioinformatics! |
+| 1082 | [abatsakidis/PDFDeSecure](https://github.com/abatsakidis/PDFDeSecure) | C# | 2023-10-07 | An easy-to-use PDF Unlocker. Remove copy-protection from PDF files. |
+| 1083 | [OpenGene/scrnapip](https://github.com/OpenGene/scrnapip) | HTML | 2023-09-12 | A Systematic and Dynamic Pipeline for Single-Cell RNA Sequencing Analysis |
+| 1084 | [RosettaCommons/PyRosetta.notebooks](https://github.com/RosettaCommons/PyRosetta.notebooks) | Jupyter Notebook | 2023-09-11 | Jupyter Notebooks for learning the PyRosetta platform for biomolecular structure prediction and design |
+| 1085 | [NeuromatchAcademy/course-content](https://github.com/NeuromatchAcademy/course-content) | Jupyter Notebook | 2023-09-08 | NMA Computational Neuroscience course |
+| 1086 | [Peldom/papers_for_protein_design_using_DL](https://github.com/Peldom/papers_for_protein_design_using_DL) | — | 2023-08-23 | List of papers about Proteins Design using Deep Learning |
+| 1087 | [SAIL-GuoLab/annotated_deep_learning_paper_implementations](https://github.com/SAIL-GuoLab/annotated_deep_learning_paper_implementations) | — | 2023-08-22 | 🧠 Implementations/tutorials of deep learning papers with side-by-side notes; including transformers (original, xl, switch, feedback), optim… |
+| 1088 | [fengdu78/deeplearning_ai_books](https://github.com/fengdu78/deeplearning_ai_books) | HTML | 2023-08-22 | deeplearning.ai（吴恩达老师的深度学习课程笔记及资源） |
+| 1089 | [brianhie/evolocity](https://github.com/brianhie/evolocity) | Python | 2023-07-24 | Evolutionary velocity with protein language models |
+| 1090 | [Po-Hsun-Su/pytorch-ssim](https://github.com/Po-Hsun-Su/pytorch-ssim) | Python | 2023-07-24 | pytorch structural similarity (SSIM) loss |
+| 1091 | [zjhellofss/kuiperdatawhale](https://github.com/zjhellofss/kuiperdatawhale) | C++ | 2023-06-02 |  |
+| 1092 | [kexinchu/English-Study](https://github.com/kexinchu/English-Study) | — | 2023-02-23 | 雅思备考 |
+| 1093 | [BKHao/BGAL](https://github.com/BKHao/BGAL) | C++ | 2022-12-25 |  |
+| 1094 | [Dev-XYS/Algorithms](https://github.com/Dev-XYS/Algorithms) | C++ | 2022-09-11 | 全面的算法代码仓库 |
+| 1095 | [Reamd7/notion-zh_CN](https://github.com/Reamd7/notion-zh_CN) | JavaScript | 2022-09-11 | notion 中文化 |
+| 1096 | [jidiai/SummerCourse2022](https://github.com/jidiai/SummerCourse2022) | Python | 2022-08-15 |  |
+| 1097 | [Lcollection/SDFMU-Beamer](https://github.com/Lcollection/SDFMU-Beamer) | TeX | 2022-06-05 |  |
+| 1098 | [rmlzy/my-ebook](https://github.com/rmlzy/my-ebook) | — | 2021-09-17 | 我收集的电子书, 主要是软件开发方向 |
+| 1099 | [memset0/memset0](https://github.com/memset0/memset0) | TypeScript | 2021-09-08 | Hi 👋 memset0 here! |
+| 1100 | [lancetw/ebook-1](https://github.com/lancetw/ebook-1) | — | 2021-02-02 | A collection of classic computer science books from Internet |
+| 1101 | [Lcollection/Learn-Github-Repository](https://github.com/Lcollection/Learn-Github-Repository) | C++ | 2021-02-02 | 用以学习Git基本操作的一个实例库，上传一些乱七八糟的东西 |
+| 1102 | [desktop/desktop](https://github.com/desktop/desktop) | TypeScript | 2020-11-16 | Focus on what matters instead of fighting with Git. |
+| 1103 | [ipcjs/oh-my-userscripts](https://github.com/ipcjs/oh-my-userscripts) | JavaScript | 2020-02-05 | 我的油猴脚本仓库 |
+| 1104 | [zjdx1998/seucourseshare](https://github.com/zjdx1998/seucourseshare) | — | 2020-01-31 | 东南大学课程共享计划 |
+| 1105 | [jmxwzy/wzy-s-database](https://github.com/jmxwzy/wzy-s-database) | Java | 2020-01-30 | Do you like what you see? |
+| 1106 | [PKUanonym/REKCARC-TSC-UHT](https://github.com/PKUanonym/REKCARC-TSC-UHT) | HTML | 2019-07-21 | 清华大学计算机系课程攻略 Guidance for courses in Department of Computer Science and Technology, Tsinghua University |
+| 1107 | [openai/gym](https://github.com/openai/gym) | Python | 2018-12-02 | A toolkit for developing and comparing reinforcement learning algorithms. |
+| 1108 | [chxuan/vimplus](https://github.com/chxuan/vimplus) | Vim script | 2018-11-28 | :rocket:An automatic configuration program for vim |
+| 1109 | [flutterchina/gitme](https://github.com/flutterchina/gitme) | — | 2018-11-28 | Flutter开发的一款Github客户端。 A Github client APP developed with Flutter, and It both supports Android and iOS. |
+| 1110 | [ctf-wiki/ctf-wiki](https://github.com/ctf-wiki/ctf-wiki) | Python | 2018-10-21 | Come and join us, we need you! |
+| 1111 | [OI-wiki/OI-wiki](https://github.com/OI-wiki/OI-wiki) | TypeScript | 2018-10-21 | :star2: Wiki of OI / ICPC for everyone. （某大型游戏线上攻略，内含炫酷算术魔法） |
+| 1112 | [trinitrotofu/BZPRO](https://github.com/trinitrotofu/BZPRO) | HTML | 2018-09-30 | BZOJ离线题库 附赠下载器一枚 |
+| 1113 | [microsoft/MS-DOS](https://github.com/microsoft/MS-DOS) | Assembly | 2018-09-29 | The original sources of MS-DOS 1.25, 2.0, and 4.0 for reference purposes |
+| 1114 | [abc1763613206/ACNoCode](https://github.com/abc1763613206/ACNoCode) | Dockerfile | 2018-08-26 | AC No Code 是偷懒者最好的在OJ中写代码AC的方式: Write nothing; submit nowhere. |
+| 1115 | [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) | TypeScript | 2018-08-20 | 🧡 Everything is RSSible |
+| 1116 | [webview/webview](https://github.com/webview/webview) | C++ | 2018-08-20 | Tiny cross-platform webview library for C/C++. Uses WebKit (GTK/Cocoa) and Edge WebView2 (Windows). |
+| 1117 | [brijeshb42/monaco-vim](https://github.com/brijeshb42/monaco-vim) | TypeScript | 2018-08-20 | VIM keybindings for monaco editor |
+| 1118 | [jzwalk/TeStore](https://github.com/jzwalk/TeStore) | PHP | 2018-08-20 | 插件仓库插件 for Typecho 1.1 |
+| 1119 | [liberalisman/iOS-InterviewQuestion-collection](https://github.com/liberalisman/iOS-InterviewQuestion-collection) | Objective-C | 2018-08-19 | iOS 开发者在面试过程中，常见的一些面试题，建议尽量弄懂了原理，并且多实践。 |
+| 1120 | [Accelerider/BaiduPanDownloadWinform](https://github.com/Accelerider/BaiduPanDownloadWinform) | C# | 2018-08-19 | 百度网盘不限速下载工具 |
+| 1121 | [Ovilia/moonight](https://github.com/Ovilia/moonight) | TypeScript | 2018-08-19 | 音频手绘可视化 - 今夜月色真美 |
+| 1122 | [Clearwavelet/luogugu](https://github.com/Clearwavelet/luogugu) | C++ | 2018-08-19 | Make Luogu Gugu |
+| 1123 | [Cee/Shinshi](https://github.com/Cee/Shinshi) | Swift | 2018-08-06 | 紳（hen）士（tai） |
+| 1124 | [justjavac/the-front-end-knowledge-you-may-not-know](https://github.com/justjavac/the-front-end-knowledge-you-may-not-know) | — | 2018-08-03 | :innocent: 你可能不知道的前端知识点 |
+| 1125 | [windstormeye/Bonfire](https://github.com/windstormeye/Bonfire) | Swift | 2018-08-03 | 🔒 为社会安全做一些微小的努力 |
+| 1126 | [wusb/slide-ruler](https://github.com/wusb/slide-ruler) | JavaScript | 2018-08-03 | 📏 Slide Ruler 滑尺数值选择器 |
+| 1127 | [jactor-sue/Deepin-Apps-Installation](https://github.com/jactor-sue/Deepin-Apps-Installation) | Shell | 2018-08-03 | 本仓库介绍如何在基于Ubuntu的系统上安装Deepin移植的软件。This repo shows how to install apps packaged by Deepin. |
+| 1128 | [alsotang/node-lessons](https://github.com/alsotang/node-lessons) | JavaScript | 2018-08-03 | :closed_book:《Node.js 包教不包会》 by alsotang |
+| 1129 | [xCss/Valine](https://github.com/xCss/Valine) | JavaScript | 2018-08-03 | A fast, simple & powerful comment system. |
+| 1130 | [dark-flames/hackinit-read-share](https://github.com/dark-flames/hackinit-read-share) | CSS | 2018-07-22 | hack.init() project read-share |
+| 1131 | [QingdaoU/OnlineJudge](https://github.com/QingdaoU/OnlineJudge) | Python | 2018-03-01 | Open source online judge based on Vue, Django and Docker. \| 青岛大学开源 Online Judge \| QQ群 496710125 \| admin@qduoj.com |
+| 1132 | [FreeCodeCampChina/freecodecamp.cn](https://github.com/FreeCodeCampChina/freecodecamp.cn) | CSS | 2017-08-22 | FCC China open source codebase and curriculum. Learn to code and help nonprofits. |

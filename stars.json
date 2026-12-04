@@ -1,6 +1,6 @@
 {
   "username": "Lcollection",
-  "count": 1133,
+  "count": 1132,
   "repositories": [
     {
       "full_name": "Tencent-Hunyuan/UniRL",
@@ -96,7 +96,7 @@
       "full_name": "TensorLean/TensorLean",
       "url": "https://github.com/TensorLean/TensorLean",
       "description": "Formal verification framework for NVIDIA GPU kernels at the  PTX level.",
-      "language": null,
+      "language": "Lean",
       "topics": [],
       "starred_at": "2026-11-24T09:13:59Z",
       "archived": false,
@@ -4968,7 +4968,7 @@
       "full_name": "OpenBMB/MiniCPM",
       "url": "https://github.com/OpenBMB/MiniCPM",
       "description": "MiniCPM5: SOTA on-device LLMs, small yet powerful.",
-      "language": "Jupyter Notebook",
+      "language": "Python",
       "topics": [],
       "starred_at": "2026-03-28T07:00:37Z",
       "archived": false,
@@ -14087,7 +14087,7 @@
     {
       "full_name": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "topics": [
         "agent",
@@ -15741,29 +15741,6 @@
         "web-scraping"
       ],
       "starred_at": "2024-09-30T05:12:21Z",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "full_name": "EMI-Group/evox",
-      "url": "https://github.com/EMI-Group/evox",
-      "description": "Infrastructure for evolutionary AI systems. GPU-accelerated, PyTorch-based optimization with an ecosystem of algorithm libraries, benchmarks, and tools.",
-      "language": "Python",
-      "topics": [
-        "benchmarking",
-        "black-box-optimization",
-        "evolutionary-ai",
-        "evolutionary-algorithms",
-        "evolutionary-computation",
-        "evolutionary-reinforcement-learning",
-        "genetic-programming",
-        "gpu-acceleration",
-        "multi-objective-optimization",
-        "neural-architecture-search",
-        "neuroevolution",
-        "pytorch"
-      ],
-      "starred_at": "2024-09-29T14:16:31Z",
       "archived": false,
       "fork": false
     },
