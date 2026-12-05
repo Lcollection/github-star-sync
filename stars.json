@@ -1,7 +1,55 @@
 {
   "username": "Lcollection",
-  "count": 1132,
+  "count": 1135,
   "repositories": [
+    {
+      "full_name": "huggingface/hf-containers",
+      "url": "https://github.com/huggingface/hf-containers",
+      "description": "Fast build, push, pull and run of container images on the Hugging Face registry (cr.hf.co), as an hf CLI extension",
+      "language": "Rust",
+      "topics": [
+        "hf-extension"
+      ],
+      "starred_at": "2026-12-04T10:29:30Z",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "54yyyu/nano-protein-viewer",
+      "url": "https://github.com/54yyyu/nano-protein-viewer",
+      "description": "A simple but powerful VSCode extension for visualizing protein structures using the Molstar framework.",
+      "language": "HTML",
+      "topics": [
+        "cursor-extension",
+        "molstar",
+        "protein-structure",
+        "visualization-tools",
+        "vscode-extension"
+      ],
+      "starred_at": "2026-12-04T07:28:57Z",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "molstar/molstar",
+      "url": "https://github.com/molstar/molstar",
+      "description": "A comprehensive macromolecular library",
+      "language": "TypeScript",
+      "topics": [
+        "global-illumination",
+        "immersive-ar",
+        "molecular-graphics",
+        "scientific-visualization",
+        "virtual-reality",
+        "web-graphics",
+        "webgl",
+        "webgl2",
+        "webxr"
+      ],
+      "starred_at": "2026-12-04T07:28:35Z",
+      "archived": false,
+      "fork": false
+    },
     {
       "full_name": "Tencent-Hunyuan/UniRL",
       "url": "https://github.com/Tencent-Hunyuan/UniRL",
@@ -804,7 +852,7 @@
     {
       "full_name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -3532,11 +3580,11 @@
     {
       "full_name": "NanmiCoder/MediaCrawler",
       "url": "https://github.com/NanmiCoder/MediaCrawler",
-      "description": "小红书笔记 | 评论爬虫、抖音视频 | 评论爬虫、快手视频 | 评论爬虫、B 站视频 ｜ 评论爬虫、微博帖子 ｜ 评论爬虫、百度贴吧帖子 ｜ 百度贴吧评论回复爬虫  | 知乎问答文章｜评论爬虫",
-      "language": "Python",
+      "description": "该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted.",
+      "language": null,
       "topics": [],
       "starred_at": "2026-05-09T10:48:27Z",
-      "archived": false,
+      "archived": true,
       "fork": false
     },
     {
