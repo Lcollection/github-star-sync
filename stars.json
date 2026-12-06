@@ -852,7 +852,7 @@
     {
       "full_name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -9181,10 +9181,10 @@
       "description": "An easy-to-use framework for large scale recommendation algorithms.",
       "language": "Python",
       "topics": [
-        "deepfm",
         "din",
         "dlrm",
         "dssm",
+        "genrec",
         "hstu",
         "mind",
         "multi-task-learning",

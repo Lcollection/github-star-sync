@@ -63,7 +63,7 @@
 | 57 | [SakanaAI/AI-Scientist-v3](https://github.com/SakanaAI/AI-Scientist-v3) | Python | 2026-10-15 | The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery |
 | 58 | [Trinkle23897/karaoke](https://github.com/Trinkle23897/karaoke) | Python | 2026-10-15 | 一个包含地球上所有能唱的歌的免费KTV |
 | 59 | [xqy2006/ModelTrace](https://github.com/xqy2006/ModelTrace) | JavaScript | 2026-10-14 | 主动探测模型归因 |
-| 60 | [morluto/rea](https://github.com/morluto/rea) | TypeScript | 2026-10-12 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/GkcryMn… |
+| 60 | [morluto/rea](https://github.com/morluto/rea) | TypeScript | 2026-10-12 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools |
 | 61 | [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | TypeScript | 2026-10-12 | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. |
 | 62 | [studio-lumi-h/little-lumi-sdk](https://github.com/studio-lumi-h/little-lumi-sdk) | HTML | 2026-10-11 | Little LUMI Model 플러그인 SDK — 문서·예제·도구. Plugin SDK for Little LUMI Model: build Java plugins for the desktop mascot. |
 | 63 | [storytold/lightcraft](https://github.com/storytold/lightcraft) | Rust | 2026-10-09 | LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust |
