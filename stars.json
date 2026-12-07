@@ -157,7 +157,7 @@
       "language": null,
       "topics": [],
       "starred_at": "2026-11-24T06:04:41Z",
-      "archived": false,
+      "archived": true,
       "fork": false
     },
     {
@@ -1842,9 +1842,30 @@
     {
       "full_name": "gnekt/My-Brain-Is-Full-Crew",
       "url": "https://github.com/gnekt/My-Brain-Is-Full-Crew",
-      "description": "Built by a PhD whose memory was failing, whose diet was a mess, and whose anxiety had its own agenda. Most second brain tools ignore the fact that your brain doesn't work in isolation: your body and your mental health are part of the system too. This crew handles all three: knowledge, nutrition, and mental wellness.",
+      "description": "Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.",
       "language": "Shell",
-      "topics": [],
+      "topics": [
+        "adhd",
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "brain-dump",
+        "claude-code",
+        "codex-cli",
+        "knowledge-management",
+        "llm-agents",
+        "markdown",
+        "mcp",
+        "multi-agent",
+        "obsidian",
+        "opencode",
+        "para-method",
+        "personal-knowledge-management",
+        "pkm",
+        "productivity",
+        "second-brain",
+        "zettelkasten"
+      ],
       "starred_at": "2026-08-09T13:53:40Z",
       "archived": false,
       "fork": false
@@ -6205,7 +6226,7 @@
         "rust"
       ],
       "starred_at": "2026-03-02T05:26:53Z",
-      "archived": false,
+      "archived": true,
       "fork": false
     },
     {
@@ -8905,6 +8926,9 @@
         "cpp",
         "d2x",
         "exercises",
+        "mcpp",
+        "mcpp-community",
+        "mcpplibs",
         "modern-cpp",
         "open-source",
         "tutorial",

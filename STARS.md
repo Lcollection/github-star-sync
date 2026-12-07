@@ -130,7 +130,7 @@
 | 124 | [BirolLab/straglr](https://github.com/BirolLab/straglr) | Python | 2026-08-09 | Tandem repeat expansion detection or genotyping from long-read alignments |
 | 125 | [tursodatabase/turso](https://github.com/tursodatabase/turso) | Rust | 2026-08-09 | A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases. |
 | 126 | [Infer-Lab/inferlab-showcase](https://github.com/Infer-Lab/inferlab-showcase) | — | 2026-08-09 | An official CUDA showcase of reproducible vLLM and SGLang serving workflows with InferLab. |
-| 127 | [gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew) | Shell | 2026-08-09 | Built by a PhD whose memory was failing, whose diet was a mess, and whose anxiety had its own agenda. Most second brain tools ignore the fa… |
+| 127 | [gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew) | Shell | 2026-08-09 | Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, l… |
 | 128 | [astral-sh/setup-uv](https://github.com/astral-sh/setup-uv) | TypeScript | 2026-08-07 | Set up your GitHub Actions workflow with a specific version of https://docs.astral.sh/uv/ |
 | 129 | [NVIDIA-NeMo/ProRL-Agent-Server](https://github.com/NVIDIA-NeMo/ProRL-Agent-Server) | Python | 2026-08-06 | Agentic RL on Any Harness at Scale |
 | 130 | [imsai-sh/zhuzhiliao](https://github.com/imsai-sh/zhuzhiliao) | HTML | 2026-08-06 | 竹知了 —— 一转就哇哇叫的传统玩具，Web 模拟版。零依赖单文件，真实录音采样，移动端优先。 |
