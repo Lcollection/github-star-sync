@@ -366,7 +366,7 @@
 | 360 | [xgbj/sparse-mask-attention](https://github.com/xgbj/sparse-mask-attention) | Python | 2026-03-18 | 高性能短序列稀疏Mask Attention CUDA算子，针对&lt;1K序列+75%稀疏度优化 |
 | 361 | [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) | Java | 2026-03-18 | PDF Parser for AI-ready data. Automate PDF accessibility. Open-source. |
 | 362 | [NVIDIA-BioNeMo/Proteina-Complexa](https://github.com/NVIDIA-BioNeMo/Proteina-Complexa) | Python | 2026-03-17 | Generative model for protein binder design for protein and small molecule targets. Combines a pretrained flow-based generative model (built… |
-| 363 | [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) | TypeScript | 2026-03-17 | Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference |
+| 363 | [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) | Rust | 2026-03-17 | Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference |
 | 364 | [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | Python | 2026-03-16 | 🔬 Harness Vibe Research with Self-evolving AI Scientists |
 | 365 | [looplj/axonhub](https://github.com/looplj/axonhub) | Go | 2026-03-16 | ⚡️ Open-source AI Gateway — Use any SDK to call 100+ LLMs. Built-in failover, load balancing, cost control & end-to-end tracing. |
 | 366 | [z-lab/paroquant](https://github.com/z-lab/paroquant) | Python | 2026-03-16 | [ICLR 2026] ParoQuant: Pairwise Rotation Quantization for Efficient Reasoning LLM Inference |
@@ -933,7 +933,7 @@
 | 927 | [hcengineering/platform](https://github.com/hcengineering/platform) | TypeScript | 2025-01-13 | Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion) |
 | 928 | [Kortemme-Lab/flex_ddG_tutorial](https://github.com/Kortemme-Lab/flex_ddG_tutorial) | Python | 2025-01-13 |  |
 | 929 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | 2025-01-13 | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
-| 930 | [NVIDIA/cosmos](https://github.com/NVIDIA/cosmos) | — | 2025-01-09 | NVIDIA Cosmos is an open platform of world models, datasets, and tools that enables developers to build Physical AI for robots, autonomous … |
+| 930 | [NVIDIA/cosmos](https://github.com/NVIDIA/cosmos) | Python | 2025-01-09 | NVIDIA Cosmos is an open platform of world models, datasets, and tools that enables developers to build Physical AI for robots, autonomous … |
 | 931 | [usnistgov/alignn](https://github.com/usnistgov/alignn) | Python | 2025-01-09 | Atomistic Line Graph Neural Network https://scholar.google.com/citations?user=9Q-tNnwAAAAJ https://www.youtube.com/@dr_k_choudhary |
 | 932 | [bbruceyuan/LLMs-Zero-to-Hero](https://github.com/bbruceyuan/LLMs-Zero-to-Hero) | Jupyter Notebook | 2025-01-07 | 从无名小卒到大模型（LLM）大英雄~ 欢迎关注后续！！！ |
 | 933 | [luost26/diffab](https://github.com/luost26/diffab) | Python | 2025-01-07 | ✌🏻 Antigen-Specific Antibody Design and Optimization with Diffusion-Based Generative Models for Protein Structures (NeurIPS 2022) |

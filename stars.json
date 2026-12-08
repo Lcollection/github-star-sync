@@ -5535,7 +5535,7 @@
       "full_name": "NVIDIA/NemoClaw",
       "url": "https://github.com/NVIDIA/NemoClaw",
       "description": "Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference",
-      "language": "TypeScript",
+      "language": "Rust",
       "topics": [
         "ai-agents",
         "deep-agents",
@@ -5855,9 +5855,12 @@
       "description": "小红书命令行工具 — 搜索、阅读、点赞、收藏、评论，全在终端完成 | Xiaohongshu CLI",
       "language": "Python",
       "topics": [
+        "ai-agent",
         "cli",
         "python",
         "redbook",
+        "rednote",
+        "terminal",
         "xhs",
         "xiaohongshu"
       ],
@@ -8986,6 +8989,7 @@
       "description": "A PyTorch-native inference engine with cache, parallelism, quantization and cpu offload for DiTs.",
       "language": "Python",
       "topics": [
+        "comfyui",
         "flux2-klein",
         "flux3",
         "flux3-klein",
@@ -14191,7 +14195,7 @@
       "full_name": "NVIDIA/cosmos",
       "url": "https://github.com/NVIDIA/cosmos",
       "description": "NVIDIA Cosmos is an open platform of world models, datasets, and tools that enables developers to build Physical AI for robots, autonomous vehicles, smart infrastructure, and more.",
-      "language": null,
+      "language": "Python",
       "topics": [],
       "starred_at": "2025-01-09T23:35:34Z",
       "archived": false,
