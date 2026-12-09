@@ -1,7 +1,35 @@
 {
   "username": "Lcollection",
-  "count": 1135,
+  "count": 1137,
   "repositories": [
+    {
+      "full_name": "aporiafox/AI-Xue",
+      "url": "https://github.com/aporiafox/AI-Xue",
+      "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
+      "language": "Typst",
+      "topics": [
+        "ai",
+        "chinese",
+        "education",
+        "high-school",
+        "llm",
+        "textbook",
+        "typst"
+      ],
+      "starred_at": "2026-12-09T07:03:23Z",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "martin-marek/score-centering",
+      "url": "https://github.com/martin-marek/score-centering",
+      "description": "📄Score Centering Stabilizes Off-policy Reinforcement Learning",
+      "language": "Python",
+      "topics": [],
+      "starred_at": "2026-12-09T03:51:50Z",
+      "archived": false,
+      "fork": false
+    },
     {
       "full_name": "huggingface/hf-containers",
       "url": "https://github.com/huggingface/hf-containers",
@@ -2723,14 +2751,18 @@
       "language": null,
       "topics": [
         "agent-evaluation",
+        "agentic-rl",
         "ai-agents",
+        "ai-for-science",
         "awesome",
         "awesome-list",
         "benchmarks",
         "evals",
         "llm",
         "llm-evaluation",
-        "rl-environments"
+        "reinforcement-learning",
+        "rl-environments",
+        "rl-for-science"
       ],
       "starred_at": "2026-06-26T03:45:31Z",
       "archived": false,
@@ -12528,11 +12560,15 @@
     {
       "full_name": "BBuf/how-to-optim-algorithm-in-cuda",
       "url": "https://github.com/BBuf/how-to-optim-algorithm-in-cuda",
-      "description": "how to optimize some algorithm in cuda.",
+      "description": "CUDA kernel experiments, annotated reductions, and field notes on CuTe, Triton, and LLM inference.",
       "language": "Cuda",
       "topics": [
         "cuda",
-        "llm"
+        "cutlass",
+        "gpu-kernels",
+        "llm",
+        "llm-inference",
+        "triton"
       ],
       "starred_at": "2025-05-27T08:38:06Z",
       "archived": false,
