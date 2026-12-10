@@ -267,7 +267,7 @@
 | 261 | [overspace-labs/Karma](https://github.com/overspace-labs/Karma) | Rust | 2026-04-29 | Karma 是一款隐私优先的桌面应用，用于检测和脱敏个人身份信息（PII），基于 OpenAI Privacy Filter 模型。所有 AI 推理完全在本地设备上运行——您的数据永远不会离开您的设备。 |
 | 262 | [warpdotdev/warp](https://github.com/warpdotdev/warp) | Rust | 2026-04-29 | Warp is an agentic development environment, born out of the terminal. |
 | 263 | [changyeyu/LLM-RL-Visualized](https://github.com/changyeyu/LLM-RL-Visualized) | Python | 2026-04-29 | 🌟100+ 原创 LLM / RL 原理图📚，《大模型算法》作者巨献！💥（100+ LLM/RL Algorithm Maps ） |
-| 264 | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | Python | 2026-04-29 | 数字生命卡兹克开源的 AI Skills 合集 \| Agent Skills: leader（帮你定义目标）, neat-freak 洁癖, hv-analysis, khazix-writer & more — Claude Code, Codex & 40+ agents |
+| 264 | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | Python | 2026-04-29 | 数字生命卡兹克开源的 AI Skills 合集 \| agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ a… |
 | 265 | [yaojingang/GEOLab](https://github.com/yaojingang/GEOLab) | HTML | 2026-04-29 | GEO research library for papers, datasets, white papers, experiments, and high-quality articles. |
 | 266 | [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | Python | 2026-04-28 | Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since … |
 | 267 | [Multi-V-VM/GPUOS](https://github.com/Multi-V-VM/GPUOS) | TeX | 2026-04-28 | Share your GPU without MIG or MPS |
@@ -366,7 +366,7 @@
 | 360 | [NVIDIA-BioNeMo/boltz-cp](https://github.com/NVIDIA-BioNeMo/boltz-cp) | Python | 2026-03-19 | Context Parallelism Code for Boltz-2 |
 | 361 | [trevin-creator/autoresearch-mlx](https://github.com/trevin-creator/autoresearch-mlx) | Python | 2026-03-19 | Apple Silicon (MLX) port of Karpathy's autoresearch — autonomous AI research loops on Mac, no PyTorch required. |
 | 362 | [xgbj/sparse-mask-attention](https://github.com/xgbj/sparse-mask-attention) | Python | 2026-03-18 | 高性能短序列稀疏Mask Attention CUDA算子，针对&lt;1K序列+75%稀疏度优化 |
-| 363 | [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) | Java | 2026-03-18 | PDF Parser for AI-ready data. Automate PDF accessibility. Open-source. |
+| 363 | [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) | Java | 2026-03-18 | PDF Parser for AI-ready data. Open-source. |
 | 364 | [NVIDIA-BioNeMo/Proteina-Complexa](https://github.com/NVIDIA-BioNeMo/Proteina-Complexa) | Python | 2026-03-17 | Generative model for protein binder design for protein and small molecule targets. Combines a pretrained flow-based generative model (built… |
 | 365 | [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw) | Rust | 2026-03-17 | Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference |
 | 366 | [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) | Python | 2026-03-16 | 🔬 Harness Vibe Research with Self-evolving AI Scientists |
@@ -624,7 +624,7 @@
 | 618 | [NVIDIA/CUDALibrarySamples](https://github.com/NVIDIA/CUDALibrarySamples) | Cuda | 2025-11-17 | CUDA Library Samples |
 | 619 | [mit-han-lab/flash-moba](https://github.com/mit-han-lab/flash-moba) | C++ | 2025-11-17 |  |
 | 620 | [cncf/presentations](https://github.com/cncf/presentations) | Go | 2025-11-16 | 📊 Presentations from the CNCF community to share and reuse |
-| 621 | [cncf/curriculum](https://github.com/cncf/curriculum) | — | 2025-11-15 | 📚Open Source Curriculum for CNCF Certification Courses |
+| 621 | [cncf/curriculum](https://github.com/cncf/curriculum) | — | 2025-11-15 | 📚 Exam curricula for CNCF certifications: the domains, weightings and competencies each exam covers |
 | 622 | [llm-d/llm-d](https://github.com/llm-d/llm-d) | Python | 2025-11-15 | State of the art inference performance with modern accelerators on Kubernetes |
 | 623 | [Project-HAMi/HAMi](https://github.com/Project-HAMi/HAMi) | Go | 2025-11-15 | Heterogeneous GPU Sharing on Kubernetes |
 | 624 | [kubeedge/kubeedge](https://github.com/kubeedge/kubeedge) | Go | 2025-11-15 | Kubernetes Native Edge Computing Framework (project under CNCF) |

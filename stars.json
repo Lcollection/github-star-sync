@@ -191,7 +191,7 @@
     {
       "full_name": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
       "language": "Rust",
       "topics": [
         "agent-skills",
@@ -3992,7 +3992,7 @@
     {
       "full_name": "KKKKhazix/khazix-skills",
       "url": "https://github.com/KKKKhazix/khazix-skills",
-      "description": "数字生命卡兹克开源的 AI Skills 合集 | Agent Skills: leader（帮你定义目标）, neat-freak 洁癖, hv-analysis, khazix-writer & more — Claude Code, Codex & 40+ agents",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -4350,14 +4350,26 @@
       "description": "X/Twitter automation toolkit: scrapers, CLI and an MCP server with approval-gated write actions, no paid API.",
       "language": "HTML",
       "topics": [
+        "ai-agents",
         "automation",
+        "browser-automation",
         "claude-code-plugin",
+        "cli",
+        "javascript",
         "mcp-server",
         "model-context-protocol",
+        "n8n",
+        "nodejs",
         "puppeteer",
+        "scraper",
+        "social-media-automation",
         "twitter",
+        "twitter-api",
+        "twitter-automation",
         "twitter-scraper",
-        "x"
+        "web-scraping",
+        "x",
+        "x-api"
       ],
       "starred_at": "2026-04-21T08:37:07Z",
       "archived": false,
@@ -5525,29 +5537,21 @@
     {
       "full_name": "opendataloader-project/opendataloader-pdf",
       "url": "https://github.com/opendataloader-project/opendataloader-pdf",
-      "description": "PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.",
+      "description": "PDF Parser for AI-ready data. Open-source.",
       "language": "Java",
       "topics": [
-        "a11y",
-        "accessibility",
         "ai",
         "bounding-box",
         "document-parsing",
-        "eaa",
         "html",
         "json",
         "markdown",
         "ocr",
-        "ocr-recognition",
         "pdf",
-        "pdf-accessibility",
         "pdf-converter",
         "pdf-extraction",
         "pdf-parser",
-        "pdf-ua",
-        "rag",
-        "tables",
-        "tagged-pdf"
+        "rag"
       ],
       "starred_at": "2026-03-18T04:00:19Z",
       "archived": false,
@@ -6865,8 +6869,7 @@
         "jetbrains",
         "language-server",
         "mcp-server",
-        "programming",
-        "vibe-coding"
+        "programming"
       ],
       "starred_at": "2026-02-09T15:11:15Z",
       "archived": false,
@@ -6879,7 +6882,7 @@
       "language": "Python",
       "topics": [],
       "starred_at": "2026-02-08T15:28:27Z",
-      "archived": false,
+      "archived": true,
       "fork": false
     },
     {
@@ -9546,7 +9549,7 @@
     {
       "full_name": "cncf/curriculum",
       "url": "https://github.com/cncf/curriculum",
-      "description": "📚Open Source Curriculum for CNCF Certification Courses",
+      "description": "📚 Exam curricula for CNCF certifications: the domains, weightings and competencies each exam covers",
       "language": null,
       "topics": [
         "cncf"
