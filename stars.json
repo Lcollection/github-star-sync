@@ -1,6 +1,6 @@
 {
   "username": "Lcollection",
-  "count": 1137,
+  "count": 1135,
   "repositories": [
     {
       "full_name": "aporiafox/AI-Xue",
@@ -278,22 +278,6 @@
         "version-controlled-database"
       ],
       "starred_at": "2026-11-23T03:43:31Z",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "full_name": "BGI-shenzhen/LDBlockShow",
-      "url": "https://github.com/BGI-shenzhen/LDBlockShow",
-      "description": "LDBlockShow: a fast and convenient tool for visualizing linkage disequilibrium and haplotype blocks based on VCF files",
-      "language": "Perl",
-      "topics": [
-        "gwas",
-        "ld",
-        "ld-block",
-        "ld-heatmap",
-        "linkage-disequilibria"
-      ],
-      "starred_at": "2026-11-20T05:14:10Z",
       "archived": false,
       "fork": false
     },
@@ -3464,7 +3448,7 @@
     {
       "full_name": "crynta/terax-ai",
       "url": "https://github.com/crynta/terax-ai",
-      "description": "Lightweight (7MB) terminal-first AI-native development environment",
+      "description": "Lightweight (7MB) terminal-first agentic development environment",
       "language": "TypeScript",
       "topics": [
         "agents",
@@ -3473,8 +3457,8 @@
         "libghostty",
         "linux",
         "macos",
-        "reactjs",
         "rust",
+        "solidjs",
         "tauri",
         "terminal",
         "webgpu",
@@ -5544,13 +5528,18 @@
         "bounding-box",
         "document-parsing",
         "html",
+        "java",
         "json",
+        "llm",
         "markdown",
         "ocr",
+        "opendataloader",
+        "opendataloader-pdf",
         "pdf",
         "pdf-converter",
         "pdf-extraction",
         "pdf-parser",
+        "python",
         "rag"
       ],
       "starred_at": "2026-03-18T04:00:19Z",
@@ -8568,7 +8557,7 @@
     {
       "full_name": "simstudioai/sim",
       "url": "https://github.com/simstudioai/sim",
-      "description": "Sim is the collaborative workspace to build, deploy, and monitor AI agents and workflows. Used by 100,000+ builders.",
+      "description": "Sim translates company workflows into background agents. It automates the business processes best suited for AI agents.",
       "language": "TypeScript",
       "topics": [
         "agent-workflow",
@@ -12230,12 +12219,18 @@
     {
       "full_name": "NVIDIA/Megatron-LM",
       "url": "https://github.com/NVIDIA/Megatron-LM",
-      "description": "Ongoing research training transformer models at scale",
+      "description": "Framework for distributed pre-training and post-training of generative AI models.",
       "language": "Python",
       "topics": [
+        "distributed-training",
+        "generative-ai",
         "large-language-models",
-        "model-para",
-        "transformers"
+        "mixture-of-experts",
+        "model-parallelism",
+        "multimodal",
+        "reinforcement-learning",
+        "transformers",
+        "vision-language-model"
       ],
       "starred_at": "2025-06-25T10:33:35Z",
       "archived": false,
@@ -12486,20 +12481,6 @@
       "fork": false
     },
     {
-      "full_name": "alibaba/ROLL",
-      "url": "https://github.com/alibaba/ROLL",
-      "description": "An Efficient and User-Friendly Scaling Library for Reinforcement Learning with Large Language Models",
-      "language": "Python",
-      "topics": [
-        "agentic",
-        "rlhf",
-        "rlvr"
-      ],
-      "starred_at": "2025-05-31T08:04:58Z",
-      "archived": false,
-      "fork": false
-    },
-    {
       "full_name": "jennyzzt/dgm",
       "url": "https://github.com/jennyzzt/dgm",
       "description": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents",
@@ -12634,7 +12615,7 @@
     {
       "full_name": "xming521/WeClone",
       "url": "https://github.com/xming521/WeClone",
-      "description": "Build a portrait of your life. Assistants that know you better. Clones that sound more like you.",
+      "description": "AI that feels more human. Clones that sound more like you. Assistants that know you better. 让 AI 更有活人感，让分身更像你，让助手更懂你",
       "language": "Python",
       "topics": [
         "agent",
