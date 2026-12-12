@@ -692,7 +692,7 @@
     {
       "full_name": "Ephemeral-AI-Lab/layerfs",
       "url": "https://github.com/Ephemeral-AI-Lab/layerfs",
-      "description": "Ephemeral Workspaces, durable shared history. LayerFS gives every agent a complete, writable filesystem Workspace over shared committed history, without copying the base. Agents work in parallel, commit what changed as deduplicated checkpoints, then branch, rewind or merge. Try it with LayerFS × DSH.",
+      "description": "Ephemeral Workspaces, durable shared history. LayerFS gives every agent a complete, writable filesystem Workspace over shared committed history, without copying the base. Agents work in parallel, commit what changed as deduplicated checkpoints, then branch, rewind or merge. ",
       "language": "Rust",
       "topics": [
         "agent-infrastructure",
@@ -5140,6 +5140,7 @@
         "artificial-intelligence",
         "automation",
         "bot",
+        "codex",
         "command-line",
         "data-science",
         "dsh",
@@ -5149,7 +5150,6 @@
         "llms",
         "nlp",
         "osint",
-        "polymarket",
         "python3",
         "reddit",
         "terminal",
@@ -7760,7 +7760,7 @@
     {
       "full_name": "OthmanAdi/planning-with-files",
       "url": "https://github.com/OthmanAdi/planning-with-files",
-      "description": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.",
+      "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
       "language": "Shell",
       "topics": [
         "agent-skills",
@@ -11976,6 +11976,7 @@
       "topics": [
         "agent",
         "finance",
+        "investment",
         "llm",
         "multiagent",
         "trading"
