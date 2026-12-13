@@ -171,7 +171,7 @@
     {
       "full_name": "TensorLean/TensorLean",
       "url": "https://github.com/TensorLean/TensorLean",
-      "description": "Formal verification framework for NVIDIA GPU kernels at the  PTX level.",
+      "description": "Formal verification framework for GPU kernels at the PTX level.",
       "language": "Lean",
       "topics": [],
       "starred_at": "2026-11-24T09:13:59Z",
@@ -191,7 +191,7 @@
     {
       "full_name": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
+      "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "language": "Rust",
       "topics": [
         "agent-skills",
@@ -604,17 +604,22 @@
     {
       "full_name": "anhao/ai-pose-gallery-zh",
       "url": "https://github.com/anhao/ai-pose-gallery-zh",
-      "description": "中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊",
+      "description": "Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & ComfyUI Custom Node Plugin — Pose, Costume & Portrait 3-in-1 studio with OpenAI GPT Image, Gemini, PixAI & ComfyUI support (中文 / EN / ไทย)",
       "language": "TypeScript",
       "topics": [
         "ai-art",
         "chinese",
         "cloudflare-pages",
+        "cloudflare-workers",
+        "comfyui",
         "gallery",
         "i18n",
+        "openai",
         "pose",
+        "react",
         "reference-images",
-        "static-site"
+        "static-site",
+        "typescript"
       ],
       "starred_at": "2026-10-30T04:57:41Z",
       "archived": false,
@@ -7304,7 +7309,7 @@
       "full_name": "anomalyco/opencode",
       "url": "https://github.com/anomalyco/opencode",
       "description": "The open source coding agent.",
-      "language": "TypeScript",
+      "language": "Rust",
       "topics": [],
       "starred_at": "2026-01-26T07:31:15Z",
       "archived": false,
@@ -10875,7 +10880,7 @@
         "sandbox"
       ],
       "starred_at": "2025-08-31T11:26:51Z",
-      "archived": false,
+      "archived": true,
       "fork": false
     },
     {

@@ -15,9 +15,9 @@
 | 9 | [NVIDIA-BioNeMo/BioReason-Pro-2](https://github.com/NVIDIA-BioNeMo/BioReason-Pro-2) | Python | 2026-11-30 | BioReason-Pro 2: Multimodal Reasoning LLM for Protein Function Prediction |
 | 10 | [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) | Python | 2026-11-26 | A CLI for interacting with Google Colab runtimes |
 | 11 | [google-antigravity/antigravity-sdk-python](https://github.com/google-antigravity/antigravity-sdk-python) | Python | 2026-11-25 | A Python library for building AI agents that leverage the full power of Google Antigravity. |
-| 12 | [TensorLean/TensorLean](https://github.com/TensorLean/TensorLean) | Lean | 2026-11-24 | Formal verification framework for NVIDIA GPU kernels at the PTX level. |
+| 12 | [TensorLean/TensorLean](https://github.com/TensorLean/TensorLean) | Lean | 2026-11-24 | Formal verification framework for GPU kernels at the PTX level. |
 | 13 | [RightNow-AI/RightNow-GPU-Database](https://github.com/RightNow-AI/RightNow-GPU-Database) | — | 2026-11-24 | Comprehensive GPU specifications database with 2,824 GPUs across NVIDIA, AMD, and Intel |
-| 14 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | 2026-11-23 | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave th… |
+| 14 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | 2026-11-23 | Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved… |
 | 15 | [restatedev/restate](https://github.com/restatedev/restate) | Rust | 2026-11-23 | Restate is the platform for building resilient applications that tolerate all infrastructure faults w/o the need for a PhD. |
 | 16 | [facebookresearch/faiss](https://github.com/facebookresearch/faiss) | C++ | 2026-11-23 | A library for efficient similarity search and clustering of dense vectors. |
 | 17 | [dolthub/dolt](https://github.com/dolthub/dolt) | Go | 2026-11-23 | Dolt – Git for Data |
@@ -43,7 +43,7 @@
 | 37 | [dsx-ai-factory/nvke](https://github.com/dsx-ai-factory/nvke) | Go | 2026-10-30 | NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal. |
 | 38 | [Blackwellboy/model-serving-minefield](https://github.com/Blackwellboy/model-serving-minefield) | Python | 2026-10-30 | Community registry of LLM serving-path traps that produce confidently wrong measurements: templates, tool parsers, reasoning fields, quant … |
 | 39 | [NVlabs/cuFuzz](https://github.com/NVlabs/cuFuzz) | Python | 2026-10-30 | A GPU-oriented coverage-guided fuzzer for userland CUDA applications |
-| 40 | [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | TypeScript | 2026-10-30 | 中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊 |
+| 40 | [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | TypeScript | 2026-10-30 | Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & ComfyUI Custom Node Plugin — Pose, Costume & Portrait 3-in-1 s… |
 | 41 | [eagle-hq/EAGLE-4](https://github.com/eagle-hq/EAGLE-4) | Python | 2026-10-27 | Official Inference Code of EAGLE-4 |
 | 42 | [pallavi-shekhar/ai-engineering-interview-questions-company-wise](https://github.com/pallavi-shekhar/ai-engineering-interview-questions-company-wise) | Markdown | 2026-10-26 | Your Cheat Sheet For AI Engineering Interviews at Top AI Companies - Questions and Answers. |
 | 43 | [breezeblue-ai/breeze-tts](https://github.com/breezeblue-ai/breeze-tts) | Python | 2026-10-25 | Official PyTorch inference for Breeze TTS 2 |
@@ -472,7 +472,7 @@
 | 466 | [meta-pytorch/torchtune](https://github.com/meta-pytorch/torchtune) | Python | 2026-01-29 | PyTorch native post-training library |
 | 467 | [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) | C# | 2026-01-29 | Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts,… |
 | 468 | [sysuexam/SYSU-Exam](https://github.com/sysuexam/SYSU-Exam) | — | 2026-01-27 | 收集整理SYSU期末考试卷子、资料 |
-| 469 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | TypeScript | 2026-01-26 | The open source coding agent. |
+| 469 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | Rust | 2026-01-26 | The open source coding agent. |
 | 470 | [miantiao-me/cloud-code](https://github.com/miantiao-me/cloud-code) | TypeScript | 2026-01-26 | Cloud Code (Cloudflare + OpenCode), running OpenCode on Cloudflare to build a dedicated cloud Agent for you. |
 | 471 | [flashinfer-ai/flashinfer-bench-starter-kit](https://github.com/flashinfer-ai/flashinfer-bench-starter-kit) | Python | 2026-01-26 | FlashInfer Bench @ MLSys 2026: Building AI agents to write high performance GPU kernels |
 | 472 | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | Java | 2026-01-25 | Free and Open Source, Distributed, RESTful Search Engine |
