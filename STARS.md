@@ -229,7 +229,7 @@
 | 223 | [sablin39/tilelang-cuda-skills](https://github.com/sablin39/tilelang-cuda-skills) | Python | 2026-05-20 | Skills for writing tilelang and debugging with CUDA toolkits. |
 | 224 | [chatclimate-ai/ParseStudio](https://github.com/chatclimate-ai/ParseStudio) | Python | 2026-05-18 | python package to parse pdfs with different parsers |
 | 225 | [iamgio/quarkdown](https://github.com/iamgio/quarkdown) | Kotlin | 2026-05-18 | 🪐 Markdown with superpowers: from ideas to papers, presentations, websites, books, and knowledge bases. |
-| 226 | [wotakumoe/wotaku](https://github.com/wotakumoe/wotaku) | TypeScript | 2026-05-17 | An otaku index for everything! ⭐ Star the project if you like it! |
+| 226 | [wotakumoe/wotaku](https://github.com/wotakumoe/wotaku) | Vue | 2026-05-17 | An otaku index for everything! ⭐ Star the project if you like it! |
 | 227 | [Normation/rudder](https://github.com/Normation/rudder) | Scala | 2026-05-17 | Rudder is a configuration and security automation platform. Manage your Cloud, hybrid or on-premises infrastructure in a simple, scalable a… |
 | 228 | [WeianMao/triattention](https://github.com/WeianMao/triattention) | Python | 2026-05-16 | TriAttention — Efficient long reasoning with trigonometric KV cache compression. Enables OpenClaw local deployment on memory-constrained GP… |
 | 229 | [Acris/hexo-theme-shiro](https://github.com/Acris/hexo-theme-shiro) | JavaScript | 2026-05-14 | A pure and simple theme for Hexo. |
