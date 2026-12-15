@@ -4,84 +4,84 @@
 
 | # | Repository | Language | Starred (UTC) | Description |
 | ---: | --- | --- | --- | --- |
-| 1 | [aporiafox/AI-Xue](https://github.com/aporiafox/AI-Xue) | Typst | 2026-12-09 | Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bou… |
-| 2 | [martin-marek/score-centering](https://github.com/martin-marek/score-centering) | Python | 2026-12-09 | 📄Score Centering Stabilizes Off-policy Reinforcement Learning |
-| 3 | [huggingface/hf-containers](https://github.com/huggingface/hf-containers) | Rust | 2026-12-04 | Fast build, push, pull and run of container images on the Hugging Face registry (cr.hf.co), as an hf CLI extension |
-| 4 | [54yyyu/nano-protein-viewer](https://github.com/54yyyu/nano-protein-viewer) | HTML | 2026-12-04 | A simple but powerful VSCode extension for visualizing protein structures using the Molstar framework. |
-| 5 | [molstar/molstar](https://github.com/molstar/molstar) | TypeScript | 2026-12-04 | A comprehensive macromolecular library |
-| 6 | [Tencent-Hunyuan/UniRL](https://github.com/Tencent-Hunyuan/UniRL) | Python | 2026-12-02 | UniRL is a Framework for Unified Multimodal Model Reinforcement Learning |
-| 7 | [RLinf/RLinf](https://github.com/RLinf/RLinf) | Python | 2026-12-02 | RLinf: Reinforcement Learning Infrastructure for Embodied and Agentic AI |
-| 8 | [LumineResearch/Lumine2](https://github.com/LumineResearch/Lumine2) | Python | 2026-12-02 |  |
-| 9 | [NVIDIA-BioNeMo/BioReason-Pro-2](https://github.com/NVIDIA-BioNeMo/BioReason-Pro-2) | Python | 2026-11-30 | BioReason-Pro 2: Multimodal Reasoning LLM for Protein Function Prediction |
-| 10 | [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) | Python | 2026-11-26 | A CLI for interacting with Google Colab runtimes |
-| 11 | [google-antigravity/antigravity-sdk-python](https://github.com/google-antigravity/antigravity-sdk-python) | Python | 2026-11-25 | A Python library for building AI agents that leverage the full power of Google Antigravity. |
-| 12 | [TensorLean/TensorLean](https://github.com/TensorLean/TensorLean) | Lean | 2026-11-24 | Formal verification framework for GPU kernels at the PTX level. |
-| 13 | [RightNow-AI/RightNow-GPU-Database](https://github.com/RightNow-AI/RightNow-GPU-Database) | — | 2026-11-24 | Comprehensive GPU specifications database with 2,824 GPUs across NVIDIA, AMD, and Intel |
-| 14 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | 2026-11-23 | Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved… |
-| 15 | [restatedev/restate](https://github.com/restatedev/restate) | Rust | 2026-11-23 | Restate is the platform for building resilient applications that tolerate all infrastructure faults w/o the need for a PhD. |
-| 16 | [facebookresearch/faiss](https://github.com/facebookresearch/faiss) | C++ | 2026-11-23 | A library for efficient similarity search and clustering of dense vectors. |
-| 17 | [dolthub/dolt](https://github.com/dolthub/dolt) | Go | 2026-11-23 | Dolt – Git for Data |
-| 18 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | 2026-11-20 | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated… |
-| 19 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | 2026-11-20 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27… |
-| 20 | [Alrightlone/stroke-by-stroke](https://github.com/Alrightlone/stroke-by-stroke) | HTML | 2026-11-20 | Repaint any picture stroke by stroke, with a brush written in code. |
-| 21 | [ZTE-AICloud/Co-Sight](https://github.com/ZTE-AICloud/Co-Sight) | Python | 2026-11-19 |  |
-| 22 | [linux-do/mapp-developer-guide](https://github.com/linux-do/mapp-developer-guide) | JavaScript | 2026-11-19 |  |
-| 23 | [mit-han-lab/pear](https://github.com/mit-han-lab/pear) | Python | 2026-11-17 | Training Reasoning Models in Simulation to Natively Use Real Robots |
-| 24 | [supabase/supabase](https://github.com/supabase/supabase) | TypeScript | 2026-11-16 | The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications. |
-| 25 | [kubeflow/trainer](https://github.com/kubeflow/trainer) | Go | 2026-11-16 | Distributed AI Model Training and LLM Fine-Tuning on Kubernetes |
-| 26 | [zhuconv/herdr-config](https://github.com/zhuconv/herdr-config) | JavaScript | 2026-11-13 |  |
-| 27 | [OpenRSI-Foundation/OpenRSI-Index](https://github.com/OpenRSI-Foundation/OpenRSI-Index) | Python | 2026-11-12 |  |
-| 28 | [Butterfingrz/DeepEP-Ascend](https://github.com/Butterfingrz/DeepEP-Ascend) | C++ | 2026-11-11 | A high-performance communication library for machine learning training and inference on Huawei Ascend NPUs. |
-| 29 | [02hyc/IdeaEval](https://github.com/02hyc/IdeaEval) | Python | 2026-11-11 | IdeaEval: impact-oriented evaluation of scientific hypothesis generation — benchmark, evaluator, and ideation baselines |
-| 30 | [NVIDIA/pyxis](https://github.com/NVIDIA/pyxis) | C | 2026-11-09 | Container plugin for Slurm Workload Manager |
-| 31 | [PrimeIntellect-ai/prime-rl](https://github.com/PrimeIntellect-ai/prime-rl) | Python | 2026-11-09 | Agentic RL Training at Scale |
-| 32 | [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) | Python | 2026-11-05 | Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generatio… |
-| 33 | [meta-pytorch/comms_viz](https://github.com/meta-pytorch/comms_viz) | Rust | 2026-11-05 | comms_viz is an analysis tool for PyTorch-based distributed training runs, aggregating profiling artifacts across GPU ranks to provide stra… |
-| 34 | [StargazerX0/SpecPilot](https://github.com/StargazerX0/SpecPilot) | Python | 2026-11-04 | SpecPilot: Autonomous Algorithm Discovery and Systems Optimization for Speculative Decoding |
-| 35 | [molence/Mol-1](https://github.com/molence/Mol-1) | Python | 2026-11-03 | Open Frontier Biomolecular Intelligence |
-| 36 | [leggedrobotics/rsl_rl](https://github.com/leggedrobotics/rsl_rl) | Python | 2026-10-30 | A fast and simple implementation of learning algorithms for robotics. |
-| 37 | [dsx-ai-factory/nvke](https://github.com/dsx-ai-factory/nvke) | Go | 2026-10-30 | NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal. |
-| 38 | [Blackwellboy/model-serving-minefield](https://github.com/Blackwellboy/model-serving-minefield) | Python | 2026-10-30 | Community registry of LLM serving-path traps that produce confidently wrong measurements: templates, tool parsers, reasoning fields, quant … |
-| 39 | [NVlabs/cuFuzz](https://github.com/NVlabs/cuFuzz) | Python | 2026-10-30 | A GPU-oriented coverage-guided fuzzer for userland CUDA applications |
-| 40 | [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | TypeScript | 2026-10-30 | Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & ComfyUI Custom Node Plugin — Pose, Costume & Portrait 3-in-1 s… |
-| 41 | [eagle-hq/EAGLE-4](https://github.com/eagle-hq/EAGLE-4) | Python | 2026-10-27 | Official Inference Code of EAGLE-4 |
-| 42 | [pallavi-shekhar/ai-engineering-interview-questions-company-wise](https://github.com/pallavi-shekhar/ai-engineering-interview-questions-company-wise) | Markdown | 2026-10-26 | Your Cheat Sheet For AI Engineering Interviews at Top AI Companies - Questions and Answers. |
-| 43 | [breezeblue-ai/breeze-tts](https://github.com/breezeblue-ai/breeze-tts) | Python | 2026-10-25 | Official PyTorch inference for Breeze TTS 2 |
-| 44 | [algebra-MCX/DeepInfer-Lab](https://github.com/algebra-MCX/DeepInfer-Lab) | Python | 2026-10-23 | An open lab for DeepInfer systems research, correctness validation, and end-to-end optimization |
-| 45 | [microsoft/bioemu2](https://github.com/microsoft/bioemu2) | Python | 2026-10-22 |  |
-| 46 | [Ephemeral-AI-Lab/layerfs](https://github.com/Ephemeral-AI-Lab/layerfs) | Rust | 2026-10-22 | Ephemeral Workspaces, durable shared history. LayerFS gives every agent a complete, writable filesystem Workspace over shared committed his… |
-| 47 | [aliyun/ai-agent-handbook](https://github.com/aliyun/ai-agent-handbook) | JavaScript | 2026-10-22 | A practical guide to building enterprise AI agents across their full lifecycle. |
-| 48 | [vllm-project/vllm-torchtpu](https://github.com/vllm-project/vllm-torchtpu) | Python | 2026-10-22 |  |
-| 49 | [RosettaCommons/RFD4-Proteina](https://github.com/RosettaCommons/RFD4-Proteina) | Python | 2026-10-21 | Generative biopolymer design with rich conditioning. |
-| 50 | [deepseek-ai/deepseek-recipe](https://github.com/deepseek-ai/deepseek-recipe) | Rust | 2026-10-20 |  |
-| 51 | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | Python | 2026-10-20 | DeepInfer: High-performance, large-scale inference framework for DeepSeek models |
-| 52 | [mdaines/viz-js](https://github.com/mdaines/viz-js) | JavaScript | 2026-10-19 | Graphviz in your browser |
-| 53 | [TreapGoGo/deepseek-whale-girl](https://github.com/TreapGoGo/deepseek-whale-girl) | HTML | 2026-10-18 | 由社区共同维护的鲸鱼娘二创资源库，整理角色参考图、生成提示词、社区作品与相关项目，为创作者提供方便易用的参考与灵感。本项目为非官方社区项目，不代表 DeepSeek 官方立场。 |
-| 54 | [netease-uuyc/uuremote-integration-guide](https://github.com/netease-uuyc/uuremote-integration-guide) | Swift | 2026-10-16 | 把 UU 远程远控能力接入你的 App —— 设备绑定与发起远控的 URL Scheme 协议说明，覆盖全屏与画中画模式，含 iOS / Android 示例代码与完整错误码。 |
-| 55 | [RosettaCommons/chaperone](https://github.com/RosettaCommons/chaperone) | Python | 2026-10-16 | A unified framework for making structural biology tools interoperable. |
-| 56 | [RosettaCommons/tmol](https://github.com/RosettaCommons/tmol) | Python | 2026-10-15 | TMol - Rosetta on the GPU |
-| 57 | [SakanaAI/AutoIllustrate](https://github.com/SakanaAI/AutoIllustrate) | TypeScript | 2026-10-15 | Generate publication-ready, editable draw.io figures for research papers from a methods section, using LLM agents. |
-| 58 | [SakanaAI/AI-Scientist-v3](https://github.com/SakanaAI/AI-Scientist-v3) | Python | 2026-10-15 | The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery |
-| 59 | [Trinkle23897/karaoke](https://github.com/Trinkle23897/karaoke) | Python | 2026-10-15 | 一个包含地球上所有能唱的歌的免费KTV |
-| 60 | [xqy2006/ModelTrace](https://github.com/xqy2006/ModelTrace) | JavaScript | 2026-10-14 | 主动探测模型归因 |
-| 61 | [morluto/rea](https://github.com/morluto/rea) | TypeScript | 2026-10-12 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools |
-| 62 | [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | TypeScript | 2026-10-12 | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. |
-| 63 | [studio-lumi-h/little-lumi-sdk](https://github.com/studio-lumi-h/little-lumi-sdk) | HTML | 2026-10-11 | Little LUMI Model 플러그인 SDK — 문서·예제·도구. Plugin SDK for Little LUMI Model: build Java plugins for the desktop mascot. |
-| 64 | [storytold/lightcraft](https://github.com/storytold/lightcraft) | Rust | 2026-10-09 | LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust |
-| 65 | [storytold/photocraft](https://github.com/storytold/photocraft) | Rust | 2026-10-09 | PhotoCraft: An open-source photo editor written from scratch in pure Rust |
-| 66 | [LongxingLab/Ligand_binder_sensor](https://github.com/LongxingLab/Ligand_binder_sensor) | C++ | 2026-10-09 |  |
-| 67 | [KingKongRobotics/jumper](https://github.com/KingKongRobotics/jumper) | Python | 2026-10-08 | 🦀 Jumper — an crab robot. |
-| 68 | [MoonshotAI/kimi-code](https://github.com/MoonshotAI/kimi-code) | TypeScript | 2026-10-05 | Kimi Code CLI — The Starting Point for Next-Gen Agents |
-| 69 | [antfu/pulls.review](https://github.com/antfu/pulls.review) | TypeScript | 2026-10-05 | A better way for review GitHub Pull Requests |
-| 70 | [k3s-io/k3s](https://github.com/k3s-io/k3s) | Go | 2026-09-30 | Lightweight Kubernetes |
-| 71 | [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) | HTML | 2026-09-30 | 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。 |
-| 72 | [deepseek-ai/DeepGEMM-Ascend](https://github.com/deepseek-ai/DeepGEMM-Ascend) | C++ | 2026-09-30 | DeepGEMM-Ascend: clean and efficient matrix multiplication kernel library for Huawei Ascend NPUs |
-| 73 | [deepseek-ai/DeepEP-Ascend](https://github.com/deepseek-ai/DeepEP-Ascend) | C++ | 2026-09-30 | A high-performance communication library for machine learning training and inference on Huawei Ascend NPUs. |
-| 74 | [cupy/cupy](https://github.com/cupy/cupy) | Python | 2026-09-29 | NumPy & SciPy for GPU |
-| 75 | [archlinuxcn/mirrorlist-repo](https://github.com/archlinuxcn/mirrorlist-repo) | Python | 2026-09-29 | Arch Linux CN Community repo mirrors list |
-| 76 | [google/ax](https://github.com/google/ax) | Go | 2026-09-26 | Agent Executor (AX) is Google's open agentic orchestration runtime |
-| 77 | [jev-chat/jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis) | Kotlin | 2026-09-25 | The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap. You… |
-| 78 | [NevaMind-AI/JevTown](https://github.com/NevaMind-AI/JevTown) | TypeScript | 2026-09-24 | jev based AI town simulation |
+| 1 | [rokartur/rscode](https://github.com/rokartur/rscode) | Rust | 2026-12-15 | Visual Studio Code, rebuilt in Rust |
+| 2 | [aporiafox/AI-Xue](https://github.com/aporiafox/AI-Xue) | Typst | 2026-12-09 | Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bou… |
+| 3 | [martin-marek/score-centering](https://github.com/martin-marek/score-centering) | Python | 2026-12-09 | 📄Score Centering Stabilizes Off-policy Reinforcement Learning |
+| 4 | [huggingface/hf-containers](https://github.com/huggingface/hf-containers) | Rust | 2026-12-04 | Fast build, push, pull and run of container images on the Hugging Face registry (cr.hf.co), as an hf CLI extension |
+| 5 | [54yyyu/nano-protein-viewer](https://github.com/54yyyu/nano-protein-viewer) | HTML | 2026-12-04 | A simple but powerful VSCode extension for visualizing protein structures using the Molstar framework. |
+| 6 | [molstar/molstar](https://github.com/molstar/molstar) | TypeScript | 2026-12-04 | A comprehensive macromolecular library |
+| 7 | [Tencent-Hunyuan/UniRL](https://github.com/Tencent-Hunyuan/UniRL) | Python | 2026-12-02 | UniRL is a Framework for Unified Multimodal Model Reinforcement Learning |
+| 8 | [RLinf/RLinf](https://github.com/RLinf/RLinf) | Python | 2026-12-02 | RLinf: Reinforcement Learning Infrastructure for Embodied and Agentic AI |
+| 9 | [LumineResearch/Lumine2](https://github.com/LumineResearch/Lumine2) | Python | 2026-12-02 |  |
+| 10 | [NVIDIA-BioNeMo/BioReason-Pro-2](https://github.com/NVIDIA-BioNeMo/BioReason-Pro-2) | Python | 2026-11-30 | BioReason-Pro 2: Multimodal Reasoning LLM for Protein Function Prediction |
+| 11 | [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) | Python | 2026-11-26 | A CLI for interacting with Google Colab runtimes |
+| 12 | [google-antigravity/antigravity-sdk-python](https://github.com/google-antigravity/antigravity-sdk-python) | Python | 2026-11-25 | A Python library for building AI agents that leverage the full power of Google Antigravity. |
+| 13 | [TensorLean/TensorLean](https://github.com/TensorLean/TensorLean) | Lean | 2026-11-24 | Formal verification framework for GPU kernels at the PTX level. |
+| 14 | [RightNow-AI/RightNow-GPU-Database](https://github.com/RightNow-AI/RightNow-GPU-Database) | — | 2026-11-24 | Comprehensive GPU specifications database with 2,824 GPUs across NVIDIA, AMD, and Intel |
+| 15 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | 2026-11-23 | Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved… |
+| 16 | [restatedev/restate](https://github.com/restatedev/restate) | Rust | 2026-11-23 | Restate is the platform for building resilient applications that tolerate all infrastructure faults w/o the need for a PhD. |
+| 17 | [facebookresearch/faiss](https://github.com/facebookresearch/faiss) | C++ | 2026-11-23 | A library for efficient similarity search and clustering of dense vectors. |
+| 18 | [dolthub/dolt](https://github.com/dolthub/dolt) | Go | 2026-11-23 | Dolt – Git for Data |
+| 19 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | 2026-11-20 | A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated… |
+| 20 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | 2026-11-20 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27… |
+| 21 | [Alrightlone/stroke-by-stroke](https://github.com/Alrightlone/stroke-by-stroke) | HTML | 2026-11-20 | Repaint any picture stroke by stroke, with a brush written in code. |
+| 22 | [ZTE-AICloud/Co-Sight](https://github.com/ZTE-AICloud/Co-Sight) | Python | 2026-11-19 |  |
+| 23 | [linux-do/mapp-developer-guide](https://github.com/linux-do/mapp-developer-guide) | JavaScript | 2026-11-19 |  |
+| 24 | [mit-han-lab/pear](https://github.com/mit-han-lab/pear) | Python | 2026-11-17 | Training Reasoning Models in Simulation to Natively Use Real Robots |
+| 25 | [supabase/supabase](https://github.com/supabase/supabase) | TypeScript | 2026-11-16 | The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications. |
+| 26 | [kubeflow/trainer](https://github.com/kubeflow/trainer) | Go | 2026-11-16 | Distributed AI Model Training and LLM Fine-Tuning on Kubernetes |
+| 27 | [zhuconv/herdr-config](https://github.com/zhuconv/herdr-config) | JavaScript | 2026-11-13 |  |
+| 28 | [OpenRSI-Foundation/OpenRSI-Index](https://github.com/OpenRSI-Foundation/OpenRSI-Index) | Python | 2026-11-12 |  |
+| 29 | [Butterfingrz/DeepEP-Ascend](https://github.com/Butterfingrz/DeepEP-Ascend) | C++ | 2026-11-11 | A high-performance communication library for machine learning training and inference on Huawei Ascend NPUs. |
+| 30 | [02hyc/IdeaEval](https://github.com/02hyc/IdeaEval) | Python | 2026-11-11 | IdeaEval: impact-oriented evaluation of scientific hypothesis generation — benchmark, evaluator, and ideation baselines |
+| 31 | [NVIDIA/pyxis](https://github.com/NVIDIA/pyxis) | C | 2026-11-09 | Container plugin for Slurm Workload Manager |
+| 32 | [PrimeIntellect-ai/prime-rl](https://github.com/PrimeIntellect-ai/prime-rl) | Python | 2026-11-09 | Agentic RL Training at Scale |
+| 33 | [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) | Python | 2026-11-05 | Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generatio… |
+| 34 | [meta-pytorch/comms_viz](https://github.com/meta-pytorch/comms_viz) | Rust | 2026-11-05 | comms_viz is an analysis tool for PyTorch-based distributed training runs, aggregating profiling artifacts across GPU ranks to provide stra… |
+| 35 | [StargazerX0/SpecPilot](https://github.com/StargazerX0/SpecPilot) | Python | 2026-11-04 | SpecPilot: Autonomous Algorithm Discovery and Systems Optimization for Speculative Decoding |
+| 36 | [molence/Mol-1](https://github.com/molence/Mol-1) | Python | 2026-11-03 | Open Frontier Biomolecular Intelligence |
+| 37 | [leggedrobotics/rsl_rl](https://github.com/leggedrobotics/rsl_rl) | Python | 2026-10-30 | A fast and simple implementation of learning algorithms for robotics. |
+| 38 | [dsx-ai-factory/nvke](https://github.com/dsx-ai-factory/nvke) | Go | 2026-10-30 | NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal. |
+| 39 | [Blackwellboy/model-serving-minefield](https://github.com/Blackwellboy/model-serving-minefield) | Python | 2026-10-30 | Community registry of LLM serving-path traps that produce confidently wrong measurements: templates, tool parsers, reasoning fields, quant … |
+| 40 | [NVlabs/cuFuzz](https://github.com/NVlabs/cuFuzz) | Python | 2026-10-30 | A GPU-oriented coverage-guided fuzzer for userland CUDA applications |
+| 41 | [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) | TypeScript | 2026-10-30 | Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & ComfyUI Custom Node Plugin — Pose, Costume & Portrait 3-in-1 s… |
+| 42 | [eagle-hq/EAGLE-4](https://github.com/eagle-hq/EAGLE-4) | Python | 2026-10-27 | Official Inference Code of EAGLE-4 |
+| 43 | [pallavi-shekhar/ai-engineering-interview-questions-company-wise](https://github.com/pallavi-shekhar/ai-engineering-interview-questions-company-wise) | Markdown | 2026-10-26 | Your Cheat Sheet For AI Engineering Interviews at Top AI Companies - Questions and Answers. |
+| 44 | [breezeblue-ai/breeze-tts](https://github.com/breezeblue-ai/breeze-tts) | Python | 2026-10-25 | Official PyTorch inference for Breeze TTS 2 |
+| 45 | [algebra-MCX/DeepInfer-Lab](https://github.com/algebra-MCX/DeepInfer-Lab) | Python | 2026-10-23 | An open lab for DeepInfer systems research, correctness validation, and end-to-end optimization |
+| 46 | [microsoft/bioemu2](https://github.com/microsoft/bioemu2) | Python | 2026-10-22 |  |
+| 47 | [Ephemeral-AI-Lab/layerfs](https://github.com/Ephemeral-AI-Lab/layerfs) | Rust | 2026-10-22 | Ephemeral Workspaces, durable shared history. LayerFS gives every agent a complete, writable filesystem Workspace over shared committed his… |
+| 48 | [aliyun/ai-agent-handbook](https://github.com/aliyun/ai-agent-handbook) | JavaScript | 2026-10-22 | A practical guide to building enterprise AI agents across their full lifecycle. |
+| 49 | [vllm-project/vllm-torchtpu](https://github.com/vllm-project/vllm-torchtpu) | Python | 2026-10-22 |  |
+| 50 | [RosettaCommons/RFD4-Proteina](https://github.com/RosettaCommons/RFD4-Proteina) | Python | 2026-10-21 | Generative biopolymer design with rich conditioning. |
+| 51 | [deepseek-ai/deepseek-recipe](https://github.com/deepseek-ai/deepseek-recipe) | Rust | 2026-10-20 |  |
+| 52 | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | Python | 2026-10-20 | DeepInfer: High-performance, large-scale inference framework for DeepSeek models |
+| 53 | [mdaines/viz-js](https://github.com/mdaines/viz-js) | JavaScript | 2026-10-19 | Graphviz in your browser |
+| 54 | [TreapGoGo/deepseek-whale-girl](https://github.com/TreapGoGo/deepseek-whale-girl) | HTML | 2026-10-18 | 由社区共同维护的鲸鱼娘二创资源库，整理角色参考图、生成提示词、社区作品与相关项目，为创作者提供方便易用的参考与灵感。本项目为非官方社区项目，不代表 DeepSeek 官方立场。 |
+| 55 | [netease-uuyc/uuremote-integration-guide](https://github.com/netease-uuyc/uuremote-integration-guide) | Swift | 2026-10-16 | 把 UU 远程远控能力接入你的 App —— 设备绑定与发起远控的 URL Scheme 协议说明，覆盖全屏与画中画模式，含 iOS / Android 示例代码与完整错误码。 |
+| 56 | [RosettaCommons/chaperone](https://github.com/RosettaCommons/chaperone) | Python | 2026-10-16 | A unified framework for making structural biology tools interoperable. |
+| 57 | [RosettaCommons/tmol](https://github.com/RosettaCommons/tmol) | Python | 2026-10-15 | TMol - Rosetta on the GPU |
+| 58 | [SakanaAI/AutoIllustrate](https://github.com/SakanaAI/AutoIllustrate) | TypeScript | 2026-10-15 | Generate publication-ready, editable draw.io figures for research papers from a methods section, using LLM agents. |
+| 59 | [SakanaAI/AI-Scientist-v3](https://github.com/SakanaAI/AI-Scientist-v3) | Python | 2026-10-15 | The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery |
+| 60 | [Trinkle23897/karaoke](https://github.com/Trinkle23897/karaoke) | Python | 2026-10-15 | 一个包含地球上所有能唱的歌的免费KTV |
+| 61 | [xqy2006/ModelTrace](https://github.com/xqy2006/ModelTrace) | JavaScript | 2026-10-14 | 主动探测模型归因 |
+| 62 | [morluto/rea](https://github.com/morluto/rea) | TypeScript | 2026-10-12 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools |
+| 63 | [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | TypeScript | 2026-10-12 | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. |
+| 64 | [studio-lumi-h/little-lumi-sdk](https://github.com/studio-lumi-h/little-lumi-sdk) | HTML | 2026-10-11 | Little LUMI Model 플러그인 SDK — 문서·예제·도구. Plugin SDK for Little LUMI Model: build Java plugins for the desktop mascot. |
+| 65 | [storytold/lightcraft](https://github.com/storytold/lightcraft) | Rust | 2026-10-09 | LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust |
+| 66 | [storytold/photocraft](https://github.com/storytold/photocraft) | Rust | 2026-10-09 | PhotoCraft: An open-source photo editor written from scratch in pure Rust |
+| 67 | [LongxingLab/Ligand_binder_sensor](https://github.com/LongxingLab/Ligand_binder_sensor) | C++ | 2026-10-09 |  |
+| 68 | [KingKongRobotics/jumper](https://github.com/KingKongRobotics/jumper) | Python | 2026-10-08 | 🦀 Jumper — an crab robot. |
+| 69 | [MoonshotAI/kimi-code](https://github.com/MoonshotAI/kimi-code) | TypeScript | 2026-10-05 | Kimi Code CLI — The Starting Point for Next-Gen Agents |
+| 70 | [antfu/pulls.review](https://github.com/antfu/pulls.review) | TypeScript | 2026-10-05 | A better way for review GitHub Pull Requests |
+| 71 | [k3s-io/k3s](https://github.com/k3s-io/k3s) | Go | 2026-09-30 | Lightweight Kubernetes |
+| 72 | [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) | HTML | 2026-09-30 | 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。 |
+| 73 | [deepseek-ai/DeepGEMM-Ascend](https://github.com/deepseek-ai/DeepGEMM-Ascend) | C++ | 2026-09-30 | DeepGEMM-Ascend: clean and efficient matrix multiplication kernel library for Huawei Ascend NPUs |
+| 74 | [deepseek-ai/DeepEP-Ascend](https://github.com/deepseek-ai/DeepEP-Ascend) | C++ | 2026-09-30 | A high-performance communication library for machine learning training and inference on Huawei Ascend NPUs. |
+| 75 | [cupy/cupy](https://github.com/cupy/cupy) | Python | 2026-09-29 | NumPy & SciPy for GPU |
+| 76 | [archlinuxcn/mirrorlist-repo](https://github.com/archlinuxcn/mirrorlist-repo) | Python | 2026-09-29 | Arch Linux CN Community repo mirrors list |
+| 77 | [google/ax](https://github.com/google/ax) | Go | 2026-09-26 | Agent Executor (AX) is Google's open agentic orchestration runtime |
+| 78 | [jev-chat/jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis) | Kotlin | 2026-09-25 | The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap. You… |
 | 79 | [soedinglab/CCMpred](https://github.com/soedinglab/CCMpred) | C | 2026-09-23 | Protein Residue-Residue Contacts from Correlated Mutations predicted quickly and accurately. |
 | 80 | [milvus-io/milvus](https://github.com/milvus-io/milvus) | Go | 2026-09-22 | Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search |
 | 81 | [brycewang-stanford/Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) | Stata | 2026-09-22 | 🔬 A curated collection of 23,000+ agent skills for reproducible empirical research across 8 social science disciplines. \| 精选 23,000+ AI Age… |
@@ -217,7 +217,7 @@
 | 211 | [WooHooDai/linkding-cn](https://github.com/WooHooDai/linkding-cn) | Python | 2026-05-27 | 开源、自托管的网页管理&阅读工具（书签管理器 + 稍后读工具），基于 linkding 二次开发。支持高亮批注、收藏数据看板、随机列表、自定义快照爬取脚本等特有功能。 |
 | 212 | [bytedance/xpu-perf](https://github.com/bytedance/xpu-perf) | Python | 2026-05-27 | [HPCA 2026] AI Accelerator Benchmark focuses on evaluating AI Accelerators from a practical production perspective, including the ease of u… |
 | 213 | [OpenBMB/ForgeTrain](https://github.com/OpenBMB/ForgeTrain) | Python | 2026-05-27 |  |
-| 214 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | TypeScript | 2026-05-26 | Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about… |
+| 214 | [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | TypeScript | 2026-05-26 | Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about… |
 | 215 | [vipshop/ffpa-attn](https://github.com/vipshop/ffpa-attn) | Python | 2026-05-26 | Kernel Library for Large Headdim Attention (64~1024, BF16/FP8/FP4), 1.5x~15x↑ vs PyTorch SDPA. |
 | 216 | [mayankagarwals/MLSys-FlashLinfer-Contest](https://github.com/mayankagarwals/MLSys-FlashLinfer-Contest) | Cuda | 2026-05-26 |  |
 | 217 | [uccl-project/mKernel](https://github.com/uccl-project/mKernel) | Cuda | 2026-05-26 | mKernel: fast multi-node, multi-GPU fused kernels |
@@ -268,7 +268,7 @@
 | 262 | [changyeyu/LLM-RL-Visualized](https://github.com/changyeyu/LLM-RL-Visualized) | Python | 2026-04-29 | 🌟100+ 原创 LLM / RL 原理图📚，《大模型算法》作者巨献！💥（100+ LLM/RL Algorithm Maps ） |
 | 263 | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | Python | 2026-04-29 | 数字生命卡兹克开源的 AI Skills 合集 \| agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ a… |
 | 264 | [yaojingang/GEOLab](https://github.com/yaojingang/GEOLab) | HTML | 2026-04-29 | GEO research library for papers, datasets, white papers, experiments, and high-quality articles. |
-| 265 | [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | Python | 2026-04-28 | Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since … |
+| 265 | [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | JavaScript | 2026-04-28 | Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since … |
 | 266 | [Multi-V-VM/GPUOS](https://github.com/Multi-V-VM/GPUOS) | TeX | 2026-04-28 | Share your GPU without MIG or MPS |
 | 267 | [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) | Python | 2026-04-28 | 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 |
 | 268 | [rossant/awesome-math](https://github.com/rossant/awesome-math) | Python | 2026-04-28 | A curated list of awesome mathematics resources |
@@ -562,7 +562,7 @@
 | 556 | [sgl-project/mini-sglang](https://github.com/sgl-project/mini-sglang) | Python | 2025-12-18 | A compact implementation of SGLang, designed to demystify the complexities of modern LLM serving systems. |
 | 557 | [Dao-AILab/sonic-moe](https://github.com/Dao-AILab/sonic-moe) | Python | 2025-12-18 | Accelerating MoE with IO and Tile-aware Optimizations |
 | 558 | [TideDra/zotero-arxiv-daily](https://github.com/TideDra/zotero-arxiv-daily) | Python | 2025-12-16 | Recommend new arxiv papers of your interest daily according to your Zotero libarary. |
-| 559 | [simstudioai/sim](https://github.com/simstudioai/sim) | TypeScript | 2025-12-16 | Sim translates company workflows into background agents. It automates the business processes best suited for AI agents. |
+| 559 | [simstudioai/sim](https://github.com/simstudioai/sim) | TypeScript | 2025-12-16 | Translate company workflows into background agents. 280+ integrations, durable execution, and observability. |
 | 560 | [thu-ml/TurboDiffusion](https://github.com/thu-ml/TurboDiffusion) | Python | 2025-12-16 | TurboDiffusion: 100–200× Acceleration for Video Diffusion Models |
 | 561 | [OATML-Markslab/Tranception](https://github.com/OATML-Markslab/Tranception) | Python | 2025-12-16 | Official repository for the paper "Tranception: Protein Fitness Prediction with Autoregressive Transformers and Inference-time Retrieval" |
 | 562 | [meta-pytorch/monarch](https://github.com/meta-pytorch/monarch) | Rust | 2025-12-16 | PyTorch Single Controller |
@@ -722,8 +722,8 @@
 | 716 | [openai/gpt-5-coding-examples](https://github.com/openai/gpt-5-coding-examples) | HTML | 2025-08-21 | GPT-5 coding examples |
 | 717 | [Dramwig/FlowLine](https://github.com/Dramwig/FlowLine) | JavaScript | 2025-08-20 | Automated tool for running Python programs in a streamlined manner |
 | 718 | [kavan010/black_hole](https://github.com/kavan010/black_hole) | C++ | 2025-08-19 | Black hole simulation project: |
-| 719 | [ustclug/Linux201-docs](https://github.com/ustclug/Linux201-docs) | Python | 2025-08-19 | Linux 201 进阶教程阅读资料 |
-| 720 | [a-r-j/CPDB](https://github.com/a-r-j/CPDB) | Jupyter Notebook | 2025-08-19 | Cython implementation of PDB -&gt; DataFrame parsing |
+| 719 | [ustclug/Linux201-docs](https://github.com/ustclug/Linux201-docs) | — | 2025-08-19 | Linux 201 进阶教程阅读资料 |
+| 720 | [a-r-j/CPDB](https://github.com/a-r-j/CPDB) | Python | 2025-08-19 | Cython implementation of PDB -&gt; DataFrame parsing |
 | 721 | [Alrightlone/SparAlloc](https://github.com/Alrightlone/SparAlloc) | Jupyter Notebook | 2025-08-19 | SparAlloc: A Simple and Modular Framework for Decoupled Sparsity Allocation in Layerwise Pruning for LLM |
 | 722 | [zellij-org/zellij](https://github.com/zellij-org/zellij) | Rust | 2025-08-17 | A terminal workspace with batteries included |
 | 723 | [MarksLab-DasLab/RNAGym](https://github.com/MarksLab-DasLab/RNAGym) | Python | 2025-08-16 | RNAGym is an extensive benchmark suite and resource for RNA fitness and structure prediction |
@@ -735,7 +735,7 @@
 | 729 | [PeterGriffinJin/Search-R1](https://github.com/PeterGriffinJin/Search-R1) | Python | 2025-08-12 | Search-R1: An Efficient, Scalable RL Training Framework for Reasoning & Search Engine Calling interleaved LLM based on veRL |
 | 730 | [OpenQuant-Community/quant-fund](https://github.com/OpenQuant-Community/quant-fund) | — | 2025-08-12 | 量化开源基金会 |
 | 731 | [deskflow/deskflow](https://github.com/deskflow/deskflow) | C++ | 2025-08-10 | Share a single keyboard and mouse between multiple computers. |
-| 732 | [openai/codex](https://github.com/openai/codex) | Rust | 2025-08-10 | Lightweight coding agent that runs in your terminal |
+| 732 | [openai/codex](https://github.com/openai/codex) | Rust | 2025-08-10 | Coding agent that runs in your terminal |
 | 733 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | C++ | 2025-08-09 | ClickHouse® is a real-time analytics database management system |
 | 734 | [Vonng/ddia](https://github.com/Vonng/ddia) | Python | 2025-08-09 | 《Designing Data-Intensive Application》DDIA 第一版 / 第二版 中文翻译 |
 | 735 | [SupeRuier/awesome-active-learning](https://github.com/SupeRuier/awesome-active-learning) | — | 2025-08-09 | Everything you need about Active Learning (AL). |
@@ -932,7 +932,7 @@
 | 926 | [molML/peptidy](https://github.com/molML/peptidy) | Python | 2025-01-13 | The official codebase of peptidy, a peptide processing tool for machine learning. |
 | 927 | [hcengineering/platform](https://github.com/hcengineering/platform) | TypeScript | 2025-01-13 | Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion) |
 | 928 | [Kortemme-Lab/flex_ddG_tutorial](https://github.com/Kortemme-Lab/flex_ddG_tutorial) | Python | 2025-01-13 |  |
-| 929 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | 2025-01-13 | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
+| 929 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | 2025-01-13 | Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
 | 930 | [NVIDIA/cosmos](https://github.com/NVIDIA/cosmos) | Python | 2025-01-09 | NVIDIA Cosmos is an open platform of world models, datasets, and tools that enables developers to build Physical AI for robots, autonomous … |
 | 931 | [usnistgov/alignn](https://github.com/usnistgov/alignn) | Python | 2025-01-09 | Atomistic Line Graph Neural Network https://scholar.google.com/citations?user=9Q-tNnwAAAAJ https://www.youtube.com/@dr_k_choudhary |
 | 932 | [bbruceyuan/LLMs-Zero-to-Hero](https://github.com/bbruceyuan/LLMs-Zero-to-Hero) | Jupyter Notebook | 2025-01-07 | 从无名小卒到大模型（LLM）大英雄~ 欢迎关注后续！！！ |

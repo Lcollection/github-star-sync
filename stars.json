@@ -3,6 +3,16 @@
   "count": 1135,
   "repositories": [
     {
+      "full_name": "rokartur/rscode",
+      "url": "https://github.com/rokartur/rscode",
+      "description": "Visual Studio Code, rebuilt in Rust",
+      "language": "Rust",
+      "topics": [],
+      "starred_at": "2026-12-15T03:12:29Z",
+      "archived": false,
+      "fork": false
+    },
+    {
       "full_name": "aporiafox/AI-Xue",
       "url": "https://github.com/aporiafox/AI-Xue",
       "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
@@ -284,7 +294,7 @@
     {
       "full_name": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "topics": [
         "ai-security",
@@ -1126,16 +1136,6 @@
         "whatsapp"
       ],
       "starred_at": "2026-09-25T07:32:20Z",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "full_name": "NevaMind-AI/JevTown",
-      "url": "https://github.com/NevaMind-AI/JevTown",
-      "description": "jev based AI town simulation",
-      "language": "TypeScript",
-      "topics": [],
-      "starred_at": "2026-09-24T06:19:37Z",
       "archived": false,
       "fork": false
     },
@@ -3143,8 +3143,8 @@
       "fork": false
     },
     {
-      "full_name": "Egonex-AI/Understand-Anything",
-      "url": "https://github.com/Egonex-AI/Understand-Anything",
+      "full_name": "KnowifyLab/Understand-Anything",
+      "url": "https://github.com/KnowifyLab/Understand-Anything",
       "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
       "language": "TypeScript",
       "topics": [
@@ -4012,7 +4012,7 @@
       "full_name": "asgeirtj/system_prompts_leaks",
       "url": "https://github.com/asgeirtj/system_prompts_leaks",
       "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
-      "language": "Python",
+      "language": "JavaScript",
       "topics": [
         "ai",
         "ai-agents",
@@ -8562,7 +8562,7 @@
     {
       "full_name": "simstudioai/sim",
       "url": "https://github.com/simstudioai/sim",
-      "description": "Sim translates company workflows into background agents. It automates the business processes best suited for AI agents.",
+      "description": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.",
       "language": "TypeScript",
       "topics": [
         "agent-workflow",
@@ -8573,16 +8573,17 @@
         "anthropic",
         "artificial-intelligence",
         "automation",
-        "chatbot",
+        "background-agents",
         "deepseek",
         "gemini",
-        "low-code",
+        "mcp",
         "nextjs",
-        "no-code",
+        "observability",
         "openai",
         "rag",
         "react",
-        "typescript"
+        "typescript",
+        "workflow-automation"
       ],
       "starred_at": "2025-12-16T13:14:16Z",
       "archived": false,
@@ -8635,7 +8636,6 @@
       "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
       "language": "TypeScript",
       "topics": [
-        "agentic-ai",
         "ai-agent",
         "knowledge-base",
         "local-first",
@@ -11032,7 +11032,7 @@
       "full_name": "ustclug/Linux201-docs",
       "url": "https://github.com/ustclug/Linux201-docs",
       "description": "Linux 201 进阶教程阅读资料",
-      "language": "Python",
+      "language": null,
       "topics": [
         "debian",
         "documentation",
@@ -11047,7 +11047,7 @@
       "full_name": "a-r-j/CPDB",
       "url": "https://github.com/a-r-j/CPDB",
       "description": "Cython implementation of PDB -> DataFrame parsing",
-      "language": "Jupyter Notebook",
+      "language": "Python",
       "topics": [
         "bioinformatics",
         "deep-learning",
@@ -11193,7 +11193,7 @@
     {
       "full_name": "openai/codex",
       "url": "https://github.com/openai/codex",
-      "description": "Lightweight coding agent that runs in your terminal",
+      "description": "Coding agent that runs in your terminal",
       "language": "Rust",
       "topics": [],
       "starred_at": "2025-08-10T10:50:52Z",
@@ -14189,7 +14189,7 @@
     {
       "full_name": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "topics": [
         "agent",
