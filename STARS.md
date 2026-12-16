@@ -58,7 +58,7 @@
 | 52 | [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) | Python | 2026-10-20 | DeepInfer: High-performance, large-scale inference framework for DeepSeek models |
 | 53 | [mdaines/viz-js](https://github.com/mdaines/viz-js) | JavaScript | 2026-10-19 | Graphviz in your browser |
 | 54 | [TreapGoGo/deepseek-whale-girl](https://github.com/TreapGoGo/deepseek-whale-girl) | HTML | 2026-10-18 | 由社区共同维护的鲸鱼娘二创资源库，整理角色参考图、生成提示词、社区作品与相关项目，为创作者提供方便易用的参考与灵感。本项目为非官方社区项目，不代表 DeepSeek 官方立场。 |
-| 55 | [netease-uuyc/uuremote-integration-guide](https://github.com/netease-uuyc/uuremote-integration-guide) | Swift | 2026-10-16 | 把 UU 远程远控能力接入你的 App —— 设备绑定与发起远控的 URL Scheme 协议说明，覆盖全屏与画中画模式，含 iOS / Android 示例代码与完整错误码。 |
+| 55 | [uuyc-team/uuremote-integration-guide](https://github.com/uuyc-team/uuremote-integration-guide) | Swift | 2026-10-16 | 把 UU 远程远控能力接入你的 App —— 设备绑定与发起远控的 URL Scheme 协议说明，覆盖全屏与画中画模式，含 iOS / Android 示例代码与完整错误码。 |
 | 56 | [RosettaCommons/chaperone](https://github.com/RosettaCommons/chaperone) | Python | 2026-10-16 | A unified framework for making structural biology tools interoperable. |
 | 57 | [RosettaCommons/tmol](https://github.com/RosettaCommons/tmol) | Python | 2026-10-15 | TMol - Rosetta on the GPU |
 | 58 | [SakanaAI/AutoIllustrate](https://github.com/SakanaAI/AutoIllustrate) | TypeScript | 2026-10-15 | Generate publication-ready, editable draw.io figures for research papers from a methods section, using LLM agents. |
@@ -84,7 +84,7 @@
 | 78 | [jev-chat/jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis) | Kotlin | 2026-09-25 | The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap. You… |
 | 79 | [soedinglab/CCMpred](https://github.com/soedinglab/CCMpred) | C | 2026-09-23 | Protein Residue-Residue Contacts from Correlated Mutations predicted quickly and accurately. |
 | 80 | [milvus-io/milvus](https://github.com/milvus-io/milvus) | Go | 2026-09-22 | Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search |
-| 81 | [brycewang-stanford/Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) | Stata | 2026-09-22 | 🔬 A curated collection of 23,000+ agent skills for reproducible empirical research across 8 social science disciplines. \| 精选 23,000+ AI Age… |
+| 81 | [brycewang-stanford/Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) | Stata | 2026-09-22 | 🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 78 audited collections, plus a map of 23,000+ ski… |
 | 82 | [Mak5er/AirCard](https://github.com/Mak5er/AirCard) | Swift | 2026-09-21 | Apple Wallet Card Skinner for iOS 18+ (No Jailbreak Required) |
 | 83 | [zai-org/ZCode](https://github.com/zai-org/ZCode) | TypeScript | 2026-09-21 | Z.ai's coding agent harness. Powerful, intelligent, extensible. |
 | 84 | [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | Python | 2026-09-20 | Fastest and cheapest web agent |
@@ -145,7 +145,7 @@
 | 139 | [Qwen-Applications/SSP](https://github.com/Qwen-Applications/SSP) | Python | 2026-07-31 | Search Self-Play: Pushing the Frontier of Agent Capability without Supervision |
 | 140 | [slwang-ustc/nano-vllm-v1](https://github.com/slwang-ustc/nano-vllm-v1) | Python | 2026-07-30 | Nano vLLM with vLLM v1's request scheduling strategy and chunked prefill |
 | 141 | [hlasimpk/af3_mmseqs_scripts](https://github.com/hlasimpk/af3_mmseqs_scripts) | Python | 2026-07-29 | Scripts to add mmseqs MSA/templates to alphafold3 input json and also custom template files |
-| 142 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Python | 2026-07-28 |  |
+| 142 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Rust | 2026-07-28 |  |
 | 143 | [icebird1998/drawio-scientific-illustrator](https://github.com/icebird1998/drawio-scientific-illustrator) | JavaScript | 2026-07-28 | Live MCP control of the visible draw.io canvas for step-by-step scientific illustration in Codex. |
 | 144 | [InfiniTensor/Learning-CUDA](https://github.com/InfiniTensor/Learning-CUDA) | Makefile | 2026-07-28 | InfiniTensor 大模型与人工智能系统训练营 CUDA 方向作业与项目系统 |
 | 145 | [datawhalechina/agentic-rl-lab](https://github.com/datawhalechina/agentic-rl-lab) | Python | 2026-07-27 | Reproducing and studying RL algorithms for LLM agents, including GRPO, GSPO, DAPO, OPD, Search-R1, ReTool, ALFWorld and beyond. |
@@ -241,7 +241,7 @@
 | 235 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | TypeScript | 2026-05-11 | 🙌 OpenHands: AI-Driven Development |
 | 236 | [JINO-ROHIT/trypticon](https://github.com/JINO-ROHIT/trypticon) | Python | 2026-05-11 |  |
 | 237 | [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | Python | 2026-05-11 | TokenSpeed is a speed-of-light LLM inference engine. |
-| 238 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | Python | 2026-05-10 | AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alt… |
+| 238 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | Python | 2026-05-10 | AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨ |
 | 239 | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | Python | 2026-05-10 | 符合nature论文学术表达和科研绘图的Skill |
 | 240 | [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) | — | 2026-05-09 | 该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted. |
 | 241 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | Rust | 2026-05-09 | A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io |
@@ -932,7 +932,7 @@
 | 926 | [molML/peptidy](https://github.com/molML/peptidy) | Python | 2025-01-13 | The official codebase of peptidy, a peptide processing tool for machine learning. |
 | 927 | [hcengineering/platform](https://github.com/hcengineering/platform) | TypeScript | 2025-01-13 | Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion) |
 | 928 | [Kortemme-Lab/flex_ddG_tutorial](https://github.com/Kortemme-Lab/flex_ddG_tutorial) | Python | 2025-01-13 |  |
-| 929 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | 2025-01-13 | Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
+| 929 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | 2025-01-13 | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. |
 | 930 | [NVIDIA/cosmos](https://github.com/NVIDIA/cosmos) | Python | 2025-01-09 | NVIDIA Cosmos is an open platform of world models, datasets, and tools that enables developers to build Physical AI for robots, autonomous … |
 | 931 | [usnistgov/alignn](https://github.com/usnistgov/alignn) | Python | 2025-01-09 | Atomistic Line Graph Neural Network https://scholar.google.com/citations?user=9Q-tNnwAAAAJ https://www.youtube.com/@dr_k_choudhary |
 | 932 | [bbruceyuan/LLMs-Zero-to-Hero](https://github.com/bbruceyuan/LLMs-Zero-to-Hero) | Jupyter Notebook | 2025-01-07 | 从无名小卒到大模型（LLM）大英雄~ 欢迎关注后续！！！ |
