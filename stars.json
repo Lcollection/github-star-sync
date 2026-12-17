@@ -1400,7 +1400,7 @@
       "full_name": "NVlabs/SoL-Pi",
       "url": "https://github.com/NVlabs/SoL-Pi",
       "description": "SoL-Pi: Scaling Auto-Research Loops for Efficient Agent Harnesses",
-      "language": "TypeScript",
+      "language": "Python",
       "topics": [],
       "starred_at": "2026-09-11T03:17:59Z",
       "archived": false,
@@ -7449,7 +7449,7 @@
       "language": "TypeScript",
       "topics": [],
       "starred_at": "2026-01-18T02:05:52Z",
-      "archived": false,
+      "archived": true,
       "fork": false
     },
     {

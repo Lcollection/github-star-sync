@@ -97,7 +97,7 @@
 | 91 | [AetherLabsAI/RSIAgent](https://github.com/AetherLabsAI/RSIAgent) | Python | 2026-09-15 | A training-free multi-agent framework for recursive self-improvement in new environments through broad-then-deep autonomous exploration and… |
 | 92 | [bojieli/ai-infra-book](https://github.com/bojieli/ai-infra-book) | Python | 2026-09-14 | 《深入理解 AI Infra：量化分析与系统设计》（李博杰 著）开源书稿：从硬件约束和模型架构出发，量化推导 LLM 推理与训练系统设计。含全书正文、PDF、配套计算工具与实验 |
 | 93 | [NVIDIA-BioNeMo/BioNeMo-Inference-Runtime](https://github.com/NVIDIA-BioNeMo/BioNeMo-Inference-Runtime) | Python | 2026-09-11 | Easy, fast, and memory-efficient structure prediction inference |
-| 94 | [NVlabs/SoL-Pi](https://github.com/NVlabs/SoL-Pi) | TypeScript | 2026-09-11 | SoL-Pi: Scaling Auto-Research Loops for Efficient Agent Harnesses |
+| 94 | [NVlabs/SoL-Pi](https://github.com/NVlabs/SoL-Pi) | Python | 2026-09-11 | SoL-Pi: Scaling Auto-Research Loops for Efficient Agent Harnesses |
 | 95 | [deepseek-ai/DeepJIT](https://github.com/deepseek-ai/DeepJIT) | C++ | 2026-09-10 | A lightweight library for xPU kernel JIT compilation |
 | 96 | [aurekaresearch/OpenDDE-MLX](https://github.com/aurekaresearch/OpenDDE-MLX) | Python | 2026-09-10 | An Open-source Drug Discovery Engine for Apple Silicon, powered by MLX. |
 | 97 | [aurekaresearch/OpenDDE-Harness](https://github.com/aurekaresearch/OpenDDE-Harness) | Python | 2026-09-10 | A Harness System for Open-source Drug Discovery Engine |
