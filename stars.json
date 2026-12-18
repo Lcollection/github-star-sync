@@ -2024,16 +2024,26 @@
     {
       "full_name": "slwang-ustc/nano-vllm-v1",
       "url": "https://github.com/slwang-ustc/nano-vllm-v1",
-      "description": "Nano vLLM with vLLM v1's request scheduling strategy and chunked prefill",
+      "description": "A lightweight LLM inference engine for learning and experimenting with vLLM V1-style scheduling, featuring CPU simulation, GPU inference, adaptive batching, dynamic chunked prefill, and reproducible benchmarks.",
       "language": "Python",
       "topics": [
+        "ai-infra",
+        "chunked-prefill",
+        "continuous-batching",
         "deep-learning",
         "inference",
+        "inference-engine",
+        "kv-cache",
         "llm",
         "llm-inference",
+        "llm-serving",
         "nano-vllm",
         "nlp",
+        "paged-attention",
+        "prefix-caching",
         "pytorch",
+        "scheduling",
+        "tensor-parallelism",
         "transformer",
         "vllm"
       ],
@@ -13379,7 +13389,11 @@
       "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
       "language": "C++",
       "topics": [
-        "distributed-file-system"
+        "ai-infra",
+        "distributed-file-system",
+        "erasure-coding",
+        "kvcache",
+        "rdma"
       ],
       "starred_at": "2025-03-21T05:42:43Z",
       "archived": false,

@@ -143,7 +143,7 @@
 | 137 | [pytorch/torchtitan](https://github.com/pytorch/torchtitan) | Python | 2026-08-03 | A PyTorch native platform for training generative AI models |
 | 138 | [MoonshotAI/Kimi-K3](https://github.com/MoonshotAI/Kimi-K3) | — | 2026-07-31 | Open Frontier Intelligence |
 | 139 | [Qwen-Applications/SSP](https://github.com/Qwen-Applications/SSP) | Python | 2026-07-31 | Search Self-Play: Pushing the Frontier of Agent Capability without Supervision |
-| 140 | [slwang-ustc/nano-vllm-v1](https://github.com/slwang-ustc/nano-vllm-v1) | Python | 2026-07-30 | Nano vLLM with vLLM v1's request scheduling strategy and chunked prefill |
+| 140 | [slwang-ustc/nano-vllm-v1](https://github.com/slwang-ustc/nano-vllm-v1) | Python | 2026-07-30 | A lightweight LLM inference engine for learning and experimenting with vLLM V1-style scheduling, featuring CPU simulation, GPU inference, a… |
 | 141 | [hlasimpk/af3_mmseqs_scripts](https://github.com/hlasimpk/af3_mmseqs_scripts) | Python | 2026-07-29 | Scripts to add mmseqs MSA/templates to alphafold3 input json and also custom template files |
 | 142 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Rust | 2026-07-28 |  |
 | 143 | [icebird1998/drawio-scientific-illustrator](https://github.com/icebird1998/drawio-scientific-illustrator) | JavaScript | 2026-07-28 | Live MCP control of the visible draw.io canvas for step-by-step scientific illustration in Codex. |
