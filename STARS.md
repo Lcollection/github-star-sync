@@ -18,7 +18,7 @@
 | 12 | [google-antigravity/antigravity-sdk-python](https://github.com/google-antigravity/antigravity-sdk-python) | Python | 2026-11-25 | A Python library for building AI agents that leverage the full power of Google Antigravity. |
 | 13 | [TensorLean/TensorLean](https://github.com/TensorLean/TensorLean) | Lean | 2026-11-24 | Formal verification framework for GPU kernels at the PTX level. |
 | 14 | [RightNow-AI/RightNow-GPU-Database](https://github.com/RightNow-AI/RightNow-GPU-Database) | — | 2026-11-24 | Comprehensive GPU specifications database with 2,824 GPUs across NVIDIA, AMD, and Intel |
-| 15 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | 2026-11-23 | Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved… |
+| 15 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | 2026-11-23 | Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for … |
 | 16 | [restatedev/restate](https://github.com/restatedev/restate) | Rust | 2026-11-23 | Restate is the platform for building resilient applications that tolerate all infrastructure faults w/o the need for a PhD. |
 | 17 | [facebookresearch/faiss](https://github.com/facebookresearch/faiss) | C++ | 2026-11-23 | A library for efficient similarity search and clustering of dense vectors. |
 | 18 | [dolthub/dolt](https://github.com/dolthub/dolt) | Go | 2026-11-23 | Dolt – Git for Data |
@@ -754,7 +754,7 @@
 | 748 | [llvm/llvm-project](https://github.com/llvm/llvm-project) | LLVM | 2025-07-25 | The LLVM Project is a collection of modular and reusable compiler and toolchain technologies. |
 | 749 | [thu-ml/SageAttention](https://github.com/thu-ml/SageAttention) | Cuda | 2025-07-25 | [ICLR2025, ICML2025, NeurIPS2025 Spotlight] Quantized Attention achieves speedup of 2-5x compared to FlashAttention, without losing end-to-… |
 | 750 | [binance/binance-futures-connector-python](https://github.com/binance/binance-futures-connector-python) | Python | 2025-07-24 | Simple python connector to Binance Futures API |
-| 751 | [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | TypeScript | 2025-07-23 | An open-source AI coding agent that lives in your terminal. |
+| 751 | [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | TypeScript | 2025-07-23 | Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen)… |
 | 752 | [sunlabuiuc/PyHealth](https://github.com/sunlabuiuc/PyHealth) | Python | 2025-07-22 | A deep learning toolkit for healthcare AI: EHR (MIMIC, eICU, OMOP), clinical text, signals and imaging. 30+ models, reproducible pipelines. |
 | 753 | [rendercv/rendercv](https://github.com/rendercv/rendercv) | Python | 2025-07-21 | Resume builder for academics and engineers |
 | 754 | [srbhr/Resume-Matcher](https://github.com/srbhr/Resume-Matcher) | Python | 2025-07-20 | The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support. |
