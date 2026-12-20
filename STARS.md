@@ -268,7 +268,7 @@
 | 262 | [changyeyu/LLM-RL-Visualized](https://github.com/changyeyu/LLM-RL-Visualized) | Python | 2026-04-29 | 🌟100+ 原创 LLM / RL 原理图📚，《大模型算法》作者巨献！💥（100+ LLM/RL Algorithm Maps ） |
 | 263 | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | Python | 2026-04-29 | 数字生命卡兹克开源的 AI Skills 合集 \| agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ a… |
 | 264 | [yaojingang/GEOLab](https://github.com/yaojingang/GEOLab) | HTML | 2026-04-29 | GEO research library for papers, datasets, white papers, experiments, and high-quality articles. |
-| 265 | [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | JavaScript | 2026-04-28 | Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since … |
+| 265 | [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | Python | 2026-04-28 | Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since … |
 | 266 | [Multi-V-VM/GPUOS](https://github.com/Multi-V-VM/GPUOS) | TeX | 2026-04-28 | Share your GPU without MIG or MPS |
 | 267 | [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) | Python | 2026-04-28 | 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 |
 | 268 | [rossant/awesome-math](https://github.com/rossant/awesome-math) | Python | 2026-04-28 | A curated list of awesome mathematics resources |
@@ -938,7 +938,7 @@
 | 932 | [bbruceyuan/LLMs-Zero-to-Hero](https://github.com/bbruceyuan/LLMs-Zero-to-Hero) | Jupyter Notebook | 2025-01-07 | 从无名小卒到大模型（LLM）大英雄~ 欢迎关注后续！！！ |
 | 933 | [luost26/diffab](https://github.com/luost26/diffab) | Python | 2025-01-07 | ✌🏻 Antigen-Specific Antibody Design and Optimization with Diffusion-Based Generative Models for Protein Structures (NeurIPS 2022) |
 | 934 | [zhaochenyang20/Awesome-ML-SYS-Tutorial](https://github.com/zhaochenyang20/Awesome-ML-SYS-Tutorial) | HTML | 2025-01-07 | My learning notes for ML SYS. |
-| 935 | [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | Python | 2025-01-07 | Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Tu… |
+| 935 | [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | Python | 2025-01-07 | Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any… |
 | 936 | [ai4protein/Pro-Prime](https://github.com/ai4protein/Pro-Prime) | Jupyter Notebook | 2025-01-06 |  |
 | 937 | [OpenBioSim/biosimspace](https://github.com/OpenBioSim/biosimspace) | Python | 2025-01-06 | An interoperable Python framework for biomolecular simulation. |
 | 938 | [torvalds/linux](https://github.com/torvalds/linux) | C | 2025-01-06 | Linux kernel source tree |
