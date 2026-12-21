@@ -294,7 +294,7 @@
     {
       "full_name": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "topics": [
         "ai-security",
@@ -2183,9 +2183,17 @@
     {
       "full_name": "Rimagination/thu-digitizer",
       "url": "https://github.com/Rimagination/thu-digitizer",
-      "description": "Evidence-first chart digitization skill with deterministic extractors, validation, and an auditable gallery.",
+      "description": "从论文 PDF 和图表图片中提取数据，导出 CSV、提取覆盖图和核查报告。Plot digitizer and agent skill for extracting chart data from images and PDFs with visual checks and calibration records.",
       "language": "Python",
-      "topics": [],
+      "topics": [
+        "agent-skill",
+        "chart-digitization",
+        "csv",
+        "data-extraction",
+        "pdf",
+        "plot-digitizer",
+        "scientific-figures"
+      ],
       "starred_at": "2026-07-23T08:37:47Z",
       "archived": false,
       "fork": false
@@ -7074,6 +7082,7 @@
         "context-database",
         "dsh-plugin",
         "knowledge-base",
+        "magpie-plugin",
         "memory",
         "memory-management",
         "self-evolving",
@@ -10035,7 +10044,7 @@
       "full_name": "Smaug6739/Alexandrie",
       "url": "https://github.com/Smaug6739/Alexandrie",
       "description": "📚 The open-source, offline-first Notion, Obsidian & Confluence alternative. Advanced Markdown, multi-tenant teams, OIDC/SSO, and local S3 backups. Deploy in one command.",
-      "language": "Vue",
+      "language": "TypeScript",
       "topics": [
         "docker",
         "golang",
@@ -12638,7 +12647,7 @@
     {
       "full_name": "xming521/WeClone",
       "url": "https://github.com/xming521/WeClone",
-      "description": "AI that feels more human. Clones that sound more like you. Assistants that know you better. 让 AI 更有活人感，让分身更像你，让助手更懂你",
+      "description": "🧬 Open-source infrastructure for AI Twins. 让分身更像你，让助手更懂你。",
       "language": "Python",
       "topics": [
         "agent",

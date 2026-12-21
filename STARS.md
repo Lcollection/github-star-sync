@@ -22,7 +22,7 @@
 | 16 | [restatedev/restate](https://github.com/restatedev/restate) | Rust | 2026-11-23 | Restate is the platform for building resilient applications that tolerate all infrastructure faults w/o the need for a PhD. |
 | 17 | [facebookresearch/faiss](https://github.com/facebookresearch/faiss) | C++ | 2026-11-23 | A library for efficient similarity search and clustering of dense vectors. |
 | 18 | [dolthub/dolt](https://github.com/dolthub/dolt) | Go | 2026-11-23 | Dolt – Git for Data |
-| 19 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | 2026-11-20 | A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated… |
+| 19 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | 2026-11-20 | A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated… |
 | 20 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | 2026-11-20 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27… |
 | 21 | [Alrightlone/stroke-by-stroke](https://github.com/Alrightlone/stroke-by-stroke) | HTML | 2026-11-20 | Repaint any picture stroke by stroke, with a brush written in code. |
 | 22 | [ZTE-AICloud/Co-Sight](https://github.com/ZTE-AICloud/Co-Sight) | Python | 2026-11-19 |  |
@@ -153,7 +153,7 @@
 | 147 | [binaricat/Netcatty](https://github.com/binaricat/Netcatty) | TypeScript | 2026-07-23 | SSH workspace, SFTP, and terminals in one |
 | 148 | [thevoxium/bare-lm](https://github.com/thevoxium/bare-lm) | C | 2026-07-23 | lightweight autograd lib in C |
 | 149 | [OpenPipe/ART](https://github.com/OpenPipe/ART) | Python | 2026-07-23 | Agent Reinforcement Trainer: train multi-step agents for real-world tasks using GRPO. Give your agents on-the-job training. Reinforcement l… |
-| 150 | [Rimagination/thu-digitizer](https://github.com/Rimagination/thu-digitizer) | Python | 2026-07-23 | Evidence-first chart digitization skill with deterministic extractors, validation, and an auditable gallery. |
+| 150 | [Rimagination/thu-digitizer](https://github.com/Rimagination/thu-digitizer) | Python | 2026-07-23 | 从论文 PDF 和图表图片中提取数据，导出 CSV、提取覆盖图和核查报告。Plot digitizer and agent skill for extracting chart data from images and PDFs with visual checks and c… |
 | 151 | [EricLBuehler/mistral.rs](https://github.com/EricLBuehler/mistral.rs) | Rust | 2026-07-23 | Fast, flexible LLM inference |
 | 152 | [huggingface/candle](https://github.com/huggingface/candle) | Rust | 2026-07-23 | Minimalist ML framework for Rust |
 | 153 | [EricLBuehler/candle-vllm](https://github.com/EricLBuehler/candle-vllm) | Rust | 2026-07-23 | Efficent platform for inference and serving local LLMs including an OpenAI compatible API server. |
@@ -653,7 +653,7 @@
 | 647 | [IdreesInc/Monocraft](https://github.com/IdreesInc/Monocraft) | Python | 2025-11-03 | A monospaced programming font inspired by the Minecraft typeface |
 | 648 | [MoonshotAI/Kimi-Linear](https://github.com/MoonshotAI/Kimi-Linear) | — | 2025-11-01 |  |
 | 649 | [WangRongsheng/awesome-LLM-resources](https://github.com/WangRongsheng/awesome-LLM-resources) | — | 2025-10-30 | 🧑‍🚀 全世界最好的LLM资料总结（多模态生成、Agent、辅助编程、AI审稿、数据处理、模型训练、模型推理、o1 模型、MCP、小语言模型、视觉语言模型） \| Summary of the world's best LLM resources. |
-| 650 | [Smaug6739/Alexandrie](https://github.com/Smaug6739/Alexandrie) | Vue | 2025-10-29 | 📚 The open-source, offline-first Notion, Obsidian & Confluence alternative. Advanced Markdown, multi-tenant teams, OIDC/SSO, and local S3 b… |
+| 650 | [Smaug6739/Alexandrie](https://github.com/Smaug6739/Alexandrie) | TypeScript | 2025-10-29 | 📚 The open-source, offline-first Notion, Obsidian & Confluence alternative. Advanced Markdown, multi-tenant teams, OIDC/SSO, and local S3 b… |
 | 651 | [HannesStark/boltzgen](https://github.com/HannesStark/boltzgen) | Python | 2025-10-27 | BoltzGen: Toward Universal Binder Design |
 | 652 | [mit-han-lab/streaming-llm](https://github.com/mit-han-lab/streaming-llm) | Python | 2025-10-25 | [ICLR 2024] Efficient Streaming Language Models with Attention Sinks |
 | 653 | [weiuou/nof1-analysis](https://github.com/weiuou/nof1-analysis) | — | 2025-10-23 | 对于nof1.ai的一些分析 |
@@ -828,7 +828,7 @@
 | 822 | [chaitin/PandaWiki](https://github.com/chaitin/PandaWiki) | TypeScript | 2025-05-20 | PandaWiki 是一款 AI 大模型驱动的开源知识库搭建系统，帮助你快速构建智能化的 产品文档、技术文档、FAQ、博客系统，借助大模型的力量为你提供 AI 创作、AI 问答、AI 搜索等能力。 |
 | 823 | [Dwarf-Therapist/Dwarf-Therapist](https://github.com/Dwarf-Therapist/Dwarf-Therapist) | C++ | 2025-05-17 | Dwarf management tool for Dwarf Fortress |
 | 824 | [splintermind/Dwarf-Therapist](https://github.com/splintermind/Dwarf-Therapist) | C++ | 2025-05-17 | Maintained branch of the original Dwarf Therapist for Dwarf Fortress. |
-| 825 | [xming521/WeClone](https://github.com/xming521/WeClone) | Python | 2025-05-15 | AI that feels more human. Clones that sound more like you. Assistants that know you better. 让 AI 更有活人感，让分身更像你，让助手更懂你 |
+| 825 | [xming521/WeClone](https://github.com/xming521/WeClone) | Python | 2025-05-15 | 🧬 Open-source infrastructure for AI Twins. 让分身更像你，让助手更懂你。 |
 | 826 | [deepseek-ai/DeepEP](https://github.com/deepseek-ai/DeepEP) | Cuda | 2025-05-15 | DeepEP: an efficient expert-parallel communication library |
 | 827 | [apple-aiml-research/ml-fastvlm](https://github.com/apple-aiml-research/ml-fastvlm) | Python | 2025-05-15 | This repository contains the official implementation of "FastVLM: Efficient Vision Encoding for Vision Language Models" - CVPR 2025 |
 | 828 | [esbatmop/MNBVC](https://github.com/esbatmop/MNBVC) | — | 2025-05-13 | MNBVC(Massive Never-ending BT Vast Chinese corpus)超大规模中文语料集。对标chatGPT训练的40T数据。MNBVC数据集不但包括主流文化，也包括各个小众文化甚至火星文的数据。MNBVC数据集包括新闻、作文、小说、书籍、杂志、论… |
