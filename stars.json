@@ -3598,7 +3598,7 @@
     {
       "full_name": "AstrBotDevs/AstrBot",
       "url": "https://github.com/AstrBotDevs/AstrBot",
-      "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
+      "description": "在任意聊天工具中，打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
       "language": "Python",
       "topics": [
         "agent",
@@ -4429,7 +4429,7 @@
     {
       "full_name": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -7418,7 +7418,7 @@
       "language": "Python",
       "topics": [],
       "starred_at": "2026-01-21T08:59:23Z",
-      "archived": false,
+      "archived": true,
       "fork": false
     },
     {
@@ -10590,7 +10590,7 @@
     {
       "full_name": "QwenLM/Qwen3-VL",
       "url": "https://github.com/QwenLM/Qwen3-VL",
-      "description": "Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud.",
+      "description": "Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Group.",
       "language": "Jupyter Notebook",
       "topics": [],
       "starred_at": "2025-09-24T09:01:09Z",
@@ -10912,7 +10912,7 @@
     {
       "full_name": "SHORiN-KiWATA/Shorin-ArchLinux-Guide",
       "url": "https://github.com/SHORiN-KiWATA/Shorin-ArchLinux-Guide",
-      "description": "【2026最适合新手的Arch Linux教程】具体内容包括：系统安装教程、win+linux双系统、N卡驱动、桌面环境、中文输入法、Linux玩游戏、常用虚拟机程序、显卡直通、干净删除linux等。",
+      "description": "【2027 最适合新手的Arch Linux教程】具体内容包括：系统安装教程、win+linux双系统、N卡驱动、桌面环境、中文输入法、Linux玩游戏、常用虚拟机程序、显卡直通、干净删除linux等。",
       "language": "Shell",
       "topics": [
         "archinstall",
@@ -10921,7 +10921,6 @@
         "archlinuxcn",
         "gaming",
         "gnome",
-        "hyprland",
         "installation-guides",
         "installation-scripts",
         "kde",

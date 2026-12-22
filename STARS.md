@@ -241,7 +241,7 @@
 | 235 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | TypeScript | 2026-05-11 | 🙌 OpenHands: AI-Driven Development |
 | 236 | [JINO-ROHIT/trypticon](https://github.com/JINO-ROHIT/trypticon) | Python | 2026-05-11 |  |
 | 237 | [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | Python | 2026-05-11 | TokenSpeed is a speed-of-light LLM inference engine. |
-| 238 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | Python | 2026-05-10 | AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨ |
+| 238 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | Python | 2026-05-10 | 在任意聊天工具中，打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework … |
 | 239 | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | Python | 2026-05-10 | 符合nature论文学术表达和科研绘图的Skill |
 | 240 | [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) | — | 2026-05-09 | 该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted. |
 | 241 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | Rust | 2026-05-09 | A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io |
@@ -293,7 +293,7 @@
 | 287 | [nashsu/llm_wiki](https://github.com/nashsu/llm_wiki) | TypeScript | 2026-04-21 | LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base — automatically. I… |
 | 288 | [mni-ml/framework](https://github.com/mni-ml/framework) | Rust | 2026-04-21 | A machine learning library with a TypeScript API and Rust backend. CUDA and WebGPU compatibility. Built to understand how ML frameworks and… |
 | 289 | [CharTyr/STS2-Agent](https://github.com/CharTyr/STS2-Agent) | C# | 2026-04-18 | 杀戮尖塔2的MOD，让AI直接操作游戏游玩。将杀戮尖塔2的游戏状态与操作暴露为本地 HTTP API 包装成 MCP Server，供支持 MCP 的AI客户端直接调用。提供游戏内mod自身的UI |
-| 290 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | 2026-04-18 | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HT… |
+| 290 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | 2026-04-18 | Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, … |
 | 291 | [foundation-model-stack/fastsafetensors](https://github.com/foundation-model-stack/fastsafetensors) | Python | 2026-04-17 | High-performance safetensors model loader |
 | 292 | [huggingface/transformers-to-mlx](https://github.com/huggingface/transformers-to-mlx) | Python | 2026-04-17 | Agent Skill to help convert transformer LLMs to mlx-lm |
 | 293 | [Alrightlone/daily-cli](https://github.com/Alrightlone/daily-cli) | HTML | 2026-04-17 | A minimal CLI tool to open your daily workflow websites in one command |
@@ -691,7 +691,7 @@
 | 685 | [tile-ai/tilelang](https://github.com/tile-ai/tilelang) | Python | 2025-09-30 | Domain-specific language designed to streamline the development of high-performance GPU/CPU/Accelerators kernels |
 | 686 | [ForceInjection/AI-fundamentals](https://github.com/ForceInjection/AI-fundamentals) | HTML | 2025-09-25 | AI 基础知识 - GPU 架构、CUDA 编程、大模型基础及AI Agent 相关知识。 |
 | 687 | [SakanaAI/ShinkaEvolve](https://github.com/SakanaAI/ShinkaEvolve) | Python | 2025-09-25 | ShinkaEvolve: Towards Open-Ended and Sample-Efficient Program Evolution 🧬 |
-| 688 | [QwenLM/Qwen3-VL](https://github.com/QwenLM/Qwen3-VL) | Jupyter Notebook | 2025-09-24 | Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud. |
+| 688 | [QwenLM/Qwen3-VL](https://github.com/QwenLM/Qwen3-VL) | Jupyter Notebook | 2025-09-24 | Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Group. |
 | 689 | [Van-Echo/OpenWanYikou](https://github.com/Van-Echo/OpenWanYikou) | — | 2025-09-23 | Bilibili丸一口的笔录 |
 | 690 | [RLsys-Foundation/TritonForge](https://github.com/RLsys-Foundation/TritonForge) | Python | 2025-09-23 | 🔥 LLM-powered GPU kernel synthesis: Train models to convert PyTorch ops into optimized Triton kernels via SFT+RL. Multi-turn compilation fe… |
 | 691 | [THUDM/slime](https://github.com/THUDM/slime) | Python | 2025-09-22 | slime is an LLM training framework for RL Scaling. |
@@ -713,7 +713,7 @@
 | 707 | [qibin0506/Cortex](https://github.com/qibin0506/Cortex) | Python | 2025-09-02 | 从零构建大模型：从预训练到RLHF的完整实践 |
 | 708 | [geometric-intelligence/topobench](https://github.com/geometric-intelligence/topobench) | Python | 2025-08-31 | TopoBench is a Python library designed to standardize benchmarking and accelerate research in Topological Deep Learning |
 | 709 | [LamentXU123/Typhon](https://github.com/LamentXU123/Typhon) | Python | 2025-08-31 | pyjail (python jail) 绕过 一把梭 CTF 工具 |
-| 710 | [SHORiN-KiWATA/Shorin-ArchLinux-Guide](https://github.com/SHORiN-KiWATA/Shorin-ArchLinux-Guide) | Shell | 2025-08-30 | 【2026最适合新手的Arch Linux教程】具体内容包括：系统安装教程、win+linux双系统、N卡驱动、桌面环境、中文输入法、Linux玩游戏、常用虚拟机程序、显卡直通、干净删除linux等。 |
+| 710 | [SHORiN-KiWATA/Shorin-ArchLinux-Guide](https://github.com/SHORiN-KiWATA/Shorin-ArchLinux-Guide) | Shell | 2025-08-30 | 【2027 最适合新手的Arch Linux教程】具体内容包括：系统安装教程、win+linux双系统、N卡驱动、桌面环境、中文输入法、Linux玩游戏、常用虚拟机程序、显卡直通、干净删除linux等。 |
 | 711 | [RosettaCommons/atomworks](https://github.com/RosettaCommons/atomworks) | Python | 2025-08-29 | A generalized computational framework for biomolecular modeling. |
 | 712 | [yifengyou/kdev](https://github.com/yifengyou/kdev) | Shell | 2025-08-29 | Linux内核开发环境构建工具 （支持2/3/4/5/6内核） |
 | 713 | [GitHubDaily/GitHubDaily](https://github.com/GitHubDaily/GitHubDaily) | — | 2025-08-28 | 坚持分享 GitHub 上高质量、有趣实用的开源技术教程、开发者工具、编程网站、技术资讯。A list cool, interesting projects of GitHub. |
