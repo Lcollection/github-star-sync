@@ -1,7 +1,27 @@
 {
   "username": "Lcollection",
-  "count": 1135,
+  "count": 1137,
   "repositories": [
+    {
+      "full_name": "llm-sys/flash-indexer",
+      "url": "https://github.com/llm-sys/flash-indexer",
+      "description": "https://arxiv.org/abs/2610.13990",
+      "language": null,
+      "topics": [],
+      "starred_at": "2026-12-23T02:51:24Z",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "topics": [],
+      "starred_at": "2026-12-23T02:43:48Z",
+      "archived": false,
+      "fork": false
+    },
     {
       "full_name": "rokartur/rscode",
       "url": "https://github.com/rokartur/rscode",
@@ -614,15 +634,20 @@
     {
       "full_name": "anhao/ai-pose-gallery-zh",
       "url": "https://github.com/anhao/ai-pose-gallery-zh",
-      "description": "Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & ComfyUI Custom Node Plugin — Pose, Costume & Portrait 3-in-1 studio with OpenAI GPT Image, Gemini, PixAI & ComfyUI support (中文 / EN / ไทย)",
+      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
       "language": "TypeScript",
       "topics": [
         "ai-art",
+        "character-design",
+        "character-reference",
+        "character-sheet",
         "chinese",
         "cloudflare-pages",
         "cloudflare-workers",
         "comfyui",
         "gallery",
+        "gemini",
+        "gpt-image",
         "i18n",
         "openai",
         "pose",
@@ -3598,7 +3623,7 @@
     {
       "full_name": "AstrBotDevs/AstrBot",
       "url": "https://github.com/AstrBotDevs/AstrBot",
-      "description": "在任意聊天工具中，打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
+      "description": "在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
       "language": "Python",
       "topics": [
         "agent",
@@ -10346,8 +10371,8 @@
       "fork": false
     },
     {
-      "full_name": "MAS-Infra-Layer/Agent-Git",
-      "url": "https://github.com/MAS-Infra-Layer/Agent-Git",
+      "full_name": "YN-World/Agent-Git",
+      "url": "https://github.com/YN-World/Agent-Git",
       "description": "Agent Git: Agent Version Control, Open-Branching, and Reinforcement Learning MDP for Agentic AI. A Standalone Agentic AI Infrastructure Layer for LangGraph Ecosystems",
       "language": "Python",
       "topics": [
@@ -12074,16 +12099,28 @@
     {
       "full_name": "Boom5426/Awesome-Virtual-Cell",
       "url": "https://github.com/Boom5426/Awesome-Virtual-Cell",
-      "description": "Awesome-AI-Virtual-Cell: papers, datasets, benchmarks, talks, and community resources for AIVC",
+      "description": "🧬 Awesome AI Virtual Cell (AIVC): 1,000+ curated papers, datasets, benchmarks, challenges and talks on virtual cells, single-cell foundation models, perturbation prediction, and multimodal & spatial omics. Bilingual (EN/中文), with a searchable catalog and an interactive research map.",
       "language": "HTML",
       "topics": [
+        "ai-for-science",
         "aivc",
         "awesome",
+        "awesome-list",
+        "bioinformatics",
         "cell-biology",
+        "computational-biology",
+        "deep-learning",
         "drug-discovery",
         "foundation-models",
+        "multi-omics",
         "multimodal-learning",
+        "perturb-seq",
+        "perturbation-prediction",
+        "scrna-seq",
         "single-cell",
+        "single-cell-genomics",
+        "spatial-transcriptomics",
+        "systems-biology",
         "virtual-cell"
       ],
       "starred_at": "2025-07-02T17:00:36Z",
@@ -15982,9 +16019,9 @@
       "fork": false
     },
     {
-      "full_name": "OpenBMB/MiniCPM-V",
-      "url": "https://github.com/OpenBMB/MiniCPM-V",
-      "description": "See, hear, and interact on your local devices.",
+      "full_name": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "description": "See, hear and speak while thinking and acting.",
       "language": "Python",
       "topics": [
         "minicpm",
