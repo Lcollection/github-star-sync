@@ -244,7 +244,7 @@
 | 238 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | TypeScript | 2026-05-11 | 🙌 OpenHands: AI-Driven Development |
 | 239 | [JINO-ROHIT/trypticon](https://github.com/JINO-ROHIT/trypticon) | Python | 2026-05-11 |  |
 | 240 | [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | Python | 2026-05-11 | TokenSpeed is a speed-of-light LLM inference engine. |
-| 241 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | Python | 2026-05-10 | 在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework t… |
+| 241 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | Python | 2026-05-10 | 在聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework tha… |
 | 242 | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | Python | 2026-05-10 | 符合nature论文学术表达和科研绘图的Skill |
 | 243 | [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) | — | 2026-05-09 | 该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted. |
 | 244 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | Rust | 2026-05-09 | A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io |
@@ -271,7 +271,7 @@
 | 265 | [changyeyu/LLM-RL-Visualized](https://github.com/changyeyu/LLM-RL-Visualized) | Python | 2026-04-29 | 🌟100+ 原创 LLM / RL 原理图📚，《大模型算法》作者巨献！💥（100+ LLM/RL Algorithm Maps ） |
 | 266 | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | Python | 2026-04-29 | 数字生命卡兹克开源的 AI Skills 合集 \| agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ a… |
 | 267 | [yaojingang/GEOLab](https://github.com/yaojingang/GEOLab) | HTML | 2026-04-29 | GEO research library for papers, datasets, white papers, experiments, and high-quality articles. |
-| 268 | [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | Python | 2026-04-28 | Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since … |
+| 268 | [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | JavaScript | 2026-04-28 | Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since … |
 | 269 | [Multi-V-VM/GPUOS](https://github.com/Multi-V-VM/GPUOS) | TeX | 2026-04-28 | Share your GPU without MIG or MPS |
 | 270 | [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) | Python | 2026-04-28 | 将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。 |
 | 271 | [rossant/awesome-math](https://github.com/rossant/awesome-math) | Python | 2026-04-28 | A curated list of awesome mathematics resources |
