@@ -508,7 +508,7 @@
 | 502 | [SandAI-org/MagiAttention](https://github.com/SandAI-org/MagiAttention) | Python | 2026-01-09 | A Distributed Attention Towards Linear Scalability for Ultra-Long Context, Heterogeneous Data Training |
 | 503 | [lava/matplotlib-cpp](https://github.com/lava/matplotlib-cpp) | C++ | 2026-01-08 | Extremely simple yet powerful header-only C++ plotting library built on the popular matplotlib |
 | 504 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Shell | 2026-01-08 | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. |
-| 505 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Shell | 2026-01-08 | Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separat… |
+| 505 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Python | 2026-01-08 | Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separat… |
 | 506 | [ysyisyourbrother/SYSU_Notebook](https://github.com/ysyisyourbrother/SYSU_Notebook) | Python | 2026-01-08 | 本项目分享了中山大学计算机学院本科和研究生阶段的课程资料、笔记、期末考试卷和其他实用的相关资源。希望对同学们的学习有所帮助❤️，如果喜欢记得给个star🌟 |
 | 507 | [NVIDIA/cutile-python](https://github.com/NVIDIA/cutile-python) | Python | 2026-01-08 | cuTile is a programming model for writing parallel kernels for NVIDIA GPUs |
 | 508 | [DioxusLabs/dioxus](https://github.com/DioxusLabs/dioxus) | Rust | 2026-01-06 | Fullstack app framework for web, desktop, and mobile. |
