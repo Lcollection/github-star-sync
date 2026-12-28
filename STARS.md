@@ -153,7 +153,7 @@
 | 147 | [InfiniTensor/Learning-CUDA](https://github.com/InfiniTensor/Learning-CUDA) | Makefile | 2026-07-28 | InfiniTensor 大模型与人工智能系统训练营 CUDA 方向作业与项目系统 |
 | 148 | [datawhalechina/agentic-rl-lab](https://github.com/datawhalechina/agentic-rl-lab) | Python | 2026-07-27 | Reproducing and studying RL algorithms for LLM agents, including GRPO, GSPO, DAPO, OPD, Search-R1, ReTool, ALFWorld and beyond. |
 | 149 | [wdkns/wdkns-skills](https://github.com/wdkns/wdkns-skills) | TeX | 2026-07-24 |  |
-| 150 | [binaricat/Netcatty](https://github.com/binaricat/Netcatty) | TypeScript | 2026-07-23 | SSH workspace, SFTP, and terminals in one |
+| 150 | [binaricat/Netcatty](https://github.com/binaricat/Netcatty) | Rust | 2026-07-23 | SSH workspace, SFTP, and terminals in one |
 | 151 | [thevoxium/bare-lm](https://github.com/thevoxium/bare-lm) | C | 2026-07-23 | lightweight autograd lib in C |
 | 152 | [OpenPipe/ART](https://github.com/OpenPipe/ART) | Python | 2026-07-23 | Agent Reinforcement Trainer: train multi-step agents for real-world tasks using GRPO. Give your agents on-the-job training. Reinforcement l… |
 | 153 | [Rimagination/thu-digitizer](https://github.com/Rimagination/thu-digitizer) | Python | 2026-07-23 | 从论文 PDF 和图表图片中提取数据，导出 CSV、提取覆盖图和核查报告。Plot digitizer and agent skill for extracting chart data from images and PDFs with visual checks and c… |

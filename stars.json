@@ -2176,7 +2176,7 @@
       "full_name": "binaricat/Netcatty",
       "url": "https://github.com/binaricat/Netcatty",
       "description": "SSH workspace, SFTP, and terminals in one",
-      "language": "TypeScript",
+      "language": "Rust",
       "topics": [
         "electron",
         "electron-app",
