@@ -1,7 +1,27 @@
 {
   "username": "Lcollection",
-  "count": 1138,
+  "count": 1140,
   "repositories": [
+    {
+      "full_name": "starsrc/Bowl",
+      "url": "https://github.com/starsrc/Bowl",
+      "description": "AI Infra",
+      "language": "Go",
+      "topics": [],
+      "starred_at": "2026-12-29T08:24:08Z",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "02hyc/after-school-fc",
+      "url": "https://github.com/02hyc/after-school-fc",
+      "description": "放课后 FC · 横屏轻量足球游戏，支持欧冠赛程、手机触控与双人键盘对战。原生 JavaScript 和 Canvas。",
+      "language": "JavaScript",
+      "topics": [],
+      "starred_at": "2026-12-29T08:10:27Z",
+      "archived": false,
+      "fork": false
+    },
     {
       "full_name": "microsoft/FreeHand",
       "url": "https://github.com/microsoft/FreeHand",
@@ -1224,7 +1244,7 @@
     {
       "full_name": "brycewang-stanford/Auto-Empirical-Research-Skills",
       "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
-      "description": "🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 78 audited collections, plus a map of 23,000+ skills in 119 repos. | 实证研究 AI Agent 技能库：78 个合集、1,100+ 个 skill，另附 119 个仓库、23,000+ skill 的生态地图。-- By CoPaper.AI from Stanford REAP, the team behind StatsPAI.",
+      "description": "🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 79 audited collections, plus a map of 23,000+ skills in 119 repos. | 实证研究 AI Agent 技能库：79 个合集、1,100+ 个 skill，另附 119 个仓库、23,000+ skill 的生态地图。-- By Stanford REAP × StatsPAI.",
       "language": "Stata",
       "topics": [
         "academic-research",
@@ -2405,7 +2425,7 @@
       "full_name": "Tencent-Hunyuan/Hyra-results",
       "url": "https://github.com/Tencent-Hunyuan/Hyra-results",
       "description": "Research artifacts from Hyra (/ˈhaɪ.rɑː/)",
-      "language": "Python",
+      "language": "Lean",
       "topics": [
         "agent",
         "ai-for-science",
@@ -12291,8 +12311,8 @@
       "fork": false
     },
     {
-      "full_name": "OpenCut-app/OpenCut",
-      "url": "https://github.com/OpenCut-app/OpenCut",
+      "full_name": "OpenCut-app/editor",
+      "url": "https://github.com/OpenCut-app/editor",
       "description": "The open-source CapCut alternative",
       "language": "TypeScript",
       "topics": [
