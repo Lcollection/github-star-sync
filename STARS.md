@@ -234,7 +234,7 @@
 | 228 | [sablin39/tilelang-cuda-skills](https://github.com/sablin39/tilelang-cuda-skills) | Python | 2026-05-20 | Skills for writing tilelang and debugging with CUDA toolkits. |
 | 229 | [chatclimate-ai/ParseStudio](https://github.com/chatclimate-ai/ParseStudio) | Python | 2026-05-18 | python package to parse pdfs with different parsers |
 | 230 | [iamgio/quarkdown](https://github.com/iamgio/quarkdown) | Kotlin | 2026-05-18 | 🪐 Markdown with superpowers: from ideas to papers, presentations, websites, books, and knowledge bases. |
-| 231 | [wotakumoe/wotaku](https://github.com/wotakumoe/wotaku) | Vue | 2026-05-17 | An otaku index for everything! ⭐ Star the project if you like it! |
+| 231 | [wotakumoe/wotaku](https://github.com/wotakumoe/wotaku) | TypeScript | 2026-05-17 | An otaku index for everything! ⭐ Star the project if you like it! |
 | 232 | [Normation/rudder](https://github.com/Normation/rudder) | Scala | 2026-05-17 | Rudder is a configuration and security automation platform. Manage your Cloud, hybrid or on-premises infrastructure in a simple, scalable a… |
 | 233 | [WeianMao/triattention](https://github.com/WeianMao/triattention) | Python | 2026-05-16 | TriAttention — Efficient long reasoning with trigonometric KV cache compression. Enables OpenClaw local deployment on memory-constrained GP… |
 | 234 | [Acris/hexo-theme-shiro](https://github.com/Acris/hexo-theme-shiro) | JavaScript | 2026-05-14 | A pure and simple theme for Hexo. |
@@ -294,7 +294,7 @@
 | 288 | [RosettaCommons/protein_generator](https://github.com/RosettaCommons/protein_generator) | Python | 2026-04-21 | Joint sequence and structure generation with RoseTTAFold sequence space diffusion |
 | 289 | [mit-han-lab/omniserve](https://github.com/mit-han-lab/omniserve) | C++ | 2026-04-21 | [MLSys'25] QServe: W4A8KV4 Quantization and System Co-design for Efficient LLM Serving; [MLSys'25] LServe: Efficient Long-sequence LLM Serv… |
 | 290 | [tsinghua-ideal/flash-topk-attention](https://github.com/tsinghua-ideal/flash-topk-attention) | Cuda | 2026-04-21 | Efficient and unified implementations for TopK-based sparse attention |
-| 291 | [nirholas/XActions](https://github.com/nirholas/XActions) | HTML | 2026-04-21 | X/Twitter automation toolkit: scrapers, CLI and an MCP server with approval-gated write actions, no paid API. |
+| 291 | [nirholas/XActions](https://github.com/nirholas/XActions) | — | 2026-04-21 | This repository has been archived following a cease-and-desist demand from X Corp. Development and distribution have stopped. Thank you to … |
 | 292 | [nashsu/llm_wiki](https://github.com/nashsu/llm_wiki) | TypeScript | 2026-04-21 | LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base — automatically. I… |
 | 293 | [mni-ml/framework](https://github.com/mni-ml/framework) | Rust | 2026-04-21 | A machine learning library with a TypeScript API and Rust backend. CUDA and WebGPU compatibility. Built to understand how ML frameworks and… |
 | 294 | [CharTyr/STS2-Agent](https://github.com/CharTyr/STS2-Agent) | C# | 2026-04-18 | 杀戮尖塔2的MOD，让AI直接操作游戏游玩。将杀戮尖塔2的游戏状态与操作暴露为本地 HTTP API 包装成 MCP Server，供支持 MCP 的AI客户端直接调用。提供游戏内mod自身的UI |
@@ -1055,7 +1055,7 @@
 | 1049 | [mingchen-li/ProteinPretraining](https://github.com/mingchen-li/ProteinPretraining) | Python | 2024-09-25 | Source code of PETA: Evaluating the Impact of Protein Transfer Learning with Sub-word Tokenization on Downstream Applications. |
 | 1050 | [localsend/localsend](https://github.com/localsend/localsend) | Dart | 2024-09-24 | An open-source cross-platform alternative to AirDrop |
 | 1051 | [docmost/docmost](https://github.com/docmost/docmost) | TypeScript | 2024-09-24 | Docmost is an open-source collaborative wiki and documentation software. It is an open-source alternative to Confluence and Notion. |
-| 1052 | [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) | Python | 2024-09-20 | See, hear and speak while thinking and acting. |
+| 1052 | [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) | Python | 2024-09-20 | See, listen, and speak while thinking and acting. |
 | 1053 | [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) | TypeScript | 2024-09-20 | Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use. |
 | 1054 | [hijkzzz/Awesome-LLM-Strawberry](https://github.com/hijkzzz/Awesome-LLM-Strawberry) | — | 2024-09-19 | A collection of LLM papers, blogs, and projects, with a focus on OpenAI o1 🍓 and reasoning techniques. |
 | 1055 | [mem-courses/notes-of-ZhangEach](https://github.com/mem-courses/notes-of-ZhangEach) | — | 2024-09-17 | ZJU / SE / ZhangEach 学长的笔记 |

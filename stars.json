@@ -3431,7 +3431,7 @@
       "full_name": "wotakumoe/wotaku",
       "url": "https://github.com/wotakumoe/wotaku",
       "description": "An otaku index for everything! ⭐ Star the project if you like it!",
-      "language": "Vue",
+      "language": "TypeScript",
       "topics": [
         "acg",
         "anime",
@@ -4419,32 +4419,11 @@
     {
       "full_name": "nirholas/XActions",
       "url": "https://github.com/nirholas/XActions",
-      "description": "X/Twitter automation toolkit: scrapers, CLI and an MCP server with approval-gated write actions, no paid API.",
-      "language": "HTML",
-      "topics": [
-        "ai-agents",
-        "automation",
-        "browser-automation",
-        "claude-code-plugin",
-        "cli",
-        "javascript",
-        "mcp-server",
-        "model-context-protocol",
-        "n8n",
-        "nodejs",
-        "puppeteer",
-        "scraper",
-        "social-media-automation",
-        "twitter",
-        "twitter-api",
-        "twitter-automation",
-        "twitter-scraper",
-        "web-scraping",
-        "x",
-        "x-api"
-      ],
+      "description": "This repository has been archived following a cease-and-desist demand from X Corp. Development and distribution have stopped.  Thank you to everyone who supported the project.",
+      "language": null,
+      "topics": [],
       "starred_at": "2026-04-21T08:37:07Z",
-      "archived": false,
+      "archived": true,
       "fork": false
     },
     {
@@ -16061,7 +16040,7 @@
     {
       "full_name": "OpenBMB/MiniCPM-o",
       "url": "https://github.com/OpenBMB/MiniCPM-o",
-      "description": "See, hear and speak while thinking and acting.",
+      "description": "See, listen, and speak while thinking and acting.",
       "language": "Python",
       "topics": [
         "minicpm",
