@@ -1,6 +1,6 @@
 {
   "username": "Lcollection",
-  "count": 1140,
+  "count": 1139,
   "repositories": [
     {
       "full_name": "starsrc/Bowl",
@@ -3353,10 +3353,11 @@
     {
       "full_name": "wiltodelta/remove-ai-watermarks",
       "url": "https://github.com/wiltodelta/remove-ai-watermarks",
-      "description": "Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip AI provenance metadata. Python library, CLI, and agent skill for SynthID, C2PA, and other AI marks. By Victor Kuznetsov.",
+      "description": "Remove visible and invisible AI watermarks from images, video, audio, text, and SVG, and strip AI provenance metadata. CLI, Python library, MCP server, and agent skill for SynthID, C2PA, and more. By Victor Kuznetsov.",
       "language": "Python",
       "topics": [
         "agent-skill",
+        "ai-humanizer",
         "ai-watermark",
         "audio-watermarking",
         "c2pa",
@@ -3367,8 +3368,7 @@
         "gemini-cli-extension",
         "gemini-watermark-remover",
         "generative-ai",
-        "image-processing",
-        "metadata",
+        "mcp-server",
         "nano-banana",
         "provenance",
         "stable-diffusion",
@@ -12511,7 +12511,7 @@
         "typescript"
       ],
       "starred_at": "2025-06-01T11:33:48Z",
-      "archived": false,
+      "archived": true,
       "fork": false
     },
     {
@@ -13919,31 +13919,6 @@
       ],
       "starred_at": "2025-01-23T08:37:19Z",
       "archived": false,
-      "fork": false
-    },
-    {
-      "full_name": "bytedance/UI-TARS-desktop",
-      "url": "https://github.com/bytedance/UI-TARS-desktop",
-      "description": "The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra",
-      "language": "TypeScript",
-      "topics": [
-        "agent",
-        "agent-tars",
-        "browser-use",
-        "computer-use",
-        "cowork",
-        "gui-agent",
-        "gui-operator",
-        "mcp",
-        "mcp-server",
-        "multimodal",
-        "tars",
-        "ui-tars",
-        "vision",
-        "vlm"
-      ],
-      "starred_at": "2025-01-23T08:36:52Z",
-      "archived": true,
       "fork": false
     },
     {
