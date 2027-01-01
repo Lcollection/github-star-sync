@@ -259,7 +259,7 @@
     {
       "full_name": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "description": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+      "description": "Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.",
       "language": "Rust",
       "topics": [
         "agent-skills",
@@ -7694,7 +7694,7 @@
     {
       "full_name": "axtonliu/axton-obsidian-visual-skills",
       "url": "https://github.com/axtonliu/axton-obsidian-visual-skills",
-      "description": "Visual Skills Pack for Obsidian: generate Canvas, Excalidraw, and Mermaid diagrams from text with Claude Code",
+      "description": "Visual Skills Pack for Obsidian: generate Canvas, Excalidraw, and Mermaid diagrams from text with Claude Code — by Axton Liu (@axtonliu)",
       "language": null,
       "topics": [],
       "starred_at": "2026-01-13T16:28:07Z",

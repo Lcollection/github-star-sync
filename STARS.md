@@ -23,7 +23,7 @@
 | 17 | [google-antigravity/antigravity-sdk-python](https://github.com/google-antigravity/antigravity-sdk-python) | Python | 2026-11-25 | A Python library for building AI agents that leverage the full power of Google Antigravity. |
 | 18 | [TensorLean/TensorLean](https://github.com/TensorLean/TensorLean) | Lean | 2026-11-24 | Formal verification framework for GPU kernels at the PTX level. |
 | 19 | [RightNow-AI/RightNow-GPU-Database](https://github.com/RightNow-AI/RightNow-GPU-Database) | — | 2026-11-24 | Comprehensive GPU specifications database with 2,824 GPUs across NVIDIA, AMD, and Intel |
-| 20 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | 2026-11-23 | Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for … |
+| 20 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | 2026-11-23 | Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents. |
 | 21 | [restatedev/restate](https://github.com/restatedev/restate) | Rust | 2026-11-23 | Restate is the platform for building resilient applications that tolerate all infrastructure faults w/o the need for a PhD. |
 | 22 | [facebookresearch/faiss](https://github.com/facebookresearch/faiss) | C++ | 2026-11-23 | A library for efficient similarity search and clustering of dense vectors. |
 | 23 | [dolthub/dolt](https://github.com/dolthub/dolt) | Go | 2026-11-23 | Dolt – Git for Data |
@@ -501,7 +501,7 @@
 | 495 | [DAGroup-PKU/MHLA](https://github.com/DAGroup-PKU/MHLA) | Python | 2026-01-14 | [ICLR 2026🔥] MHLA: Restoring Expressivity of Linear Attention via Token-Level Multi-Head |
 | 496 | [NVIDIA/TileGym](https://github.com/NVIDIA/TileGym) | Python | 2026-01-14 | Helpful kernel tutorials, examples and SKILLs for tile-based GPU programming |
 | 497 | [geekjourneyx/md2wechat-skill](https://github.com/geekjourneyx/md2wechat-skill) | Go | 2026-01-13 | 面向 AI Agent 的微信公众号创作与发布 CLI：Markdown 排版、AI 配图、预览与草稿创建；支持由浏览器 Agent 保存知乎、CSDN、头条未发布草稿。 |
-| 498 | [axtonliu/axton-obsidian-visual-skills](https://github.com/axtonliu/axton-obsidian-visual-skills) | — | 2026-01-13 | Visual Skills Pack for Obsidian: generate Canvas, Excalidraw, and Mermaid diagrams from text with Claude Code |
+| 498 | [axtonliu/axton-obsidian-visual-skills](https://github.com/axtonliu/axton-obsidian-visual-skills) | — | 2026-01-13 | Visual Skills Pack for Obsidian: generate Canvas, Excalidraw, and Mermaid diagrams from text with Claude Code — by Axton Liu (@axtonliu) |
 | 499 | [voyager-crew/voyager](https://github.com/voyager-crew/voyager) | TypeScript | 2026-01-12 | Enhancement suite for Gemini, AI Studio, Claude, ChatGPT & DeepSeek — plus a prompt manager for any website, DeepSeek Harness included. / 面… |
 | 500 | [deepseek-ai/Engram](https://github.com/deepseek-ai/Engram) | Python | 2026-01-12 | Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models |
 | 501 | [USC-FORTIS/CSCI699-S26](https://github.com/USC-FORTIS/CSCI699-S26) | HTML | 2026-01-10 | Official Website for CSCI 699 Adversarial and Trustworthy Foundation Models @ USC Spring 2026 |
