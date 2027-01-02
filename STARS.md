@@ -23,12 +23,12 @@
 | 17 | [google-antigravity/antigravity-sdk-python](https://github.com/google-antigravity/antigravity-sdk-python) | Python | 2026-11-25 | A Python library for building AI agents that leverage the full power of Google Antigravity. |
 | 18 | [TensorLean/TensorLean](https://github.com/TensorLean/TensorLean) | Lean | 2026-11-24 | Formal verification framework for GPU kernels at the PTX level. |
 | 19 | [RightNow-AI/RightNow-GPU-Database](https://github.com/RightNow-AI/RightNow-GPU-Database) | — | 2026-11-24 | Comprehensive GPU specifications database with 2,824 GPUs across NVIDIA, AMD, and Intel |
-| 20 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | 2026-11-23 | Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents. |
+| 20 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Rust | 2026-11-23 | Know why your code is slow, and whether your fix worked. Performance analysis for developers and AI agents. |
 | 21 | [restatedev/restate](https://github.com/restatedev/restate) | Rust | 2026-11-23 | Restate is the platform for building resilient applications that tolerate all infrastructure faults w/o the need for a PhD. |
 | 22 | [facebookresearch/faiss](https://github.com/facebookresearch/faiss) | C++ | 2026-11-23 | A library for efficient similarity search and clustering of dense vectors. |
 | 23 | [dolthub/dolt](https://github.com/dolthub/dolt) | Go | 2026-11-23 | Dolt – Git for Data |
 | 24 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | 2026-11-20 | A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated… |
-| 25 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | 2026-11-20 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27… |
+| 25 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | 2026-11-20 | Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes. |
 | 26 | [Alrightlone/stroke-by-stroke](https://github.com/Alrightlone/stroke-by-stroke) | HTML | 2026-11-20 | Repaint any picture stroke by stroke, with a brush written in code. |
 | 27 | [ZTE-AICloud/Co-Sight](https://github.com/ZTE-AICloud/Co-Sight) | Python | 2026-11-19 |  |
 | 28 | [linux-do/mapp-developer-guide](https://github.com/linux-do/mapp-developer-guide) | JavaScript | 2026-11-19 |  |
@@ -423,7 +423,7 @@
 | 417 | [Galaxy-Dawn/claude-scholar](https://github.com/Galaxy-Dawn/claude-scholar) | Python | 2026-02-27 | Semi-automated research assistant for academic research and software development. Supports Claude Code, Codex CLI, Kimi Code CLI, and OpenC… |
 | 418 | [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | JavaScript | 2026-02-26 | Create beautiful slides on the web using a coding agent's frontend skills |
 | 419 | [spcl/QuaRot](https://github.com/spcl/QuaRot) | Python | 2026-02-26 | Code for Neurips24 paper: QuaRot, an end-to-end 4-bit inference of large language models. |
-| 420 | [felinics/Memoh](https://github.com/felinics/Memoh) | Go | 2026-02-26 | ✨ The open-source multi-agent platform. Every agent gets its own computer, desktop, network, and long-term memory. You can bring your own k… |
+| 420 | [felinics/Memoh](https://github.com/felinics/Memoh) | Go | 2026-02-26 | ✨ The open-source multi-agent platform. Every agent gets its own computer, desktop, and network. You can bring your own key, or host your c… |
 | 421 | [aerlabsAI/ai-inference-resources](https://github.com/aerlabsAI/ai-inference-resources) | — | 2026-02-26 | Curated collection of AI inference engineering resources — LLM serving, GPU kernels, quantization, distributed inference, and production de… |
 | 422 | [ai-infra-learning/docs](https://github.com/ai-infra-learning/docs) | MDX | 2026-02-26 |  |
 | 423 | [toyaix/tritonllm](https://github.com/toyaix/tritonllm) | Python | 2026-02-26 | LLM Inference via Triton (Flexible & Modular): Focused on Kernel Optimization using CUBIN binaries, Starting from gpt-oss Model |

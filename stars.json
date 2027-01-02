@@ -259,29 +259,29 @@
     {
       "full_name": "EL4CTEO/fast-anything",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "description": "Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.",
+      "description": "Know why your code is slow, and whether your fix worked. Performance analysis for developers and AI agents.",
       "language": "Rust",
       "topics": [
         "agent-skills",
         "ai-agents",
         "benchmark",
         "claude-code",
-        "claude-code-plugin",
         "cli",
         "codex",
         "developer-tools",
+        "golang",
+        "javascript",
         "mcp",
         "mcp-server",
-        "memory-leak",
-        "optimization",
         "performance",
+        "performance-analysis",
+        "performance-optimization",
         "performance-testing",
         "profiler",
         "profiling",
         "python",
-        "regression-testing",
         "rust",
-        "typescript"
+        "tyescript"
       ],
       "starred_at": "2026-11-23T06:16:20Z",
       "archived": false,
@@ -379,7 +379,7 @@
     {
       "full_name": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
       "language": "Go",
       "topics": [
         "ai",
@@ -393,6 +393,7 @@
         "llm",
         "mcp",
         "nextjs",
+        "offensive-security",
         "penetration-testing",
         "pentest",
         "postgresql",
@@ -400,7 +401,6 @@
         "red-team",
         "security",
         "security-automation",
-        "sqlite",
         "typescript"
       ],
       "starred_at": "2026-11-20T05:14:05Z",
@@ -6515,7 +6515,7 @@
     {
       "full_name": "felinics/Memoh",
       "url": "https://github.com/felinics/Memoh",
-      "description": "✨ The open-source multi-agent platform. Every agent gets its own computer, desktop, network, and long-term memory.  You can bring your own key, or host your coding agent like Claude Code, Codex and so on.",
+      "description": "✨ The open-source multi-agent platform. Every agent gets its own computer, desktop, and network.  You can bring your own key, or host your coding agent like Claude Code, Codex and so on.",
       "language": "Go",
       "topics": [
         "agent",
